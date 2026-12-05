@@ -44,6 +44,8 @@ links to a word wall product. `retired_ids.json` (repo root) lists every retired
 RETIRED-ID GATE at the end of `build_site.js` fails the build if dist links to any of them.
 Never bring one of these lines back to the site unless Greg relists it on TPT; when more
 listings are deactivated, add their ids to `retired_ids.json`.
+Dec 5 2026: the paid Emergency Sub Plans (17666286/324/348, bundle 17666366) were relisted on TPT, so
+/sub-plans.html is back (v1.28.0) and their ids are live again; the other retired lines stay retired.
 
 **Oct 29 2026 — GRADES 5-8 SELL BY UNIT.** Every grade 5-8 now sells on TPT as one download per unit (the
 unit's lessons with homework, plus the quiz, unit review and Unit Test Forms A and B), the year curriculum bundle,

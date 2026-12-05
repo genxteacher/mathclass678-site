@@ -781,6 +781,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   transition: color .15s;
 }
 .rcard__cta:hover { color: var(--gold); }
+.rcard__more { display: flex; align-items: center; gap: .3em; margin-top: .45rem; font-size: .8rem; color: var(--ink-soft, #4a5a55); text-decoration: underline; text-underline-offset: 2px; }
+.rcard__more:hover { color: var(--forest); }
 
 /* ============================================================
    SOCIAL PROOF — teacher testimonials

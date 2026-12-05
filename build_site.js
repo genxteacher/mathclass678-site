@@ -2604,6 +2604,8 @@ function footer() {
           <li><a href="/catalog.html">All resources</a></li>
           <li><a href="/warm-ups.html">Warm-Ups</a></li>
           <li><a href="/readiness.html">Readiness Checks</a></li>
+          <li><a href="/end-of-year-review.html">End of Year Review</a></li>
+          <li><a href="/sub-plans.html">Sub Plans</a></li>
           <li><a href="/5th-grade.html">5th Grade</a></li>
           <li><a href="/grade-6.html">6th Grade</a></li>
           <li><a href="/grade-7.html">7th Grade</a></li>
@@ -2729,11 +2731,11 @@ const FREE_RESOURCES = [
   { key:'pacing-8th', title:'Pacing Guide', sub:'Curriculum Scope and Sequence', grade:8, gradeLabel:'8th Grade', cat:'Classroom & Planning', thumb:'free_8th-grade-math-pacing-guide.jpg', url:'https://www.teacherspayteachers.com/Product/FREE-8th-Grade-Math-Pacing-Guide-Math-Curriculum-Scope-and-Sequence-18116790' },
   { key:'pacing-algebra-1', title:'Pacing Guide', sub:'180-Day and Block Schedule', grade:'all', gradeLabel:'Algebra 1', cat:'Classroom & Planning', thumb:'free_algebra-1-pacing-guide.jpg', url:'https://www.teacherspayteachers.com/Product/FREE-Algebra-1-Pacing-Guide-180-Day-Block-Schedule-Scope-and-Sequence-17886211' },
   // End of Year
-  { key:'eoy-review-6th',       title:'End of Year Review',               sub:'Skills Check Worksheet',               grade:6,     gradeLabel:'6th Grade',       cat:'End of Year',           thumb:'free_eoy-review-6th.jpg',            url:'https://www.teacherspayteachers.com/Product/6th-Grade-Math-End-of-Year-Review-FREE-Skills-Check-Worksheet-Spring-2026-16213887' },
-  { key:'eoy-review-7th',       title:'End of Year Review',               sub:'Skills Check Worksheet',               grade:7,     gradeLabel:'7th Grade',       cat:'End of Year',           thumb:'free_eoy-review-7th.jpg',            url:'https://www.teacherspayteachers.com/Product/7th-Grade-Math-End-of-Year-Review-FREE-Skills-Check-Worksheet-Spring-2026-16214437' },
-  { key:'eoy-review-8th',       title:'End of Year Review',               sub:'Skills Check \u00b7 Pre-Algebra',      grade:8,     gradeLabel:'8th Grade',       cat:'End of Year',           thumb:'free_eoy-review-8th.jpg',            url:'https://www.teacherspayteachers.com/Product/8th-Grade-Math-Pre-Algebra-End-of-Year-Review-FREE-Skills-Check-Spring-2026-16214461' },
+  { key:'eoy-review-6th',       title:'End of Year Review',               sub:'Skills Check Worksheet',               grade:6,     gradeLabel:'6th Grade',       cat:'End of Year',           thumb:'free_eoy-review-6th.jpg',            more:{ href:'/end-of-year-review.html#g6', label:'Full review and final exam' }, url:'https://www.teacherspayteachers.com/Product/6th-Grade-Math-End-of-Year-Review-FREE-Skills-Check-Worksheet-Spring-2026-16213887' },
+  { key:'eoy-review-7th',       title:'End of Year Review',               sub:'Skills Check Worksheet',               grade:7,     gradeLabel:'7th Grade',       cat:'End of Year',           thumb:'free_eoy-review-7th.jpg',            more:{ href:'/end-of-year-review.html#g7', label:'Full review and final exam' }, url:'https://www.teacherspayteachers.com/Product/7th-Grade-Math-End-of-Year-Review-FREE-Skills-Check-Worksheet-Spring-2026-16214437' },
+  { key:'eoy-review-8th',       title:'End of Year Review',               sub:'Skills Check \u00b7 Pre-Algebra',      grade:8,     gradeLabel:'8th Grade',       cat:'End of Year',           thumb:'free_eoy-review-8th.jpg',            more:{ href:'/end-of-year-review.html#g8', label:'Full review and final exam' }, url:'https://www.teacherspayteachers.com/Product/8th-Grade-Math-Pre-Algebra-End-of-Year-Review-FREE-Skills-Check-Spring-2026-16214461' },
   { key:'eoy-reflection',       title:'End of Year Reflection + Goals',   sub:'Middle School',                        grade:'all', gradeLabel:'Grades 6\u20138', cat:'End of Year',           thumb:'free_eoy-reflection.jpg',            url:'https://www.teacherspayteachers.com/Product/End-of-Year-Math-Reflection-Goals-Middle-School-6th-7th-8th-FREE-16214595' },
-  { key:'sub-plan',             title:'3-Day Emergency Math Sub Plan',    sub:'Middle School',                        grade:'all', gradeLabel:'Grades 6\u20138', cat:'End of Year',           thumb:'free_sub-plan.jpg',                  url:'https://www.teacherspayteachers.com/Product/3-Day-Emergency-Math-Sub-Plan-Middle-School-6th-7th-8th-Grade-FREE-16214563' },
+  { key:'sub-plan',             title:'3-Day Emergency Math Sub Plan',    sub:'Middle School',                        grade:'all', gradeLabel:'Grades 6\u20138', cat:'End of Year',           thumb:'free_sub-plan.jpg',                  more:{ href:'/sub-plans.html', label:'Paid 3-day sets for each grade' }, url:'https://www.teacherspayteachers.com/Product/3-Day-Emergency-Math-Sub-Plan-Middle-School-6th-7th-8th-Grade-FREE-16214563' },
 ];
 
 /* ============================================================================
@@ -2779,6 +2781,7 @@ function freeResourceCard(r) {
     <p class="rcard__sub">${esc(r.sub)}</p>
     <div class="rcard__foot">
       <a class="rcard__cta" href="${r.url}" target="_blank" rel="noopener">Download free on TPT ${ICON.arrow}</a>
+      ${r.more ? `<a class="rcard__more" href="${r.more.href}">${esc(r.more.label)} ${ICON.arrow}</a>` : ''}
     </div>
   </div>
 </article>`;
@@ -3082,7 +3085,7 @@ function pageFree() {
       key:    'End of Year',
       eyebrow:'End of Year',
       h2:     'Finish the year with purpose',
-      desc:   'Skills-check review worksheets for each grade, a student reflection activity, and a three-day emergency sub plan.'
+      desc:   'Skills-check review worksheets for each grade, a student reflection activity, and a three-day emergency sub plan. For more, see the <a href="/end-of-year-review.html">end of year review and final exams</a> and the <a href="/sub-plans.html">emergency sub plans</a> for each grade.'
     }
   ];
   const byCategory = {};
@@ -3907,6 +3910,24 @@ function pageGlossaryTerm(t){
 /* ============================================================================
    FREEBIE PAGE — one per free resource, links to its free TPT listing (S11 build; Kit gate removed Oct 12 2026)
    ============================================================================ */
+/* Dec 5 2026: the free sub plan and end of year pages point to the paid sets that follow on from them. */
+function freebieNextBand(f) {
+  const id = (String(f.tptUrl).match(/-(\d{6,9})$/) || [])[1];
+  const eoy = { '16213887': 6, '16214437': 7, '16214461': 8 }[id];
+  if (id === '16214563') return `<section class="section cr-alt">
+    <div class="wrap cr-cta">
+      <div><span class="eyebrow">When you need more days</span><h2>Emergency sub plans for each grade</h2><p>Three more no-prep, self-checking days for 6th, 7th or 8th grade, each reviewing the grade before, or all nine days in the bundle.</p></div>
+      <a class="btn btn--primary" href="/sub-plans.html">See the sub plans ${ICON.arrow}</a>
+    </div>
+  </section>`;
+  if (eoy) return `<section class="section cr-alt">
+    <div class="wrap cr-cta">
+      <div><span class="eyebrow">The full final</span><h2>${eoy}th grade math end of year review and test</h2><p>A ${EOY_BY_GRADE[eoy].review}-question review of all ${EOY_BY_GRADE[eoy].units.length} units, then a final test in two forms (30 questions, 45 points each), with worked answer keys and an item analysis.</p></div>
+      <a class="btn btn--primary" href="/end-of-year-review.html#${EOY_BY_GRADE[eoy].key}">See the end of year review ${ICON.arrow}</a>
+    </div>
+  </section>`;
+  return '';
+}
 function pageFreebie(f){
   const accent = String(f.grade).match(/^6/)?'teal':String(f.grade).match(/^7/)?'coral':String(f.grade).match(/^8/)?'navy':'gold';
   const thumbHtml = f.thumb
@@ -3951,6 +3972,7 @@ function pageFreebie(f){
       </div>
     </div>
   </section>
+  ${freebieNextBand(f)}
 </main>
 ` + footer() + scripts();
 }
@@ -4487,9 +4509,9 @@ function videoGrid(items, eyebrow, heading, sub, alt) {
   </section>
   ${VID_SCRIPT}`;
 }
-function videoSchema(items) {
+function videoSchema(items, date) {
   return items.map(v => ({ '@context': 'https://schema.org', '@type': 'VideoObject', name: v.name, description: v.desc,
-    thumbnailUrl: SITE_URL + v.poster, contentUrl: SITE_URL + v.video, uploadDate: videoDate(VIDEO_DATE), duration: 'PT20S' }));
+    thumbnailUrl: SITE_URL + v.poster, contentUrl: SITE_URL + v.video, uploadDate: videoDate(date || VIDEO_DATE), duration: 'PT20S' }));
 }
 
 function crHero(eyebrow, h1, lead, actions) {
@@ -4781,6 +4803,10 @@ function pageReadiness() {
       <div class="cr-grid">
         ${[['eoy6', '6th Grade', 'teal'], ['eoy7', '7th Grade', 'coral'], ['eoy8', '8th Grade', 'navy']].map(([k, lab, a]) => wuTile({ url: RC[k].url, external: true, img: RC[k].img, accent: a, name: `${lab} End-of-Year Skills Check`, kicker: 'Free', badge: 'Free', cta: 'Get it free on TPT' })).join('')}
       </div>
+      <div class="cr-cta reveal" style="margin-top:2rem">
+        <div><span class="eyebrow">The full final</span><h2>End of year review and final exam</h2><p>A review with four questions from every unit, then a final test in two forms (30 questions, 45 points each), with worked answer keys and an item analysis, for 6th, 7th and 8th grade.</p></div>
+        <a class="btn btn--primary" href="/end-of-year-review.html">See the end of year review ${ICON.arrow}</a>
+      </div>
     </div>
   </section>
 
@@ -4801,6 +4827,280 @@ function pageReadiness() {
   ${noteBand()}
 </main>
 ` + footer() + scripts();
+}
+
+/* ============================================================================
+   EMERGENCY SUB PLANS   (restored v1.28.0 · 2026-12-05)
+   Retired Oct 12 2026 (v1.23.0) and reactivated on TPT Dec 3-4 2026 with new titles and a real-photo image 1.
+   Five listings: 6th, 7th, 8th, the 9-day bundle and the free 3-day packet. Titles, URLs and prices come from
+   data/live_tpt.json by id; every product fact below is stated in the relaunched listings' own descriptions.
+   Videos are the TPT preview videos (unchanged in the relaunch), 720p web copies in assets/videos/sp*.mp4.
+   ============================================================================ */
+const money = p => `$${Number(p).toFixed(2)}`;
+const spItem = o => ({ ...o, ...liveTpt(o.id), video: `/assets/videos/${o.key}.mp4`, poster: `/assets/videos/${o.key}.jpg` });
+const SP_GRADES = [
+  { key: 'sp6', id: '17666286', grade: '6th Grade', prior: '5th grade', accent: 'teal', img: '/assets/images/subplans/sp6.jpg' },
+  { key: 'sp7', id: '17666324', grade: '7th Grade', prior: '6th grade', accent: 'coral', img: '/assets/images/subplans/sp7.jpg' },
+  { key: 'sp8', id: '17666348', grade: '8th Grade', prior: '7th grade', accent: 'navy', img: '/assets/images/subplans/sp8.jpg' },
+].map(spItem);
+const SP_BUNDLE = spItem({ key: 'spbundle', id: '17666366', grade: '6th, 7th & 8th Grade', accent: 'forest', img: '/assets/images/subplans/spbundle.jpg' });
+const SP_FREE = spItem({ key: 'spfree', id: '16214563', grade: 'Grades 6–8', img: '/assets/images/freebies/free_sub-plan.jpg', page: '/free/3-day-emergency-math-sub-plan.html' });
+const SP_BY_GRADE = { 6: SP_GRADES[0], 7: SP_GRADES[1], 8: SP_GRADES[2] };
+const SP_DAYS = [
+  ['Day 1', 'Secret Message', '12 problems whose answers decode a message. A message that spells nonsense sends students back to their own work.'],
+  ['Day 2', 'Maze Race', 'A 5 by 5 grid with one safe 13-cell route and a route total to check against. A route that dead-ends means a wrong answer somewhere.'],
+  ['Day 3', 'Error Detective', '10 worked cases, and students find the four with mistakes. A case total that does not match says to look again.'],
+];
+const SP_INCLUDED = [
+  'A Start Here page, with a note for block schedules',
+  'A Skills Reviewed page, by standard from the grade before',
+  'A Welcome page you fill in once for the substitute',
+  'The plan for each day',
+  'A 5-minute warm-up each day with a sum check, and a three-level Challenge Round for students who finish early',
+  'A Substitute Report page',
+  'Answer keys for all three days',
+  '17 pages per grade, printable PDF',
+];
+const SP_FAQ = [
+  { q: 'Can a substitute with no math background run these?', a: 'Yes. Every day checks itself: a message that spells nonsense, a maze route that dead-ends, or a case total that does not match sends students back to their own work, so the sub never has to grade. The plan for each day says what to hand out.' },
+  { q: 'Will they work any week of the year?', a: 'Yes. Every problem reviews a standard from the grade before, so the folder works in September or in May, wherever your class is in the curriculum.' },
+  { q: 'How long does each day take?', a: 'Each day is designed for 45 to 50 minutes: a 5-minute warm-up, the main activity and a three-level Challenge Round. The Start Here page has a note for block schedules.' },
+  { q: 'Is there a free version to try first?', a: 'Yes. The free 3-day packet for grades 6 to 8 has a Math Detective logic grid, a Math Mystery that spells a secret message and a Math Maze Race, with teacher directions and an answer key.' },
+  { q: 'What if I teach more than one grade?', a: `The bundle keeps the 6th, 7th and 8th grade sets in one folder, three days each, for ${money(SP_BUNDLE.price)}.` },
+];
+
+function pageSubPlans() {
+  const crumbs = [{ name: 'Home', url: '/' }, { name: 'Sub Plans' }];
+  const all = SP_GRADES.concat([SP_BUNDLE, SP_FREE]);
+  return head({
+    title: 'Emergency Sub Plans for Middle School Math | 6th, 7th & 8th Grade',
+    desc: 'No-prep emergency math sub plans for 6th, 7th and 8th grade: three self-checking days per grade that review the grade before, plus a free 3-day packet to try.',
+    path: 'sub-plans.html',
+    ogImage: SITE_URL + SP_BUNDLE.img,
+    jsonld: jsonld(breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'Sub Plans', url: '/sub-plans.html' }]),
+      faqSchema(SP_FAQ),
+      itemListSchema('Emergency math sub plans', all.map(p => ({ url: p.url, name: p.title }))),
+      ...videoSchema(all.map(p => ({ video: p.video, poster: p.poster, name: `${p.title}: 20-second preview`, desc: 'A 20-second look inside the no-prep, self-checking emergency math sub plans.' })))),
+  }) + nav('sub-plans') + `
+<main id="main">
+  ${breadcrumb(crumbs)}
+  ${crHero('Emergency sub plans', 'Math sub plans that check themselves',
+    'Three no-prep days per grade for the morning you wake up sick. Every activity tells students whether they are right, so nobody has to grade and the class keeps doing real math, even with a substitute who does not teach math.',
+    `<a class="btn btn--primary" href="#grades">Choose your grade ${ICON.arrow}</a><a class="btn btn--ghost cr-btn--light" href="${esc(SP_FREE.url)}" target="_blank" rel="noopener">Free 3-day packet ${ICON.ext}</a>`)}
+
+  <section class="section">
+    <div class="wrap">
+      ${secHead('Three days, one routine', 'Every grade runs the same three days', 'Each day opens with a 5-minute warm-up and ends with a three-level Challenge Round, and each one is designed for 45 to 50 minutes.')}
+      <ol class="cr-roles">${SP_DAYS.map(([d, t, x], i) => `<li class="cr-role reveal"><span class="cr-role__n">${i + 1}</span><h3>${esc(t)}</h3><p>${esc(x)}</p></li>`).join('')}</ol>
+    </div>
+  </section>
+
+  <section class="section cr-alt" id="grades">
+    <div class="wrap">
+      ${secHead('Choose your grade', 'Each grade reviews the one before', 'So the plans work in any week of the year. Press play for a 20-second look inside each set.')}
+      <div class="cr-grid vid-grid">
+        ${SP_GRADES.map(p => vidCard({ url: p.url, video: p.video, poster: p.poster, accent: p.accent, name: `Emergency Sub Plans ${p.grade} Math`, kicker: `3 days · reviews ${p.prior} · ${money(p.price)}`, cta: 'View on TPT' })).join('')}
+        ${vidCard({ url: SP_BUNDLE.url, video: SP_BUNDLE.video, poster: SP_BUNDLE.poster, feature: true, name: 'Middle School Math Sub Plans Bundle', kicker: `9 days · 6th, 7th & 8th grade · ${money(SP_BUNDLE.price)}`, desc: 'All three grade sets in one folder, three days each, with a Start Here page for the whole bundle.' })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cr-split">
+      <div>
+        ${secHead('In every grade', 'Everything the substitute needs')}
+        <ul class="cr-list">${SP_INCLUDED.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <div class="cr-hero__actions" style="margin-top:1.2rem">${SP_GRADES.map(p => tptBtn(p, `${p.grade.replace(' Grade', '')} grade`, 'btn--ghost')).join('')}</div>
+      </div>
+      <figure class="cr-split__img reveal"><img src="${SP_BY_GRADE[6].img}" alt="6th grade emergency math sub plans, printed and on a clipboard" width="640" height="640" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="section cr-alt" id="free">
+    <div class="wrap cr-split">
+      <div>
+        ${secHead('Try it first', 'A free 3-day packet', 'Three days of middle school math for a 6th, 7th or 8th grade class: a Math Detective logic grid, a Math Mystery whose answers spell a secret message and a Math Maze Race, with teacher directions and one answer key page for all three days. Nothing needs a computer.')}
+        <div class="cr-hero__actions">${tptBtn(SP_FREE, 'Get it free on TPT')}<a class="cr-link" href="${SP_FREE.page}">About the free packet ${ICON.arrow}</a></div>
+      </div>
+      <figure class="cr-split__img vid-figure reveal"><video controls playsinline preload="none" poster="${SP_FREE.poster}" width="1280" height="720" aria-label="Free 3-day emergency math sub plan: 20-second preview"><source src="${SP_FREE.video}" type="video/mp4"></video></figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cr-cta">
+      <div><span class="eyebrow">When you're back</span><h2>Pick up with the daily warm-up</h2><p>Four spiral-review problems a day, so the class settles straight back into the routine.</p></div>
+      <a class="btn btn--primary" href="/warm-ups.html">See the warm-ups ${ICON.arrow}</a>
+    </div>
+  </section>
+
+  <section class="section cr-alt">
+    <div class="wrap cr-cta">
+      <div><span class="eyebrow">For the last weeks of school</span><h2>End of year review and final exam</h2><p>A review of every unit and a final test in two forms, with worked answer keys, for 6th, 7th and 8th grade.</p></div>
+      <a class="btn btn--primary" href="/end-of-year-review.html">See the end of year review ${ICON.arrow}</a>
+    </div>
+  </section>
+
+  ${faqBlock(SP_FAQ, 'Sub plan questions')}
+  ${noteBand()}
+</main>
+${VID_SCRIPT}
+` + footer() + scripts();
+}
+
+/* ============================================================================
+   END OF YEAR REVIEW AND TEST   (new v1.28.0 · 2026-12-05)
+   Four listings posted Dec 5 2026: 6th, 7th, 8th and the 6-8 bundle. Titles, URLs and prices from data/live_tpt.json;
+   every fact below is stated in the posted descriptions (Drive Uploads/eoy-review-listings-2026-12-04). Covers are
+   the real-photo image 1 (assets/images/eoy, 640px); videos are the TPT preview videos at 720p (assets/videos/eoy-*).
+   The free option is the three End-of-Year Skills Checks (RC.eoy6/7/8).
+   ============================================================================ */
+const EOY_VIDEO_DATE = '2026-12-05';
+const eoyItem = o => ({ ...o, ...liveTpt(o.id), img: `/assets/images/eoy/${o.key}.jpg`, video: `/assets/videos/eoy-${o.key}.mp4`, poster: `/assets/videos/eoy-${o.key}.jpg` });
+const EOY_GRADES = [
+  { key: 'g6', id: '18641483', g: 6, grade: '6th Grade', accent: 'teal', review: 36, units: ['Number Fluency & Number Theory', 'Fraction Operations', 'Ratios & Rates', 'Percents & Unit Conversions', 'Rational Numbers & the Coordinate Plane', 'Expressions', 'Equations & Inequalities', 'Area, Surface Area & Volume', 'Statistics'],
+    calc: 'No question needs a calculator; every computation works by hand.', freeRc: 'eoy6' },
+  { key: 'g7', id: '18641507', g: 7, grade: '7th Grade', accent: 'coral', review: 36, units: ['Integers', 'Rational Number Operations', 'Expressions', 'Equations & Inequalities', 'Proportional Relationships', 'Percents', 'Geometry', 'Statistics', 'Probability'],
+    calc: 'No question needs a calculator; every computation works by hand.', freeRc: 'eoy7' },
+  { key: 'g8', id: '18641548', g: 8, grade: '8th Grade', accent: 'navy', review: 40, units: ['Real Numbers', 'Exponents & Scientific Notation', 'Linear Equations', 'Slope & Linear Relationships', 'Functions', 'Systems of Equations', 'Transformations & Congruence', 'Similarity & Angles', 'Pythagorean Theorem & Volume', 'Bivariate Statistics'],
+    calc: 'A calculator is allowed; most questions work by hand, and it helps with a square root rounded to the nearest tenth.', freeRc: 'eoy8' },
+].map(eoyItem);
+const EOY_BUNDLE = eoyItem({ key: 'bundle', id: '18641586', grade: '6th, 7th & 8th Grade', accent: 'forest' });
+const EOY_BY_GRADE = { 6: EOY_GRADES[0], 7: EOY_GRADES[1], 8: EOY_GRADES[2] };
+const EOY_FREE_PAGE = { eoy6: '/free/6th-grade-math-end-of-year-review-free.html', eoy7: '/free/7th-grade-math-end-of-year-review-free.html', eoy8: '/free/8th-grade-math-pre-algebra-end-of-year-review-free.html' };
+const EOY_STEPS = [
+  ['Review every unit', 'Give the End of Year Review over two or three class periods, a few units at a time. Students rate a skills checklist before and after, and the units they mark Need help are the ones to go over again.'],
+  ['Give the final test', 'Form A takes one or two periods, about 70 to 90 minutes in all: 30 questions and 45 points, every unit in order, with 14 multiple choice, 6 select all, 7 short answer and 3 constructed response.'],
+  ['Reteach and retake', 'The item analysis points each question to the lesson to reteach from. Form B is the parallel form for retakes or a second class.'],
+];
+const EOY_INCLUDED = [
+  '<strong>A Teacher Guide</strong> with a blueprint that lists each unit’s lessons, standards and question numbers, how to use it in the last weeks, and how each question is scored',
+  '<strong>End of Year Review:</strong> four questions from every unit (36 in 6th and 7th grade, 40 in 8th grade), with a skills checklist students rate before and after',
+  '<strong>End of Year Test, Form A:</strong> 30 questions, 45 points, every unit in order',
+  '<strong>End of Year Test, Form B:</strong> question n tests the same unit, lesson, skill and standard as on Form A, with new numbers and contexts',
+  '<strong>Worked answer keys</strong> for the Review and both forms: every answer computed and explained, a why-not note on each wrong choice, and a scoring guide for the constructed responses',
+  '<strong>An item analysis</strong> for each form by unit and standard, pointing each question to the lesson to reteach from, plus a class grid',
+  '<strong>Color and InkSaver PDFs</strong> (41 pages in the color set) and editable Word files of the Review and both test forms',
+];
+const EOY_FAQ = [
+  { q: 'How long does the end of year review and test take?', a: 'Give the Review over two or three class periods, a few units at a time, then Form A in one or two periods, about 70 to 90 minutes in all. Each grade’s test has a natural place to split it across two days.' },
+  { q: 'What is Form B for?', a: 'Retakes or a second class. Question n on Form B tests the same unit, lesson, skill and standard as on Form A, with new numbers and contexts.' },
+  { q: 'Can students use a calculator?', a: 'In 6th and 7th grade no question needs a calculator; every computation works by hand. In 8th grade a calculator is allowed; most questions work by hand, and it helps with a square root rounded to the nearest tenth.' },
+  { q: 'Can I edit the tests?', a: 'Yes. The Review and both test forms come as editable Word files, alongside the color and InkSaver PDFs.' },
+  { q: 'Is there a free version to try first?', a: 'Yes. Each grade has a free one-period End of Year Skills Check, so you can see the question style before you buy.' },
+];
+
+function pageEoyReview() {
+  const crumbs = [{ name: 'Home', url: '/' }, { name: 'End of Year Review' }];
+  const all = EOY_GRADES.concat([EOY_BUNDLE]);
+  const cards = EOY_GRADES.map(p => `<article class="cr-check cr-check--${p.accent} reveal" id="${p.key}">
+      <a class="cr-check__img" href="${esc(p.url)}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true"><img src="${p.img}" alt="" width="640" height="640" loading="lazy" decoding="async"></a>
+      <div class="cr-check__body">
+        <span class="cr-tile__kicker">${p.review}-question review · Forms A &amp; B · ${p.pages} pages · ${money(p.price)}</span>
+        <h3>${esc(p.grade)} Math End of Year Review and Test</h3>
+        <p>Four review questions from each of the ${p.units.length} units of the <a href="${CUR[String(p.g)] ? CUR[String(p.g)].hub : '/catalog.html'}">${esc(p.grade.replace('Grade', 'grade'))} math curriculum</a>, then a final test in two forms. ${esc(p.calc)}</p>
+        <ul class="cr-domains">${p.units.map((u, i) => `<li>Unit ${i + 1}: ${esc(u)}</li>`).join('')}</ul>
+        <div class="cr-check__actions">${tptBtn(p, 'View on TPT')}<a class="cr-link" href="${EOY_FREE_PAGE[p.freeRc]}">Free ${esc(p.grade.replace('Grade', 'grade'))} skills check ${ICON.arrow}</a></div>
+      </div>
+    </article>`).join('\n');
+  return head({
+    title: '6th, 7th & 8th Grade Math End of Year Review and Final Exam',
+    desc: 'Math end of year review and final exam for 6th, 7th and 8th grade: a review of every unit, Test Forms A and B, worked keys and an item analysis, plus free checks.',
+    path: 'end-of-year-review.html',
+    ogImage: SITE_URL + EOY_BUNDLE.img,
+    jsonld: jsonld(breadcrumbSchema([{ name: 'Home', url: '/' }, { name: 'End of Year Review', url: '/end-of-year-review.html' }]),
+      faqSchema(EOY_FAQ),
+      itemListSchema('Math end of year review and final exams', all.map(p => ({ url: p.url, name: p.title }))
+        .concat(['eoy6', 'eoy7', 'eoy8'].map(k => ({ url: RC[k].url, name: RC[k].title })))),
+      ...videoSchema(all.map(p => ({ video: p.video, poster: p.poster, name: `${p.title}: 20-second preview`, desc: 'A 20-second look inside the math end of year review and final test, Forms A and B, with worked answer keys.' })), EOY_VIDEO_DATE)),
+  }) + nav('end-of-year-review') + `
+<main id="main">
+  ${breadcrumb(crumbs)}
+  ${crHero('End of year review and final exam', 'One more pass through every unit, then a final test',
+    'For the last weeks of 6th, 7th and 8th grade math: a review with four questions from every unit, then a final exam in two parallel forms, so you see what stuck and know what to reteach before summer.',
+    `<a class="btn btn--primary" href="#grades">Choose your grade ${ICON.arrow}</a><a class="btn btn--ghost cr-btn--light" href="#free">Free skills checks ${ICON.arrow}</a>`)}
+
+  <section class="section">
+    <div class="wrap">
+      ${secHead('How it works', 'Review, test, reteach', 'The same three steps in every grade.')}
+      <ol class="cr-roles">${EOY_STEPS.map(([t, x], i) => `<li class="cr-role reveal"><span class="cr-role__n">${i + 1}</span><h3>${esc(t)}</h3><p>${esc(x)}</p></li>`).join('')}</ol>
+    </div>
+  </section>
+
+  <section class="section cr-alt" id="grades">
+    <div class="wrap">
+      ${secHead('Choose your grade', 'Every question comes from a lesson in the curriculum', 'The item analysis names that lesson, so reteaching starts from a page you already have.')}
+      <div class="cr-checks">${cards}</div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cr-split">
+      <div>
+        ${secHead('In every grade', 'What the download holds')}
+        <ul class="cr-list">${EOY_INCLUDED.map(x => `<li>${x}</li>`).join('')}</ul>
+      </div>
+      <figure class="cr-split__img reveal"><img src="${EOY_BY_GRADE[6].img}" alt="6th grade math end of year review and final test Form A, printed" width="640" height="640" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="section cr-alt" id="bundle">
+    <div class="wrap cr-split">
+      <div>
+        ${secHead(`All three grades · ${money(EOY_BUNDLE.price)}`, 'Middle School Math End of Year Review Bundle',
+          `6th, 7th and 8th grade, each with a full review and a two-form final test in one matching format, so one teacher or a whole team can give them the same way. ${EOY_BUNDLE.pages} pages in all.`)}
+        ${tptBtn(EOY_BUNDLE, 'View the bundle on TPT')}
+      </div>
+      <figure class="cr-split__img reveal"><img src="${EOY_BUNDLE.img}" alt="Middle school math end of year review bundle: 6th, 7th and 8th grade final exams" width="640" height="640" loading="lazy" decoding="async"></figure>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      ${secHead('See inside', 'Watch each set in 20 seconds', 'Press play for a look at the real pages.')}
+      <div class="cr-grid vid-grid">
+        ${EOY_GRADES.map(p => vidCard({ url: p.url, video: p.video, poster: p.poster, accent: p.accent, name: `${p.grade} Math End of Year Review`, kicker: `${p.units.length} units · ${money(p.price)}` })).join('')}
+        ${vidCard({ url: EOY_BUNDLE.url, video: EOY_BUNDLE.video, poster: EOY_BUNDLE.poster, feature: true, name: 'Middle School Math End of Year Review Bundle', kicker: `6th, 7th & 8th grade · ${money(EOY_BUNDLE.price)}` })}
+      </div>
+    </div>
+  </section>
+
+  <section class="section cr-alt" id="free">
+    <div class="wrap">
+      ${secHead('Free', 'Free end of year skills checks', 'A one-period check for each grade, with an answer key, to see the question style first.')}
+      <div class="cr-grid">
+        ${EOY_GRADES.map(p => wuTile({ url: RC[p.freeRc].url, external: true, img: RC[p.freeRc].img, accent: p.accent, name: `${p.grade} End-of-Year Skills Check`, kicker: 'Free', badge: 'Free', cta: 'Get it free on TPT' })).join('')}
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap cr-cta">
+      <div><span class="eyebrow">Next fall</span><h2>Start the year with a readiness check</h2><p>24 questions on last year’s skills, scored by domain, so you know where your new class stands in the first week.</p></div>
+      <a class="btn btn--primary" href="/readiness.html">See the readiness checks ${ICON.arrow}</a>
+    </div>
+  </section>
+
+  ${faqBlock(EOY_FAQ, 'End of year review questions')}
+  ${noteBand()}
+</main>
+${VID_SCRIPT}
+` + footer() + scripts();
+}
+
+/* Grade hubs 6-8: the grade's end of year review and emergency sub plans (Dec 5 2026). */
+function gradeAlsoBand(C) {
+  const e = EOY_BY_GRADE[C.grade], s = SP_BY_GRADE[C.grade];
+  if (!e || !s) return '';
+  const lab = `${C.ord} grade`;
+  return `<section class="section">
+    <div class="wrap">
+      ${secHead(`Also for ${lab}`, 'For the end of the year and the days you are out')}
+      <div class="cr-grid">
+        ${wuTile({ url: `/end-of-year-review.html#${e.key}`, img: e.img, accent: C.accent, name: `${C.ord} Grade Math End of Year Review`, kicker: `${e.review}-question review · Test Forms A & B`, desc: 'A review of every unit, then a final test in two forms, with worked keys and an item analysis.', cta: 'See what it covers' })}
+        ${wuTile({ url: '/sub-plans.html#grades', img: s.img, accent: C.accent, name: `Emergency Sub Plans ${C.ord} Grade Math`, kicker: `3 days · reviews ${s.prior}`, desc: 'Three no-prep, self-checking days for a substitute, any week of the year.', cta: 'See the three days' })}
+      </div>
+    </div>
+  </section>`;
 }
 
 
@@ -5580,6 +5880,7 @@ function pageCurHub(C) {
       </div>
     </div>
   </section>
+  ${gradeAlsoBand(C)}
   ${codes.some(c => STD_PAGE_OF_CODE[c]) ? `<section class="section">
     <div class="wrap">
       ${secHead('Teaching notes', `${C.ord} grade standards, explained`, 'How to explain each standard, worked examples and the mistakes students make.')}
@@ -5775,7 +6076,7 @@ function pageAlgebra1Sheet(s, prev, next) {
      stored one gets today's date. Commit data/sitemap-dates.json after a build that changes pages, so
      the Netlify build sees the same dates. */
 function sitemapUrls() {
-  const pages = ['', 'catalog.html', 'warm-ups.html', 'readiness.html', 'algebra-1.html', '5th-grade.html', 'word-wall.html', 'grade-6.html', 'grade-7.html', 'grade-8.html', 'free.html', 'get-started.html', 'about.html', 'contact.html'];
+  const pages = ['', 'catalog.html', 'warm-ups.html', 'readiness.html', 'end-of-year-review.html', 'sub-plans.html', 'algebra-1.html', '5th-grade.html', 'word-wall.html', 'grade-6.html', 'grade-7.html', 'grade-8.html', 'free.html', 'get-started.html', 'about.html', 'contact.html'];
   const main = pages.map(p => `/${p}`)
     .concat(WU.courses.map(c => `/warm-ups/${c.slug}.html`))
     .concat(ICAN_SETS.map(st => `/i-can/${st.slug}.html`))
@@ -5898,12 +6199,11 @@ const RETIRED_BUNDLE_REDIRECTS = [
   ['/free/combining-like-terms-grade-7.html', '/free/combining-like-terms.html'],
   ['/free/combining-like-terms-grade-7', '/free/combining-like-terms.html'],
 ].map(([from, to]) => `${from}   ${to}   301!`).join('\n') + '\n';
-// RETIRED LINES (2026-10-12). Greg deactivated whole product lines on TPT: interactive notebooks, money
+// RETIRED LINES (2026-10-12). (The paid sub plans came back on TPT Dec 4 2026, so /sub-plans is a page again.) Greg deactivated whole product lines on TPT: interactive notebooks, money
 // labs / consumer math, activity packs / mazes / escape rooms, anchor charts and posters, the paid sub plans,
 // every word wall (free samplers too), mystery pictures and Mistake of the Week. Their pages are gone; each
 // old URL 301s to the closest live page so Google results and old pins still land somewhere useful.
 const RETIRED_LINE_REDIRECTS = [
-  ['/sub-plans', '/free.html'],                    // only the free 3-day sub plan is left; it is on /free.html
   ['/mistake-of-the-week', '/warm-ups.html'],      // MOTW was a warm-up routine
   ['/activity-packs', '/catalog.html'],            // same topics, taught by the 4-in-1 Skill Sheets
   ['/mystery-pictures', '/catalog.html'],
@@ -5960,6 +6260,8 @@ write('get-started.html', pageGetStarted());
 write('warm-ups.html', pageWarmupsHub());
 WU.courses.forEach(c => write(`warm-ups/${c.slug}.html`, pageWarmupsCourse(c)));
 write('readiness.html', pageReadiness());
+write('end-of-year-review.html', pageEoyReview());
+write('sub-plans.html', pageSubPlans());
 write('tiktok.html', pageTiktok());
 write('algebra-1.html', pageAlgebra1Hub());
 A1_UNITS.forEach((u, i) => write(u.pageUrl.slice(1), pageAlgebra1Unit(u, A1_UNITS[i - 1], A1_UNITS[i + 1])));
@@ -6012,9 +6314,10 @@ if (fs.existsSync(SRC_SITE_IMGS)) {
 }
 
 // Warm-ups, readiness, Algebra 1, lesson covers and the grade 5-8 unit covers (written by the state-testing exporters).
-// motw, subplans, money, mystery and activities are retired lines (2026-10-12) and are no longer copied; ican since
+// motw, money, mystery and activities are retired lines (2026-10-12) and are no longer copied (subplans is back Dec 5 2026,
+// with eoy, the end of year review covers); ican since
 // Oct 20 2026; grade5 since Oct 29 2026 (replaced by curricula).
-['warmups', 'readiness', 'algebra1', 'thumbs_v5', 'curricula'].forEach(dir => {
+['warmups', 'readiness', 'algebra1', 'thumbs_v5', 'curricula', 'subplans', 'eoy'].forEach(dir => {
   const src = path.join(ROOT, 'assets', 'images', dir);
   if (!fs.existsSync(src)) return;
   fs.readdirSync(src).filter(f => /\.(jpe?g|png)$/i.test(f)).forEach(f => copy(path.join('assets/images', dir, f), path.join('assets/images', dir, f)));

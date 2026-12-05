@@ -1,7 +1,7 @@
 {
  "source": "TPT store crawl (live_all.json), written by tools/live_refresh.js",
  "crawled": "2026-11-10",
- "count": 527,
+ "count": 535,
  "items": {
   "16163674": {
    "title": "6th Grade Math Warm-Ups First 20 Days | Bell Ringers | Printable + Google Slides",
@@ -3306,6 +3306,42 @@
    "kind": "BundleResource",
    "free": false
   },
+  "17666286": {
+   "title": "Emergency Sub Plans 6th Grade Math | 3 Days No Prep Self-Checking Review",
+   "url": "https://www.teacherspayteachers.com/Product/Emergency-Sub-Plans-6th-Grade-Math-3-Days-No-Prep-Self-Checking-Review-17666286",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 17,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "17666324": {
+   "title": "Emergency Sub Plans 7th Grade Math | 3 Days No Prep Self-Checking Review",
+   "url": "https://www.teacherspayteachers.com/Product/Emergency-Sub-Plans-7th-Grade-Math-3-Days-No-Prep-Self-Checking-Review-17666324",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 17,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "17666348": {
+   "title": "Emergency Sub Plans 8th Grade Math | 3 Days No Prep Self-Checking Review",
+   "url": "https://www.teacherspayteachers.com/Product/Emergency-Sub-Plans-8th-Grade-Math-3-Days-No-Prep-Self-Checking-Review-17666348",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 17,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "17666366": {
+   "title": "Emergency Sub Plans Middle School Math Bundle | 6th 7th 8th Grade 9 Days No Prep",
+   "url": "https://www.teacherspayteachers.com/Product/Emergency-Sub-Plans-Middle-School-Math-Bundle-6th-7th-8th-Grade-9-Days-No-Prep-17666366",
+   "price": 19.99,
+   "list": 23.97,
+   "pages": 51,
+   "kind": "BundleResource",
+   "free": false
+  },
   "17735881": {
    "title": "Grades 3-5 Indiana ILEARN Math Checkpoint 2 FREE Practice | Test Prep 26-27",
    "url": "https://www.teacherspayteachers.com/Product/Grades-3-5-Indiana-ILEARN-Math-Checkpoint-2-FREE-Practice-Test-Prep-26-27-17735881",
@@ -4743,6 +4779,42 @@
    "price": 58.99,
    "list": 78.48,
    "pages": 340,
+   "kind": "BundleResource",
+   "free": false
+  },
+  "18641483": {
+   "title": "6th Grade Math End of Year Review | Final Exam Test Forms A & B + Answer Keys",
+   "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Math-End-of-Year-Review-Final-Exam-Test-Forms-A-B-Answer-Keys-18641483",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 41,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "18641507": {
+   "title": "7th Grade Math End of Year Review | Final Exam Test Forms A & B + Answer Keys",
+   "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Math-End-of-Year-Review-Final-Exam-Test-Forms-A-B-Answer-Keys-18641507",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 41,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "18641548": {
+   "title": "8th Grade Math End of Year Review | Final Exam Test Forms A & B + Answer Keys",
+   "url": "https://www.teacherspayteachers.com/Product/8th-Grade-Math-End-of-Year-Review-Final-Exam-Test-Forms-A-B-Answer-Keys-18641548",
+   "price": 7.99,
+   "list": 7.99,
+   "pages": 41,
+   "kind": "DigitalDownloadResource",
+   "free": false
+  },
+  "18641586": {
+   "title": "Middle School Math End of Year Review Bundle | 6th 7th 8th Grade Final Exams",
+   "url": "https://www.teacherspayteachers.com/Product/Middle-School-Math-End-of-Year-Review-Bundle-6th-7th-8th-Grade-Final-Exams-18641586",
+   "price": 19.99,
+   "list": 23.97,
+   "pages": 123,
    "kind": "BundleResource",
    "free": false
   }
