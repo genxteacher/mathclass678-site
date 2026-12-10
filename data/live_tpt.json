@@ -1,5 +1,5 @@
 {
- "source": "TPT store crawl (live_all.json), written by tools/live_refresh.js",
+ "source": "TPT store crawl Nov 10 2026, plus 6 ILEARN price changes read live Dec 9 2026 (bundle list = sum of current single prices)",
  "crawled": "2026-11-10",
  "count": 535,
  "items": {
@@ -735,8 +735,8 @@
   "17290039": {
    "title": "3rd Grade Indiana ILEARN Math Summative Practice Test | Test Prep SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Test-Prep-SY26-27-17290039",
-   "price": 9,
-   "list": 9,
+   "price": 12.99,
+   "list": 12.99,
    "pages": 23,
    "kind": "DigitalDownloadResource",
    "free": false
@@ -745,7 +745,7 @@
    "title": "3rd Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17290059",
    "price": 39.49,
-   "list": 50,
+   "list": 53.99,
    "pages": 196,
    "kind": "BundleResource",
    "free": false
@@ -771,8 +771,8 @@
   "17292189": {
    "title": "4th Grade Indiana ILEARN Math Summative Practice Test | Test Prep SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Test-Prep-SY26-27-17292189",
-   "price": 9,
-   "list": 9,
+   "price": 12.99,
+   "list": 12.99,
    "pages": 24,
    "kind": "DigitalDownloadResource",
    "free": false
@@ -781,7 +781,7 @@
    "title": "4th Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17292203",
    "price": 41.49,
-   "list": 52.5,
+   "list": 56.49,
    "pages": 223,
    "kind": "BundleResource",
    "free": false
@@ -807,8 +807,8 @@
   "17296484": {
    "title": "5th Grade Indiana ILEARN Math Summative Practice Test | Test Prep SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Test-Prep-SY26-27-17296484",
-   "price": 9,
-   "list": 9,
+   "price": 12.99,
+   "list": 12.99,
    "pages": 24,
    "kind": "DigitalDownloadResource",
    "free": false
@@ -817,7 +817,7 @@
    "title": "5th Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17296487",
    "price": 39.49,
-   "list": 50,
+   "list": 53.99,
    "pages": 215,
    "kind": "BundleResource",
    "free": false
@@ -825,8 +825,8 @@
   "17304777": {
    "title": "6th Grade Indiana ILEARN Math Checkpoint 2 Practice | Test Prep & Review SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Checkpoint-2-Practice-Test-Prep-Review-SY26-27-17304777",
-   "price": 21,
-   "list": 21,
+   "price": 16.99,
+   "list": 16.99,
    "pages": 71,
    "kind": "DigitalDownloadResource",
    "free": false
@@ -843,8 +843,8 @@
   "17304780": {
    "title": "6th Grade Indiana ILEARN Math Summative Practice Test | Test Prep SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Test-Prep-SY26-27-17304780",
-   "price": 9,
-   "list": 9,
+   "price": 12.99,
+   "list": 12.99,
    "pages": 21,
    "kind": "DigitalDownloadResource",
    "free": false
@@ -853,7 +853,7 @@
    "title": "6th Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17304790",
    "price": 45.49,
-   "list": 57,
+   "list": 56.98,
    "pages": 187,
    "kind": "BundleResource",
    "free": false
@@ -898,7 +898,7 @@
    "title": "Grades 3-5 Indiana ILEARN Math Practice Tests Bundle | All 3 Grades SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/Grades-3-5-Indiana-ILEARN-Math-Practice-Tests-Bundle-All-3-Grades-SY26-27-17305919",
    "price": 106.49,
-   "list": 152.5,
+   "list": 164.47,
    "pages": 634,
    "kind": "BundleResource",
    "free": false
@@ -907,7 +907,7 @@
    "title": "Grades 6-8 Indiana ILEARN Math Practice Tests Bundle | All 3 Grades SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/Grades-6-8-Indiana-ILEARN-Math-Practice-Tests-Bundle-All-3-Grades-SY26-27-17305934",
    "price": 119.49,
-   "list": 171,
+   "list": 170.98,
    "pages": 721,
    "kind": "BundleResource",
    "free": false
@@ -916,7 +916,7 @@
    "title": "Grades 3-8 Indiana ILEARN Math Practice Tests Bundle | All 6 Grades SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/Grades-3-8-Indiana-ILEARN-Math-Practice-Tests-Bundle-All-6-Grades-SY26-27-17305954",
    "price": 209.99,
-   "list": 323.5,
+   "list": 335.45,
    "pages": 1355,
    "kind": "BundleResource",
    "free": false
@@ -1609,7 +1609,7 @@
    "title": "5th Grade Indiana ILEARN Math COMPLETE System | Practice Tests + Reteach SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Indiana-ILEARN-Math-COMPLETE-System-Practice-Tests-Reteach-SY26-27-17442464",
    "price": 76.49,
-   "list": 102.47,
+   "list": 106.46,
    "pages": 378,
    "kind": "BundleResource",
    "free": false
@@ -1672,7 +1672,7 @@
    "title": "3rd Grade Indiana ILEARN Math COMPLETE System | Practice Tests + Reteach SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Indiana-ILEARN-Math-COMPLETE-System-Practice-Tests-Reteach-SY26-27-17450133",
    "price": 76.99,
-   "list": 103.97,
+   "list": 107.96,
    "pages": 357,
    "kind": "BundleResource",
    "free": false
@@ -1770,8 +1770,8 @@
   "17455625": {
    "title": "6th Grade Indiana ILEARN Math Checkpoint 2 Bundle | Practice + Reteach SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Checkpoint-2-Bundle-Practice-Reteach-SY26-27-17455625",
-   "price": 31.99,
-   "list": 40.49,
+   "price": 28.99,
+   "list": 36.48,
    "pages": 129,
    "kind": "BundleResource",
    "free": false
@@ -1798,7 +1798,7 @@
    "title": "6th Grade Indiana ILEARN Math COMPLETE System | Checkpoints & Reteach SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-COMPLETE-System-Checkpoints-Reteach-SY26-27-17455718",
    "price": 80.99,
-   "list": 110.97,
+   "list": 110.95,
    "pages": 340,
    "kind": "BundleResource",
    "free": false
@@ -1861,7 +1861,7 @@
    "title": "4th Grade Indiana ILEARN Math COMPLETE System | Practice Tests + Reteach SY26-27",
    "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Indiana-ILEARN-Math-COMPLETE-System-Practice-Tests-Reteach-SY26-27-17456828",
    "price": 79.49,
-   "list": 107.97,
+   "list": 111.96,
    "pages": 398,
    "kind": "BundleResource",
    "free": false
@@ -4732,7 +4732,7 @@
    "title": "5th Grade Indiana ILEARN Math Rest-of-Year Bundle | Checkpoints 2-3 + Summative",
    "url": "https://www.teacherspayteachers.com/Product/5th-Grade-Indiana-ILEARN-Math-Rest-of-Year-Bundle-Checkpoints-2-3-Summative-18273894",
    "price": 57.99,
-   "list": 77.48,
+   "list": 81.47,
    "pages": 303,
    "kind": "BundleResource",
    "free": false
@@ -4741,7 +4741,7 @@
    "title": "6th Grade Indiana ILEARN Math Rest-of-Year Bundle | Checkpoints 2-3 + Summative",
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Rest-of-Year-Bundle-Checkpoints-2-3-Summative-18273937",
    "price": 58.99,
-   "list": 78.98,
+   "list": 78.96,
    "pages": 240,
    "kind": "BundleResource",
    "free": false
@@ -4750,7 +4750,7 @@
    "title": "3rd Grade Indiana ILEARN Math Rest-of-Year Bundle | Checkpoints 2-3 + Summative",
    "url": "https://www.teacherspayteachers.com/Product/3rd-Grade-Indiana-ILEARN-Math-Rest-of-Year-Bundle-Checkpoints-2-3-Summative-18274477",
    "price": 56.49,
-   "list": 75.48,
+   "list": 79.47,
    "pages": 275,
    "kind": "BundleResource",
    "free": false
@@ -4759,7 +4759,7 @@
    "title": "4th Grade Indiana ILEARN Math Rest-of-Year Bundle | Checkpoints 2-3 + Summative",
    "url": "https://www.teacherspayteachers.com/Product/4th-Grade-Indiana-ILEARN-Math-Rest-of-Year-Bundle-Checkpoints-2-3-Summative-18274509",
    "price": 59.49,
-   "list": 79.48,
+   "list": 83.47,
    "pages": 316,
    "kind": "BundleResource",
    "free": false
