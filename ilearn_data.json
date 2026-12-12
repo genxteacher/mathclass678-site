@@ -1648,7 +1648,7 @@
     },
     {
      "code": "8.GM.3",
-     "title": "The Pythagorean Theorem, including the 3-D box diagonal"
+     "title": "The Pythagorean Theorem in two dimensions"
     }
    ],
    "standards_all": false,
@@ -1735,7 +1735,7 @@
     },
     {
      "code": "8.GM.3",
-     "title": "The Pythagorean Theorem, including the 3-D box diagonal"
+     "title": "The Pythagorean Theorem in two dimensions"
     },
     {
      "code": "8.NS.1",
@@ -2627,7 +2627,7 @@
     },
     {
      "code": "8.GM.3",
-     "title": "The Pythagorean Theorem, including the 3-D box diagonal"
+     "title": "The Pythagorean Theorem in two dimensions"
     }
    ],
    "reassessment": 20,
@@ -3608,7 +3608,7 @@
     },
     {
      "code": "8.GM.3",
-     "title": "The Pythagorean Theorem, including the 3-D box diagonal"
+     "title": "The Pythagorean Theorem in two dimensions"
     }
    ],
    "standards_all": false,
