@@ -1,3550 +1,3550 @@
 {
  "/": {
-  "hash": "f33773f816d6636e292b16e8d391b4a150359fcc",
+  "hash": "334b7841e1c044393f829ef05b6699574c87731b",
   "date": "2026-12-12"
  },
  "/5th-grade.html": {
-  "hash": "14aec5bcbb7d4075f1300ad8ef482a5766aaef24",
-  "date": "2026-12-05"
+  "hash": "dd928db33a3f3ffffd9c8d102270d9a01be99c42",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-1-place-value-powers-of-ten.html": {
-  "hash": "0a6bd89620140da61bca484bd16bafa9e5deeb9a",
-  "date": "2026-12-05"
+  "hash": "7bc4b1dbf5661f49744978931a70d5c81f4b0f2f",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-10-geometry-the-coordinate-plane.html": {
-  "hash": "fd72905d8218eabb36ae1fd21121a93afbf87aff",
-  "date": "2026-12-05"
+  "hash": "3725df959718eafa3b3a67369531a96188202fd4",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-2-multiplying-whole-numbers.html": {
-  "hash": "e828dc342683ea06064008a73622155961b44f77",
-  "date": "2026-12-05"
+  "hash": "2007c66954bf186e22db0e588838df87e79e8ddc",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-3-dividing-whole-numbers.html": {
-  "hash": "abfb65bd0ac2bba070675f8eab6cf9872d3ca2fc",
-  "date": "2026-12-05"
+  "hash": "a79fbc12546d79d6a4219a893f9f5084d00aca93",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-4-decimal-operations.html": {
-  "hash": "c227e51630bc81db5749d43cfec9f5e9e397ef55",
-  "date": "2026-12-05"
+  "hash": "b66d97a45b2010a7e459e019c21929f273fb3995",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-5-adding-subtracting-fractions.html": {
-  "hash": "9a5fe9184f512ffd08b081b452f52ea65a334363",
-  "date": "2026-12-05"
+  "hash": "1db732efb9d2d59eb6abfe8cf10e36ce1b94beb1",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-6-multiplying-fractions.html": {
-  "hash": "08aefc4d6a042e58b05f6fb557a0ae76684faa76",
-  "date": "2026-12-05"
+  "hash": "b80f692f669b3ba8dba68c6c7e23b889f590706a",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-7-dividing-fractions.html": {
-  "hash": "62d18e4e11050e0cfe63dcdf1d5275344325e2ba",
-  "date": "2026-12-05"
+  "hash": "b5d93b256c6bc771af34d9611d6d861dcab58e87",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-8-expressions-patterns.html": {
-  "hash": "e4a21fd9c1a4832584fb6f7240ac24c211a97f70",
-  "date": "2026-12-05"
+  "hash": "08904415505d319c1232fd4e5c25f50933987d3e",
+  "date": "2026-12-12"
  },
  "/5th-grade/unit-9-measurement-data-volume.html": {
-  "hash": "f96d95f158a791c00a32e1ad4dab8f33ff1c049c",
-  "date": "2026-12-05"
+  "hash": "f0e8519de859f0de040beef0bf0fb7e121f1fcdb",
+  "date": "2026-12-12"
  },
  "/about.html": {
-  "hash": "8efbb2b205bc038e6345416a0e7bb0c873f560e8",
-  "date": "2026-12-05"
+  "hash": "e231eca9bd6b44ccfa2583f9c5b47449b018b4ca",
+  "date": "2026-12-12"
  },
  "/algebra-1.html": {
-  "hash": "87916493ad1c655283307ed1665521c639e93071",
-  "date": "2026-12-05"
+  "hash": "c03c44bcd981237988611c7fd164ef12bf7477de",
+  "date": "2026-12-12"
  },
  "/algebra-1/absolute-value-equations.html": {
-  "hash": "ac9150a6a133a57c2ea6efccce27362fa9c93d5d",
-  "date": "2026-12-05"
+  "hash": "9fb1a43b726f51294f541e5721f8ed04ea460895",
+  "date": "2026-12-12"
  },
  "/algebra-1/absolute-value-inequalities.html": {
-  "hash": "ea372a705e21ac07a68eaee4a49e018a2be2d002",
-  "date": "2026-12-05"
+  "hash": "d3d6b08d3ebfd083dac176ee1bf36318745f7ae9",
+  "date": "2026-12-12"
  },
  "/algebra-1/adding-and-subtracting-polynomials.html": {
-  "hash": "c924cc05157b9e6a1359a9f90e7881ea5b467c9b",
-  "date": "2026-12-05"
+  "hash": "529bb089868876e18cd1f29a3c8bf4a982731197",
+  "date": "2026-12-12"
  },
  "/algebra-1/arithmetic-sequences.html": {
-  "hash": "9319548b69d85f38467a892376bf51b07fdad128",
-  "date": "2026-12-05"
+  "hash": "c32c54bf14a2ecbd5c7bce2a7721b045b8498e2a",
+  "date": "2026-12-12"
  },
  "/algebra-1/average-rate-of-change-for-quadratics.html": {
-  "hash": "9bc97f8f19206db7c85f612ac9dd28df29e2a120",
-  "date": "2026-12-05"
+  "hash": "e806de345952951900aad1e3f492f65d692799ec",
+  "date": "2026-12-12"
  },
  "/algebra-1/choosing-a-factoring-strategy.html": {
-  "hash": "cfd92100ae8701ccf4679ffd997df4d99089c32e",
-  "date": "2026-12-05"
+  "hash": "978c0265095e1499137502f0a9c388c049f30040",
+  "date": "2026-12-12"
  },
  "/algebra-1/choosing-a-method-and-special-systems.html": {
-  "hash": "efe3619d9f30c4b69988ba7cd872e1b4dfdc0680",
-  "date": "2026-12-05"
+  "hash": "ba9a5718592988dcdf8d6f87979efc7148016c15",
+  "date": "2026-12-12"
  },
  "/algebra-1/classifying-polynomials.html": {
-  "hash": "76d753a8e8bcea0b332bf70046e6f01d116862ae",
-  "date": "2026-12-05"
+  "hash": "540526828699c834add3353aaa2ea850ba9ce045",
+  "date": "2026-12-12"
  },
  "/algebra-1/classifying-real-numbers.html": {
-  "hash": "b33224a41053b406b7420ce1c6428cbc06b0cddc",
-  "date": "2026-12-05"
+  "hash": "96f955b9f2f758fa4b94506bd0a7c79959aee785",
+  "date": "2026-12-12"
  },
  "/algebra-1/combining-like-terms-and-the-distributive-property.html": {
-  "hash": "b47d708a3bf001714f901f9de17c843179bb7f70",
-  "date": "2026-12-05"
+  "hash": "b5473d3790093c7a4e35d748798063d52578f79c",
+  "date": "2026-12-12"
  },
  "/algebra-1/comparing-distributions-and-outliers.html": {
-  "hash": "73f1ae59d065221a1f7fb1d34d015d17cc3b32f6",
-  "date": "2026-12-05"
+  "hash": "de3ab94f0ce46969db9f55109e118508c6f520cf",
+  "date": "2026-12-12"
  },
  "/algebra-1/comparing-functions-across-representations.html": {
-  "hash": "5c969c3af8f677701fbd67c6a2458d05fe72ee5f",
-  "date": "2026-12-05"
+  "hash": "c9584728d49e666e5e2ccce96188349ee53f0c1f",
+  "date": "2026-12-12"
  },
  "/algebra-1/completing-the-square-to-find-the-vertex.html": {
-  "hash": "3eac1d406e4e5091ed1e395d826150599fd51fa0",
-  "date": "2026-12-05"
+  "hash": "4905e720f90944fb5a8cef3c6f272ba29b3dcae1",
+  "date": "2026-12-12"
  },
  "/algebra-1/compound-inequalities-and-and-or.html": {
-  "hash": "c067b998246177477110ecdb59c28e3b5b2e5fd9",
-  "date": "2026-12-05"
+  "hash": "e677085f20893df8f1a22387918dfb9d3fe4001c",
+  "date": "2026-12-12"
  },
  "/algebra-1/compound-interest-and-rewriting-rates.html": {
-  "hash": "f5d03ec8bd1899058160578f55a873059ff2a060",
-  "date": "2026-12-05"
+  "hash": "0fad9b3206e93f48843234b7ea03f7da1101fd45",
+  "date": "2026-12-12"
  },
  "/algebra-1/converting-between-forms-of-linear-equations.html": {
-  "hash": "eeb0c348dd5238bb360b703d7d1e9ab2076959c3",
-  "date": "2026-12-05"
+  "hash": "6fe032dfaf471a37bee1145d92e94a36abe3bc5d",
+  "date": "2026-12-12"
  },
  "/algebra-1/correlation-coefficient-and-causation.html": {
-  "hash": "2e9406269c1bcf0383fedbc7a94b25941f3b0873",
-  "date": "2026-12-05"
+  "hash": "a32615c6698616337ed0fc7af301c9c40b3419c6",
+  "date": "2026-12-12"
  },
  "/algebra-1/direct-variation.html": {
-  "hash": "2b0db3e939185a6e5de2dcc957e1a2c4f1a6e5bb",
-  "date": "2026-12-05"
+  "hash": "944b611c59deaeacdb1e645cac3e58461457d51a",
+  "date": "2026-12-12"
  },
  "/algebra-1/dot-plots-histograms-and-box-plots.html": {
-  "hash": "58bffe41486700d1647690f99437ef9eef2b365d",
-  "date": "2026-12-05"
+  "hash": "154a6aefef846a33b5e471fe8a940778a928b6d4",
+  "date": "2026-12-12"
  },
  "/algebra-1/equations-with-fractions-and-decimals.html": {
-  "hash": "40d2b2b73dc80430664846080cae35395ff43387",
-  "date": "2026-12-05"
+  "hash": "0deade7630048444f46aa49d5954cdf626dd9a13",
+  "date": "2026-12-12"
  },
  "/algebra-1/equations-with-variables-on-both-sides.html": {
-  "hash": "3a95eab6a2560689f0574c04c4f0f4df5f3be913",
-  "date": "2026-12-05"
+  "hash": "eb807911fbb5e1c0520bdd2418f12bc1c9c76ecf",
+  "date": "2026-12-12"
  },
  "/algebra-1/evaluating-algebraic-expressions.html": {
-  "hash": "4b4c640a8152b71bba51874aa96b3df6d68d7caa",
-  "date": "2026-12-05"
+  "hash": "e308995af6c41d28fa2649d35b869fdfd243a767",
+  "date": "2026-12-12"
  },
  "/algebra-1/evaluating-functions.html": {
-  "hash": "666b39fa22d85852d693d212af997da25f08e12b",
-  "date": "2026-12-05"
+  "hash": "bb6fec69c2893e7c0329e6ab1336ce0e6ada9fca",
+  "date": "2026-12-12"
  },
  "/algebra-1/exponential-decay-models.html": {
-  "hash": "404ed489e590046a5c628cda35ffc1aa91690363",
-  "date": "2026-12-05"
+  "hash": "404bf6a158bf31fb6f10dd2776c472d9d46ca8bd",
+  "date": "2026-12-12"
  },
  "/algebra-1/exponential-growth-models.html": {
-  "hash": "581355d33e3c4245decfe568b2b236f973dcc746",
-  "date": "2026-12-05"
+  "hash": "c7b243f4feb0af1efc76b5a2e97eb62aa8e1b115",
+  "date": "2026-12-12"
  },
  "/algebra-1/factored-form-and-zeros.html": {
-  "hash": "d2497bfa57e52fe37bb0b9d9992f5a07258b1f5c",
-  "date": "2026-12-05"
+  "hash": "7bfc28b06a8069543398d61349e4f404515d73cf",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-by-grouping.html": {
-  "hash": "d63fd4204367e5b045524d5af03161372e204c2b",
-  "date": "2026-12-05"
+  "hash": "999462c011af728f82383406d4e474aebf9f17a6",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-out-the-greatest-common-factor.html": {
-  "hash": "d5042037fd52fad6f5249be9097dd660cb7623a1",
-  "date": "2026-12-05"
+  "hash": "06c9cebe59c5f17178abe7442d5d81ce28980e3a",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-perfect-square-trinomials.html": {
-  "hash": "fcab59980e7fe19d81ff855de38df19e340b0a11",
-  "date": "2026-12-05"
+  "hash": "d4cb075950c6f721e7d85c62f5bc64df5beafda0",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-the-difference-of-squares.html": {
-  "hash": "c181bf9fcba8d8bd46453d9b3435506cb44befc1",
-  "date": "2026-12-05"
+  "hash": "a94f843d7a306b2894c67106e766df8d3685fce4",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-trinomials-with-a-leading-coefficient.html": {
-  "hash": "e234b9871f2018826a86f1b0f095abae8158ff0f",
-  "date": "2026-12-05"
+  "hash": "481ed9400c6c60d75496a81943e1dabf377477e0",
+  "date": "2026-12-12"
  },
  "/algebra-1/factoring-trinomials-with-leading-coefficient-1.html": {
-  "hash": "623981b58f8e09a7ac2b084afc8b6dd03fc13f72",
-  "date": "2026-12-05"
+  "hash": "e2fea96c1fb69e582513dac045115703db0da6f0",
+  "date": "2026-12-12"
  },
  "/algebra-1/function-notation.html": {
-  "hash": "ac7947430732011e48ef62f917886b4dbd7169c5",
-  "date": "2026-12-05"
+  "hash": "8c312dd85c03196e0e6abb6acec40ec004d362f1",
+  "date": "2026-12-12"
  },
  "/algebra-1/geometric-sequences.html": {
-  "hash": "bb811550be9858d845a5a764cdf89d1d6cef89db",
-  "date": "2026-12-05"
+  "hash": "429ec01bdd8c90a9902204c9aa18fe1d004a155f",
+  "date": "2026-12-12"
  },
  "/algebra-1/graphing-exponential-functions.html": {
-  "hash": "2dbcd31eb981b58d7290f73e6da8c54b51fcee5e",
-  "date": "2026-12-05"
+  "hash": "7616b6e9dd55bc56a164a5e6919e689d129a5ece",
+  "date": "2026-12-12"
  },
  "/algebra-1/graphing-in-slope-intercept-form.html": {
-  "hash": "63b0d395dce307fd51c1aa09729223ba5fcb3356",
-  "date": "2026-12-05"
+  "hash": "54925a1af2cdf094b9b12a384b3f8f42c500fdfd",
+  "date": "2026-12-12"
  },
  "/algebra-1/graphing-linear-inequalities-in-two-variables.html": {
-  "hash": "a7499bb1a334f0bec6c99826756cec27d68766de",
-  "date": "2026-12-05"
+  "hash": "049ac100726dc712453026abfc65bc176eb786f3",
+  "date": "2026-12-12"
  },
  "/algebra-1/graphing-quadratics-in-standard-form.html": {
-  "hash": "b2ef6245d5ec6d760803f79e450e3c1fb2d343ba",
-  "date": "2026-12-05"
+  "hash": "0fb72ca5b0dbbea4b6fa4b0927a96cd1948a4548",
+  "date": "2026-12-12"
  },
  "/algebra-1/identifying-functions-from-mapping-diagrams.html": {
-  "hash": "82399e67b2ffc9fa57ee34aa5c024c03e750ce34",
-  "date": "2026-12-05"
+  "hash": "cecaf1be94b700347d35a28be4cb014e45d1949b",
+  "date": "2026-12-12"
  },
  "/algebra-1/interpreting-parts-of-an-expression.html": {
-  "hash": "7803083480647af7529b0c467f4b92425cda1ec6",
-  "date": "2026-12-05"
+  "hash": "def5df1f09b8a07398f41a696ae8f7c3ee84c2df",
+  "date": "2026-12-12"
  },
  "/algebra-1/interpreting-slope-and-intercept-in-context.html": {
-  "hash": "972edb659f8fb18d10c327618a499667910396f6",
-  "date": "2026-12-05"
+  "hash": "04dbc34f8742865006debeebf1759842984148c4",
+  "date": "2026-12-12"
  },
  "/algebra-1/justifying-each-step-in-a-solution.html": {
-  "hash": "dc51f52992c69ee560ec302048ce75f060db237d",
-  "date": "2026-12-05"
+  "hash": "0ed7bb56737aaef01102c59625cda0b58eff0443",
+  "date": "2026-12-12"
  },
  "/algebra-1/key-features-of-graphs.html": {
-  "hash": "df7e5a8a47d97aa03fe8bed077d8f875d7266f9f",
-  "date": "2026-12-05"
+  "hash": "b3b6470d08820b43d1bcc5c80add33dd64fc6cde",
+  "date": "2026-12-12"
  },
  "/algebra-1/key-features-of-parabolas.html": {
-  "hash": "a8ba637421648979a391f97e121aa0d8f7c80665",
-  "date": "2026-12-05"
+  "hash": "a915e882c47e8f953ee383fbd89389cb7841d5b4",
+  "date": "2026-12-12"
  },
  "/algebra-1/linear-quadratic-systems.html": {
-  "hash": "8d58a491fa7f558ded6c5e4f6363d841748ae3fd",
-  "date": "2026-12-05"
+  "hash": "805ddcfa63bb47a0e3737660dbdb0871411f46d8",
+  "date": "2026-12-12"
  },
  "/algebra-1/linear-vs-exponential-growth.html": {
-  "hash": "d7fcba6272c0921220c5eb068fda21e2e9edca2c",
-  "date": "2026-12-05"
+  "hash": "3795e533e717cef71c52d37de5d0aef8df290544",
+  "date": "2026-12-12"
  },
  "/algebra-1/literal-equations-and-rearranging-formulas.html": {
-  "hash": "85e59aa7b51bbf6e403878bc8788b782a823f6cd",
-  "date": "2026-12-05"
+  "hash": "098e044aef6d544eae7cf80c60d2627152315b73",
+  "date": "2026-12-12"
  },
  "/algebra-1/measures-of-center-and-spread.html": {
-  "hash": "d1e2653dad9ed4cfce90dcdd1f4c4ec88636b191",
-  "date": "2026-12-05"
+  "hash": "d1b69dbf8622073864a9e62c9580d4f58fd5a987",
+  "date": "2026-12-12"
  },
  "/algebra-1/modeling-with-quadratic-functions.html": {
-  "hash": "4184ec3e26eb8fc8939be42aded62c5eca34b9ae",
-  "date": "2026-12-05"
+  "hash": "56d1d616eceff9a8eb565ef51021e5dcd0f3aeee",
+  "date": "2026-12-12"
  },
  "/algebra-1/multi-step-equations.html": {
-  "hash": "a559dcbf4e6360353f490aa02857dc77299cd628",
-  "date": "2026-12-05"
+  "hash": "961ea50fedbd0a14edfefc8561022738bc0356fc",
+  "date": "2026-12-12"
  },
  "/algebra-1/multi-step-inequalities-and-the-reversal-rule.html": {
-  "hash": "501e481f1517d70e6c9eed2ebf19fec424d2d8e9",
-  "date": "2026-12-05"
+  "hash": "973fcb8f0a04feca2e80afea40c20d850b8e16ae",
+  "date": "2026-12-12"
  },
  "/algebra-1/multiplying-monomials-and-binomials.html": {
-  "hash": "8b65aecffb3b9333f61d182bb09114ed897248a9",
-  "date": "2026-12-05"
+  "hash": "1294ad896a89035c4fcca477568ec5269b64c85e",
+  "date": "2026-12-12"
  },
  "/algebra-1/multiplying-polynomials.html": {
-  "hash": "568a3a90f007a48912c0fef76e3f018343a0505a",
-  "date": "2026-12-05"
+  "hash": "c2d075dab6b3fd5bdcc52ca1f595601ef06c1e85",
+  "date": "2026-12-12"
  },
  "/algebra-1/no-solution-and-infinitely-many-solutions.html": {
-  "hash": "79514e2a02b83ba05246d623aaf9a832f3d92767",
-  "date": "2026-12-05"
+  "hash": "9f39457a64297224921446f3076ddec88d2ed93b",
+  "date": "2026-12-12"
  },
  "/algebra-1/one-and-two-step-inequalities.html": {
-  "hash": "39508b85c6054e386eecb6f29c1e63b70a94061c",
-  "date": "2026-12-05"
+  "hash": "cf0778c0c7e12daa3fa3e1e10ec3c25c99155f48",
+  "date": "2026-12-12"
  },
  "/algebra-1/one-step-equations.html": {
-  "hash": "41d9ae936536abc95e58e9094eb73a2ca839f533",
-  "date": "2026-12-05"
+  "hash": "16dd617ec0ca1b8aeb15735229909911c2d75fff",
+  "date": "2026-12-12"
  },
  "/algebra-1/operations-with-radicals.html": {
-  "hash": "cf4ef45f9b5c3e8725459bcd331d00623ac4e975",
-  "date": "2026-12-05"
+  "hash": "9712e573c011c345f855b2a1e52f0ce0f2d9bad3",
+  "date": "2026-12-12"
  },
  "/algebra-1/parallel-and-perpendicular-lines.html": {
-  "hash": "43ab45522910e25457493d085d8e39bbadcf0869",
-  "date": "2026-12-05"
+  "hash": "58e4dbadc7e0fc33bfa9539a12e693e40ee8bfa1",
+  "date": "2026-12-12"
  },
  "/algebra-1/piecewise-step-and-absolute-value-functions.html": {
-  "hash": "669ed32fbebf5a145238e2118aa96d8dd0c1fa43",
-  "date": "2026-12-05"
+  "hash": "d39d427f07584c1b41101519211e9fa8f6a0f890",
+  "date": "2026-12-12"
  },
  "/algebra-1/point-slope-form.html": {
-  "hash": "6247db4344187905d0d0bd661c19ecc85be4c777",
-  "date": "2026-12-05"
+  "hash": "0b9132ebe7740c38f43ad6c5778a1dfc194710b4",
+  "date": "2026-12-12"
  },
  "/algebra-1/properties-of-exponents.html": {
-  "hash": "2d5eb7d2fe7b14e9b0037f3d7085200e7cca582e",
-  "date": "2026-12-05"
+  "hash": "fbdd2bd439df8901668e37414109ab8e0543ea13",
+  "date": "2026-12-12"
  },
  "/algebra-1/properties-of-real-numbers.html": {
-  "hash": "41341fa7ac1723fdfa17b8561622e6976a3697f1",
-  "date": "2026-12-05"
+  "hash": "b74c6e9fefd193ced0ba9b5c57650c3d2fcd9d09",
+  "date": "2026-12-12"
  },
  "/algebra-1/rate-of-change-and-slope-from-a-graph.html": {
-  "hash": "43e84105845f27758001f1fc1228e88e5ddb753b",
-  "date": "2026-12-05"
+  "hash": "e3bc8b5ada92d58bae7947070ed37a2dd6a8cea2",
+  "date": "2026-12-12"
  },
  "/algebra-1/rational-exponents-and-radical-form.html": {
-  "hash": "d85387ae4261b8dce20ba01a22e0b7c94957ff2d",
-  "date": "2026-12-05"
+  "hash": "d0be9cc66a3f831bdce5a3c90b3a245a2c944a31",
+  "date": "2026-12-12"
  },
  "/algebra-1/relations-domain-and-range.html": {
-  "hash": "337c5a45f7edaf97ee55d42cb8d813580cc95b1d",
-  "date": "2026-12-05"
+  "hash": "acc21d5526fe9a453ded26c9e845a0033d0c6f77",
+  "date": "2026-12-12"
  },
  "/algebra-1/residuals-and-goodness-of-fit.html": {
-  "hash": "2d66e11dea85ef096bf3015fd538c73a62fb639e",
-  "date": "2026-12-05"
+  "hash": "f2bcd821cde4669277bfcc9e5bad43d0a313f1ed",
+  "date": "2026-12-12"
  },
  "/algebra-1/scatter-plots-and-lines-of-best-fit.html": {
-  "hash": "ebd9e750528916ee908daeff8b8be32f331b5b3e",
-  "date": "2026-12-05"
+  "hash": "f8c9f160589352d01af192d9f1491080c3b52f3b",
+  "date": "2026-12-12"
  },
  "/algebra-1/scientific-notation-operations.html": {
-  "hash": "e93e6de95c390ab20277ed4449ae2594f1c3b7a0",
-  "date": "2026-12-05"
+  "hash": "cb556931e460f7662b500314d056f72016acc6a6",
+  "date": "2026-12-12"
  },
  "/algebra-1/sequences-as-functions-recursive-and-explicit.html": {
-  "hash": "63942781a9b04a6f647944280291ef689c95c493",
-  "date": "2026-12-05"
+  "hash": "8bbc7308b1dd51365537fdaf91894d7a6f43757f",
+  "date": "2026-12-12"
  },
  "/algebra-1/simplifying-radical-expressions.html": {
-  "hash": "c3e6eeceef89bcfe41e9c50060fc668b9e47a4df",
-  "date": "2026-12-05"
+  "hash": "0a09ed9391d65eed0d4372fdbbd818dd17300137",
+  "date": "2026-12-12"
  },
  "/algebra-1/slope-from-two-points.html": {
-  "hash": "cb00dc03467dff9782ee9e7c529357f2e510e3b6",
-  "date": "2026-12-05"
+  "hash": "7dc405ba9c3ae75863662eccb4841cbed1b154b7",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-by-factoring-and-the-zero-product-property.html": {
-  "hash": "c18e448f9826c4ce3a7f9c9c224f2c384cc0c803",
-  "date": "2026-12-05"
+  "hash": "b4b0fa2b3495ebaf6376e338f915513aac1fc043",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-equations-graphically.html": {
-  "hash": "917ad04c537dd72417e16d363503d8cc6f949e7c",
-  "date": "2026-12-05"
+  "hash": "99cfdf2ba24b8e06325febce3a150fe4ab99de78",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-quadratics-by-completing-the-square.html": {
-  "hash": "ff2c9dd8313610e05293bf06a1fb6167fc11e5a7",
-  "date": "2026-12-05"
+  "hash": "94e27de102221b144fa4b14fd47a763eebcf1a9f",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-quadratics-by-graphing.html": {
-  "hash": "1364b6820844cb3623cb976d8bc4bf344d70a1d1",
-  "date": "2026-12-05"
+  "hash": "32124ebddd2a0a876ae9ca0fed90e243171a0d13",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-quadratics-by-square-roots.html": {
-  "hash": "8e19296edeb62175443973d87e0235613d4464de",
-  "date": "2026-12-05"
+  "hash": "fb8a0f2167458d0eea2be0801062fafe21c7da8e",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-systems-by-elimination.html": {
-  "hash": "7cf480d959e8414fed72c65ace9cf6ea0672fb29",
-  "date": "2026-12-05"
+  "hash": "c11d27e66278c48d8457adff78c8eb02fb7f56aa",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-systems-by-graphing.html": {
-  "hash": "0255f227455bd6a2d3c7aa19635e8f3defdfaf60",
-  "date": "2026-12-05"
+  "hash": "8e8e5a6c2fe6b0cadb05602775b5da7cb7451a1c",
+  "date": "2026-12-12"
  },
  "/algebra-1/solving-systems-by-substitution.html": {
-  "hash": "17f1bc8452b8a116a61e1e50bd5e4203cb652979",
-  "date": "2026-12-05"
+  "hash": "940beeb6d40701e884599a73dec7e35f0b9792f6",
+  "date": "2026-12-12"
  },
  "/algebra-1/special-products.html": {
-  "hash": "28b851fc68606afe6de8266d9e7fb06a7f4c9572",
-  "date": "2026-12-05"
+  "hash": "3e24ffe4309a9fd79020177ba39523134be92e81",
+  "date": "2026-12-12"
  },
  "/algebra-1/standard-form-and-graphing-with-intercepts.html": {
-  "hash": "426783e484c98cd8da090bc362158c80ba4454ab",
-  "date": "2026-12-05"
+  "hash": "7f8b8caf7806bea32e1414cb307cfa08658cb86e",
+  "date": "2026-12-12"
  },
  "/algebra-1/sums-and-products-of-rational-and-irrational-numbers.html": {
-  "hash": "7f9658183a366f397bde17360d3cd598be4f0204",
-  "date": "2026-12-05"
+  "hash": "8da402ca4295d92804457dfbd1964fe54eb7314c",
+  "date": "2026-12-12"
  },
  "/algebra-1/systems-of-linear-inequalities.html": {
-  "hash": "ec758a9b289d624c1d29fc6036615a2f110b6172",
-  "date": "2026-12-05"
+  "hash": "911dcd565f53752f0d13f19c000d2c18f5cc7cc9",
+  "date": "2026-12-12"
  },
  "/algebra-1/systems-word-problems-and-modeling.html": {
-  "hash": "3c6391c26260882780ccbfd512603856244b0341",
-  "date": "2026-12-05"
+  "hash": "e88340727b9d1a40be2b352ad249791b4268b743",
+  "date": "2026-12-12"
  },
  "/algebra-1/the-discriminant-and-number-of-solutions.html": {
-  "hash": "339432400579a1084093a134b0b5687c933dff86",
-  "date": "2026-12-05"
+  "hash": "28f686c4f6a11fe2b56cef4ee38335f7596e96d0",
+  "date": "2026-12-12"
  },
  "/algebra-1/the-quadratic-formula.html": {
-  "hash": "eb08be6863a75d848d570a1956f57f4042b7a45e",
-  "date": "2026-12-05"
+  "hash": "1eaa19f1b5b0056d8ba9da95b98f682da1ec7181",
+  "date": "2026-12-12"
  },
  "/algebra-1/transformations-of-linear-functions.html": {
-  "hash": "8aeee4a45bc9e4476070112b017fa84984f33624",
-  "date": "2026-12-05"
+  "hash": "b1df48ce9c0f3a1cf79fbd4796ef0dd46f2d9cc7",
+  "date": "2026-12-12"
  },
  "/algebra-1/translating-words-into-algebraic-expressions.html": {
-  "hash": "67c91d0e3b6e3f8983d09514ffd1033c1226bd53",
-  "date": "2026-12-05"
+  "hash": "538465a0adced1fc8fb1cdae932091b2bbb5804b",
+  "date": "2026-12-12"
  },
  "/algebra-1/two-step-equations.html": {
-  "hash": "ea894c562859ddb9267be406c8d361797075e305",
-  "date": "2026-12-05"
+  "hash": "5b6666b794234fb4584af124d220d7972a9555f9",
+  "date": "2026-12-12"
  },
  "/algebra-1/two-way-frequency-tables.html": {
-  "hash": "3f54281e2f623fb77723bbd4d0c1aa6f8fd475cc",
-  "date": "2026-12-05"
+  "hash": "2141d358382e63bb331c884471bd8d3928394b85",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-1-foundations-of-algebra.html": {
-  "hash": "3116e2609f5468d83c2456bfd7efd1a781c161bc",
-  "date": "2026-12-05"
+  "hash": "83330b15a288231931e3fe41e5fa03e06108029a",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-10-polynomials.html": {
-  "hash": "f3cf8e5b8507926f9a1d8a44d90e67801d0d87c3",
-  "date": "2026-12-05"
+  "hash": "93ef28094f5b5ff97eebd9ab25d19679b30cf9f9",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-11-factoring.html": {
-  "hash": "70c62321e7482ee9703a6635710386027c866975",
-  "date": "2026-12-05"
+  "hash": "74683f6a66272feef34bcc509f3678743dc0526a",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-12-quadratic-functions.html": {
-  "hash": "f647bd56c646c48cf706831ff2cb9f402f3e2f64",
-  "date": "2026-12-05"
+  "hash": "90b763b631aead65ecedf58e1d015af3e6422b83",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-13-quadratic-equations.html": {
-  "hash": "a343a30048e3a921603fbe54e87269399f829240",
-  "date": "2026-12-05"
+  "hash": "0465dc9b9b6e73d05cc0796eac7e80ef2a0341a8",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-14-statistics-and-data-analysis.html": {
-  "hash": "75857826f2dd7a9d4303f918feeabdb0beae558a",
-  "date": "2026-12-05"
+  "hash": "b799464e180ec7be2d5d0570f6a497f9efb02527",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-2-linear-equations-in-one-variable.html": {
-  "hash": "96bfae9b7bc02027a29070f630348b24d8ac1b03",
-  "date": "2026-12-05"
+  "hash": "949ae96ad1c0c51bd32a9e776ff9162bd4fb0307",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-3-linear-inequalities.html": {
-  "hash": "15c0a00b7fa1fad8857042bf5ba9ba5e01e6d39d",
-  "date": "2026-12-05"
+  "hash": "89ae78803435c10c7db07c807a462949d49dd027",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-4-introduction-to-functions.html": {
-  "hash": "b0cb9d2441932104f15e925655b0188cb4c3039a",
-  "date": "2026-12-05"
+  "hash": "44d7a2f91a1a7e5282203db20d1c6c76941a4ce9",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-5-linear-functions-and-graphing.html": {
-  "hash": "e7198797b69f458929f75c361279d332f76af3c3",
-  "date": "2026-12-05"
+  "hash": "746281411942f22be38f899c2a0d5a3f85061c58",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-6-systems-of-equations.html": {
-  "hash": "76e96d4648e20947aa1f9354d521b48424fe492e",
-  "date": "2026-12-05"
+  "hash": "b6600fae8bc703e1a12373f121d08dac94558d8e",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-7-sequences.html": {
-  "hash": "3ff0d55af9c53a7efd995db33c0dbc59e0d8a9f2",
-  "date": "2026-12-05"
+  "hash": "d64e36dac15795e83d5c1b1b3e8aa09d860a04a2",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-8-exponents-and-radicals.html": {
-  "hash": "099f935303bee01101e432e7d05372ed62e35e3d",
-  "date": "2026-12-05"
+  "hash": "333665e4325c4433f0372d6688df6ab5a01fd110",
+  "date": "2026-12-12"
  },
  "/algebra-1/unit-9-exponential-functions.html": {
-  "hash": "f268b9af7087d95638af4c46d13775880ce8967e",
-  "date": "2026-12-05"
+  "hash": "29d92fc8b261afcf1ea3dbf74bb0ea9843f7acae",
+  "date": "2026-12-12"
  },
  "/algebra-1/units-precision-and-quantitative-reasoning.html": {
-  "hash": "f062e7396672e40965436a6d084b0cdbf49518a9",
-  "date": "2026-12-05"
+  "hash": "0e5460973090fe3d732f03eb4d783481c760b46e",
+  "date": "2026-12-12"
  },
  "/algebra-1/vertex-form-and-transformations.html": {
-  "hash": "df1a35ab2d981bc8f496a9e732b45c09f4d32172",
-  "date": "2026-12-05"
+  "hash": "2673b5264de28eea89a41e12abc97674ccb1b4d8",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-a-function-rule-from-a-table.html": {
-  "hash": "23ce31cd83141ec17c97d7d9bfa73feed4994c9d",
-  "date": "2026-12-05"
+  "hash": "87d3f921b17d7af9768ed28feae2431ae0e9d44e",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-equations-from-word-problems.html": {
-  "hash": "718986a8efd961be4b9fb3d5c5e975ad3de1120e",
-  "date": "2026-12-05"
+  "hash": "4b102a9f6b3a69574a826cb32211880667ccf8d8",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-equations-in-slope-intercept-form.html": {
-  "hash": "a211aaa442fc79ea7e2d34f261ba693162c1347b",
-  "date": "2026-12-05"
+  "hash": "4c071de229da08c6d986dd09abbf1cb13998f073",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-exponential-functions-from-data.html": {
-  "hash": "905c2bc4db2cf088a88b6b1e6883c07f195c4f17",
-  "date": "2026-12-05"
+  "hash": "b7e394428d702bac637d7847ab00556df1249b3d",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-inequalities-and-constraints-from-context.html": {
-  "hash": "7a1c6a866d792a0f1a2cc7c30515c6ea2c53914d",
-  "date": "2026-12-05"
+  "hash": "c750191e4c04e6891d34a496db3dd47201c2e1e6",
+  "date": "2026-12-12"
  },
  "/algebra-1/writing-linear-models-from-tables-and-contexts.html": {
-  "hash": "bd6f0fa05829746b45173f79a402b149b4acfcb0",
-  "date": "2026-12-05"
+  "hash": "38feaf71cf226d1777e1f8c691e70a65d667da03",
+  "date": "2026-12-12"
  },
  "/algebra-1/zero-and-negative-exponents.html": {
-  "hash": "889efcc88b79db139c463a174ce706ec4e779edf",
-  "date": "2026-12-05"
+  "hash": "3b60a632561978126370898564d0fe915e2b7169",
+  "date": "2026-12-12"
  },
  "/catalog.html": {
-  "hash": "d78d5bbe3becd2cd0c228bbce521477364d7d37f",
-  "date": "2026-12-05"
+  "hash": "19cf280b046226c8ea3c74c320862277514d0f6a",
+  "date": "2026-12-12"
  },
  "/contact.html": {
-  "hash": "9e4201c6c83b1b5b5b01dd23714fd2051c25728f",
-  "date": "2026-12-05"
+  "hash": "34046d74267ce92f2330e7d82b79baf2b457ec1c",
+  "date": "2026-12-12"
  },
  "/end-of-year-review.html": {
-  "hash": "b21cb3e9e71e8f320432ff3f5aec9910696660e5",
-  "date": "2026-12-05"
+  "hash": "7277814cdf706e94996df83283a2226e791f8c71",
+  "date": "2026-12-12"
  },
  "/free.html": {
-  "hash": "763aa4464b3d8a798ba78e28aac915715e0a6466",
-  "date": "2026-12-05"
+  "hash": "ff842f8b16e4c8344ddb66e8202ac7b82d402ddb",
+  "date": "2026-12-12"
  },
  "/free/3-day-emergency-math-sub-plan.html": {
-  "hash": "8048b9bd5651ffd6e741f2754ef6ef18d2aa722b",
-  "date": "2026-12-05"
+  "hash": "4a191f9e8ea8cef36e577dc11962bdcfaf930e2a",
+  "date": "2026-12-12"
  },
  "/free/5th-grade-math-notation-and-vocabulary-guide.html": {
-  "hash": "17ca913fd52c150bdf6a36107cdad0ceafe10e7e",
-  "date": "2026-12-05"
+  "hash": "395fc88ab66260827617000b7d325045572051c4",
+  "date": "2026-12-12"
  },
  "/free/5th-grade-math-pacing-guide.html": {
-  "hash": "903fd89f8fbdac3521b5941b84a071d43c7e4fb2",
-  "date": "2026-12-05"
+  "hash": "42ac522cfa6e7989c41c16534cd9ef022bb24a73",
+  "date": "2026-12-12"
  },
  "/free/6th-grade-math-end-of-year-review-free.html": {
-  "hash": "a74dd746ef0a8949c8ebbfb7aaba634d2bcf9356",
-  "date": "2026-12-05"
+  "hash": "f874720c7d4bf751ca3f780606a605a4e00b775a",
+  "date": "2026-12-12"
  },
  "/free/6th-grade-math-notation-and-vocabulary-guide.html": {
-  "hash": "7c3fbe76d68d85b708db5b2ad3eae3fcde869074",
-  "date": "2026-12-05"
+  "hash": "7a15d7e5456e075525b640c64ff0e54be0fd4c79",
+  "date": "2026-12-12"
  },
  "/free/6th-grade-math-smart-goals-free.html": {
-  "hash": "2f24340e2699ee1ea33bb40a9c787c415b5d1aad",
-  "date": "2026-12-05"
+  "hash": "458bbb61002cd3bd0b33602e21537840c22909a7",
+  "date": "2026-12-12"
  },
  "/free/7th-grade-math-end-of-year-review-free.html": {
-  "hash": "41a89af2e585e5a49ea3f6e1105df6b1f5587cff",
-  "date": "2026-12-05"
+  "hash": "9ac95a41f7e4ba641f71ec10d1b6b731c48a11c7",
+  "date": "2026-12-12"
  },
  "/free/7th-grade-math-notation-and-vocabulary-guide.html": {
-  "hash": "70b583b4cfe0f866fd9c36b49dafdfd315d74009",
-  "date": "2026-12-05"
+  "hash": "f30fa57b4090587ca697e246b955b39c7e45c2aa",
+  "date": "2026-12-12"
  },
  "/free/7th-grade-math-smart-goals-free.html": {
-  "hash": "39a5792c2871a29357add40144ba64c41b38cb0c",
-  "date": "2026-12-05"
+  "hash": "b33ec9ed18e5a2d61222ac393b4e5fa47d6d9f3e",
+  "date": "2026-12-12"
  },
  "/free/8th-grade-math-pre-algebra-end-of-year-review-free.html": {
-  "hash": "5bde0950a8c8aa66b8155c47557f3084ab35ecba",
-  "date": "2026-12-05"
+  "hash": "da730d6961cb88441fa3eafe201b92192a7af94a",
+  "date": "2026-12-12"
  },
  "/free/8th-grade-math-smart-goals-free.html": {
-  "hash": "2cf0383f87ad8a4adcf6be2be221f3d9e2314f1d",
-  "date": "2026-12-05"
+  "hash": "40379f1949c182425f3e0e15e63e1a68881affc6",
+  "date": "2026-12-12"
  },
  "/free/algebra-1-notation-and-vocabulary-guide.html": {
-  "hash": "bc791c3f58c44763b2e8d917c14aae11c3be9f4f",
-  "date": "2026-12-05"
+  "hash": "f65ced3b9415695c750d458ba8dbffd2746c7ff8",
+  "date": "2026-12-12"
  },
  "/free/algebra-1-pacing-guide.html": {
-  "hash": "bf79ee5fb8115f05032c1d7736842d61c971d25e",
-  "date": "2026-12-05"
+  "hash": "21764baac9f391b267b2a237adce9dfcb211de89",
+  "date": "2026-12-12"
  },
  "/free/combining-like-terms.html": {
-  "hash": "7ac4f175de0d78ac904827a8c4e57a3422c0c0b4",
-  "date": "2026-12-05"
+  "hash": "8874efe1ef5d427703ec3bde498a7a8a3e362f5c",
+  "date": "2026-12-12"
  },
  "/free/end-of-year-math-reflection-goals.html": {
-  "hash": "cf85b223e6f4a129185e29e76b3dbc1d6808c887",
-  "date": "2026-12-05"
+  "hash": "49442d30f7b7b0f0e5ccc1fc81725bb509787bb4",
+  "date": "2026-12-12"
  },
  "/free/free-back-to-school-math-diagnostic.html": {
-  "hash": "6e39a0e4555f337329e708291e32f008f7342a55",
-  "date": "2026-12-05"
+  "hash": "b361d1df941cf2a06cbf7ffd005d53bf0e243ae9",
+  "date": "2026-12-12"
  },
  "/free/order-of-operations.html": {
-  "hash": "adacf597cae6e4751a95ea6face3ec27c1883ac5",
-  "date": "2026-12-05"
+  "hash": "00711075f1616ceb7c398487cb0957d8fdb70f38",
+  "date": "2026-12-12"
  },
  "/free/pre-algebra-notation-and-vocabulary-guide.html": {
-  "hash": "dc25fa791d43469f363d2d9b2a37a8474f57b754",
-  "date": "2026-12-05"
+  "hash": "4cbe36a8a8d3769689dcc71bb770ff33d96cf1e6",
+  "date": "2026-12-12"
  },
  "/free/rounding-decimals.html": {
-  "hash": "e79916eda239e98fb26c80e7de9c36532e4f3d38",
-  "date": "2026-12-05"
+  "hash": "42ef718848ef505d4c6d188ff33fb74e9ebbffdb",
+  "date": "2026-12-12"
  },
  "/get-started.html": {
-  "hash": "993cb349ebdeda7b7ced2bf64a34b06f6b60939e",
-  "date": "2026-12-05"
+  "hash": "d280284314ec749cda0ae954bdadcd44e345d636",
+  "date": "2026-12-12"
  },
  "/grade-6.html": {
-  "hash": "458784dae5b90abed715fddb26a3b24bc3f5f057",
-  "date": "2026-12-05"
+  "hash": "491857c0dc96343ed9ba2522972ae439477917e8",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-1-number-fluency-number-theory.html": {
-  "hash": "7bb84b8d6be955b0e181e72dc74eb6b41ca84be5",
-  "date": "2026-12-05"
+  "hash": "655e4fa5a4154120d29ca319dbc540c49362a899",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-2-fraction-operations.html": {
-  "hash": "5e251b94455a99780a6656d8ce238472c5ab8582",
-  "date": "2026-12-05"
+  "hash": "a977019d474d7379f3a63960134c24d620ec96ab",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-3-ratios-rates.html": {
-  "hash": "c0be8d26a31df6a58a086b40afad51f9cb24c7c2",
-  "date": "2026-12-05"
+  "hash": "6da3a536496306a863b42cd9f8758025af15f596",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-4-percents-unit-conversions.html": {
-  "hash": "34eb0de8a6416e54ea255ef6209342032330d4eb",
-  "date": "2026-12-05"
+  "hash": "231f94ea9447bd0d95a2cf011d0509cc1796a29b",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-5-rational-numbers-the-coordinate-plane.html": {
-  "hash": "f514ebf7358cb742838b98e26e6ae944c1bbf932",
-  "date": "2026-12-05"
+  "hash": "b8e6bb281121e47256d55a6adb877f9cdad6cf68",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-6-expressions.html": {
-  "hash": "c3de265a5eb786effe76a0b6890b7a2d7c59b048",
-  "date": "2026-12-05"
+  "hash": "0ebd114b1f961ac582400daa7773c1f793a91f56",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-7-equations-inequalities.html": {
-  "hash": "81b4941a527d16e31eb7c513707706f1e0a43644",
-  "date": "2026-12-05"
+  "hash": "6f77177414c9074b79a4ee9d60c9999386016957",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-8-area-surface-area-volume.html": {
-  "hash": "14c7ba511ecfcdc026ec9560fcc1ac41a037bede",
-  "date": "2026-12-05"
+  "hash": "9765c6f78b5796000367e53cccb27b78a6eec933",
+  "date": "2026-12-12"
  },
  "/grade-6/unit-9-statistics.html": {
-  "hash": "acfceaa50423859d8079e4b2ad48d4226c65c945",
-  "date": "2026-12-05"
+  "hash": "da07994d62b28747621c7936cb8553b13d238c62",
+  "date": "2026-12-12"
  },
  "/grade-7.html": {
-  "hash": "fd7a91a026d2d7e3f0d1c28663e0aa943a953a1a",
-  "date": "2026-12-05"
+  "hash": "82bf41a5cbf138360b12041d5a516d895683f41d",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-1-integers.html": {
-  "hash": "5f99f7e978ede58d95fd6e94fa262fe436c8420f",
-  "date": "2026-12-05"
+  "hash": "d196542abd939c5305df7421d4803f46c5dbbb45",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-2-rational-number-operations.html": {
-  "hash": "0455962e6b8d8e18fc640604edff417bd6ecc99b",
-  "date": "2026-12-05"
+  "hash": "624586632afab7c5edb92056ca3df1fb7828d86d",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-3-expressions.html": {
-  "hash": "c6b74dc7f97de6d75c722faf569ca6e97e8b81d9",
-  "date": "2026-12-05"
+  "hash": "d7cafba71c07d54994459936990a372f42fcf3b1",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-4-equations-inequalities.html": {
-  "hash": "d79d02c25c8a8adca393fc20105d837c9620e5fb",
-  "date": "2026-12-05"
+  "hash": "f70df61a9bfeef181202fae9568af07b640af538",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-5-proportional-relationships.html": {
-  "hash": "ba5885effedd420287b1f83dc789c2a2c28f437f",
-  "date": "2026-12-05"
+  "hash": "853146f5e17043094302837810c25bcf53e71f94",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-6-percents.html": {
-  "hash": "d62f799160c6b0db115f9ab19f327a0975754bfc",
-  "date": "2026-12-05"
+  "hash": "861f7f1711b904f5ffdd35ecd1f56dfd83b5cc62",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-7-geometry.html": {
-  "hash": "9118b8ce8ffe7b7380614075bcc371a612c2ac69",
-  "date": "2026-12-05"
+  "hash": "a73288d204534fd68417d97147b3812c693cfc99",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-8-statistics.html": {
-  "hash": "dc221d8e3b4c96a5a664f5c890d1c3baa8504852",
-  "date": "2026-12-05"
+  "hash": "847c8fec47aa0cc0c9c5e383234c2ceaffc18d6e",
+  "date": "2026-12-12"
  },
  "/grade-7/unit-9-probability.html": {
-  "hash": "2c57a9d0ebec01f932a665955018f5dec1a06b76",
-  "date": "2026-12-05"
+  "hash": "5fc80489bfaf09d7609f2ef0fdc96fa858ec14ee",
+  "date": "2026-12-12"
  },
  "/grade-8.html": {
-  "hash": "8d99ac270ee17a5c19333c2ce99e299ea3ba8fdc",
-  "date": "2026-12-05"
+  "hash": "6102f7af09b601f7cb77636e080dc0ba4cbc800d",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-1-real-numbers.html": {
-  "hash": "8467e06d4a6990d5337a0e1eb30f05d7dc090be4",
-  "date": "2026-12-05"
+  "hash": "3a4b7c3f11ecad4e26a92abe0c72e203161a430d",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-10-bivariate-statistics.html": {
-  "hash": "92964c270c80d4d029f3fb051e3cd742fa49173f",
-  "date": "2026-12-05"
+  "hash": "087393636ba0fce30c2750fa3d3cce49f8058ab9",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-2-exponents-scientific-notation.html": {
-  "hash": "e1c7b650fc05a36c97a79eb50acc58d5b0404e16",
-  "date": "2026-12-05"
+  "hash": "bde5cde8c8c4a73b9a0a1c5aee9ea76a46b49645",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-3-linear-equations.html": {
-  "hash": "34e66462421a9da7747bd68eefa807c5cb6292e3",
-  "date": "2026-12-05"
+  "hash": "f46806e1e49c629efb291b423bfcf783be8a7d23",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-4-slope-linear-relationships.html": {
-  "hash": "d52e0bd19ab86c0fb6cb6bf64e762fff19b5ca44",
-  "date": "2026-12-05"
+  "hash": "d091c07c774fc01e7783609a811e4c5055c911a3",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-5-functions.html": {
-  "hash": "127d3685dfdf53b42419c3addb94bb9e72616af3",
-  "date": "2026-12-05"
+  "hash": "6590908a6f40b7e9e1db1266b92542066e827f22",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-6-systems-of-equations.html": {
-  "hash": "18a29ada6351aa97971fd992b08ab6b90ab1c1e8",
-  "date": "2026-12-05"
+  "hash": "30097bb20ebba8c7d8c67e2f8b2b3d1578f4f43b",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-7-transformations-congruence.html": {
-  "hash": "995f0ea6245981f9be48c076f81f691a6cf281f1",
-  "date": "2026-12-05"
+  "hash": "40e6371bafa07be6b6733cb3d67e4cce5bd4c572",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-8-similarity-angles.html": {
-  "hash": "5bb11b7aaaf28c82795a0b546e472db2d40b32de",
-  "date": "2026-12-05"
+  "hash": "d9dad52bff0e5eb0314408a0ab8362e060b2811f",
+  "date": "2026-12-12"
  },
  "/grade-8/unit-9-pythagorean-theorem-volume.html": {
-  "hash": "0e1e317011d9577e03ab69e433577b673c9b6561",
-  "date": "2026-12-05"
+  "hash": "3f00551d11dc9247faca729e4fad18782986455b",
+  "date": "2026-12-12"
  },
  "/readiness.html": {
-  "hash": "41f080a9b5bc8f8fb39bf07f11afdbcd123240e9",
-  "date": "2026-12-05"
+  "hash": "c7ae6c7e7c442ef4d8dc96f1e4ca93dd9419adb0",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-1-order-of-operations.html": {
-  "hash": "b89b9c1fd3d6364ff905091c3c05fffcad7df43c",
-  "date": "2026-12-05"
+  "hash": "8302ea09bf10fabf621a725a921dfa696334c502",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-2a-writing-algebraic-expressions.html": {
-  "hash": "08bbf1f62c1dcbcf4ecc7f7d46c5ad3f096d61e1",
-  "date": "2026-12-05"
+  "hash": "ac16db420e0cfeebf59dd5eb930f6e88f8e4649e",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-2b-identifying-parts-of-an-expression.html": {
-  "hash": "1d3b5bdd054ed8b8b5ea27f25d543c69faef55a6",
-  "date": "2026-12-05"
+  "hash": "2658628129bb5537330e0df9177c2ca99ed8f3cf",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-2c-evaluating-expressions.html": {
-  "hash": "04397d9467d6e4a748364f477eb0024bc2cecba9",
-  "date": "2026-12-05"
+  "hash": "4c887c652d0e69e2f9cd2dd2e78cdb140fad8c51",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-3-a-4-combining-like-terms.html": {
-  "hash": "81fcb3ff4c39a397f1c0c91179f3e2f79bed7e5a",
-  "date": "2026-12-05"
+  "hash": "b2ca9d26424b34e5b02e4b9dfb9f21414d8e4aff",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-3-distributive-property.html": {
-  "hash": "617097c5ccb7d462396a54ddde962238fe57368f",
-  "date": "2026-12-05"
+  "hash": "05b5e240b59f026389526f2962105d033ef892c0",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-a-4-identifying-equivalent-expressions.html": {
-  "hash": "3b865717f10869e9c8be9a291b17b4f25d6e5a1a",
-  "date": "2026-12-05"
+  "hash": "b0de10c6a7d17cef2187fda384bb1764f349962e",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-b-5-b-6-solutions-to-equations-writing-variables.html": {
-  "hash": "d008cf89f82f6217475bea5d43d0d358ad41869c",
-  "date": "2026-12-05"
+  "hash": "8f55fae5db7dacb797b1783d3f7aaa4994427322",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-b-7-solving-one-step-equations.html": {
-  "hash": "b8c27ab0c2e0f880bf2d735f53e833491ba3bf38",
-  "date": "2026-12-05"
+  "hash": "213eae138c219c3099ca7f7d259851f2461efc03",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-b-8-inequalities-their-graphs.html": {
-  "hash": "7bea83b2e823293355133ea63ea02c5b204b0fed",
-  "date": "2026-12-05"
+  "hash": "b3b401d9d08a99f16632ad2b495f733e6b7b3cf2",
+  "date": "2026-12-12"
  },
  "/standards/6-ee-c-9-independent-vs-dependent-variables.html": {
-  "hash": "4e0282deecefc3263e9f3d3ec823056e07aa1a69",
-  "date": "2026-12-05"
+  "hash": "21049c22811486a8040ba2a15cb082af3cad449c",
+  "date": "2026-12-12"
  },
  "/standards/6-g-a-1-area-of-polygons.html": {
-  "hash": "bd8443a7ceed46a7071f9911f3083e2fa99c2fd8",
-  "date": "2026-12-05"
+  "hash": "6a87f5baf40a8fd68d900a9a2fa655ea304c4441",
+  "date": "2026-12-12"
  },
  "/standards/6-g-a-2-volume-with-fractional-edge-lengths.html": {
-  "hash": "9431e71bb57254ebf9275fc2db5df03cf9343aea",
-  "date": "2026-12-05"
+  "hash": "0c531bf86e00dacc5fce9249221334ab60cab247",
+  "date": "2026-12-12"
  },
  "/standards/6-g-a-3-polygons-coordinate-plane.html": {
-  "hash": "edaea44d006455f6efbd07b2bb44abaf72d6c283",
-  "date": "2026-12-05"
+  "hash": "3367b54c15cfeeb1a5a0963dee09ba2e8defc235",
+  "date": "2026-12-12"
  },
  "/standards/6-g-a-4-nets-surface-area.html": {
-  "hash": "35bac7c99d347631bd55be3697c4c9a67306bfd3",
-  "date": "2026-12-05"
+  "hash": "2e9eadc0ac8b3403ed195ed8ffa8735625a94b3b",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-a-1-dividing-fractions-by-fractions.html": {
-  "hash": "1a3ca896b91eb4ed290563409029c5c7c4e9e59c",
-  "date": "2026-12-05"
+  "hash": "cc38c934b87ebb48b5a917c6763d9ef17d334aba",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-b-2-b-3-multi-digit-operations.html": {
-  "hash": "20b30418eb54f44af9e31805ed179939532586b3",
-  "date": "2026-12-05"
+  "hash": "a33cae1ec329614fe4d2a71d6bdbfbbc91ba6e66",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-b-4-gcf-and-lcm.html": {
-  "hash": "853c50deef34e598edd0c07151281dac8bd10ef6",
-  "date": "2026-12-05"
+  "hash": "2026b45fd1d9a8fe3c92677925ba76d799a9afd4",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-c-5-c-6a-positive-negative-numbers-in-context.html": {
-  "hash": "aa8cf004bd87203946156188bd419180740ce793",
-  "date": "2026-12-05"
+  "hash": "89cb59f7857a33aa9bf1a04029c629ec1d2f4d95",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-c-6b-the-coordinate-plane.html": {
-  "hash": "4a1dd554bfb78000d2b504b1752007379bc6e1cb",
-  "date": "2026-12-05"
+  "hash": "9bd19acef087ff4114bc878580719aeb18656b6b",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-c-6c-rationals-on-number-line-coord-plane.html": {
-  "hash": "2ef34b094f96bdea6cf7423d1003d869b96dfc7b",
-  "date": "2026-12-05"
+  "hash": "ec922b60d38951faf547e8cbc07a958fa834b54e",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-c-7-comparing-ordering-rationals-absolute-value.html": {
-  "hash": "e5cc9d9dcd13ca3068c0c9805dc1629255b1f9d9",
-  "date": "2026-12-05"
+  "hash": "b0c08fb79faabb30847c0f4cfbb9b51edebeb471",
+  "date": "2026-12-12"
  },
  "/standards/6-ns-c-8-real-world-problems-on-coordinate-plane.html": {
-  "hash": "47eef6a509aa0e4a8f6c577fdbf1ef2f50372f5e",
-  "date": "2026-12-05"
+  "hash": "0315d18b330fc86c1141bb65a9291fb71ba1268f",
+  "date": "2026-12-12"
  },
  "/standards/6-rp-a-1-understanding-ratios.html": {
-  "hash": "b9f472a331b3edd0bd8c04cf31e865958e920fb0",
-  "date": "2026-12-05"
+  "hash": "0ff4a9e6f7fe421d4a31dbd21103b914f8e5589d",
+  "date": "2026-12-12"
  },
  "/standards/6-rp-a-2-unit-rate-concept.html": {
-  "hash": "ccafb566f033bfd6a8c4621a62d0b6034102f45f",
-  "date": "2026-12-05"
+  "hash": "14f0c0bbfb1ff411956bf2043c7a657f81bae503",
+  "date": "2026-12-12"
  },
  "/standards/6-rp-a-3-ratio-reasoning-application.html": {
-  "hash": "40dbbaaed64a3d514bd236fcf0446b440580e50b",
-  "date": "2026-12-05"
+  "hash": "25031d2f50743cb86f8f27fe717fd300717ac6e6",
+  "date": "2026-12-12"
  },
  "/standards/6-sp-a-1-statistical-questions.html": {
-  "hash": "8a743a3d8aec447636b071cdb74ce6378fdb1c82",
-  "date": "2026-12-05"
+  "hash": "886baaa040eeae6cd4a31540fa8dc2e23a804aa7",
+  "date": "2026-12-12"
  },
  "/standards/6-sp-a-2-understanding-distributions.html": {
-  "hash": "5ea0e8b50e20f118121e865297f7d643064691fe",
-  "date": "2026-12-05"
+  "hash": "96c786226a5bd99633e68b18c2f58e1ca55edf6d",
+  "date": "2026-12-12"
  },
  "/standards/6-sp-a-3-center-vs-variability.html": {
-  "hash": "d7865a50e036c9181232a0faad79c9c1aa9be1cf",
-  "date": "2026-12-05"
+  "hash": "ef31ee46de6c5d3f45c0a6150216649e82ea5925",
+  "date": "2026-12-12"
  },
  "/standards/6-sp-b-4-data-displays-dot-histogram-box-plots.html": {
-  "hash": "5b3246f73bf3478c7d4946ee907056d06194fe25",
-  "date": "2026-12-05"
+  "hash": "0d71124533f4d203ec14e1f5f98ab9e4eba2f688",
+  "date": "2026-12-12"
  },
  "/standards/6-sp-b-5-numerical-data-summaries.html": {
-  "hash": "75714f63f9456956af88f50c3871d48c81734e17",
-  "date": "2026-12-05"
+  "hash": "a90a08c30d9fae08521e4a9eeb33e6f474f3f783",
+  "date": "2026-12-12"
  },
  "/standards/7-ee-a-1-like-terms-distributive.html": {
-  "hash": "58a71beb79e4ff9312de27a8d9849723ba644212",
-  "date": "2026-12-05"
+  "hash": "b535ff7cdf1eab06ebd9e72a963a51eaeb4dfbd5",
+  "date": "2026-12-12"
  },
  "/standards/7-ee-a-2-rewriting-expressions.html": {
-  "hash": "0518e886b6f379e100192a84fca8e575d542f02e",
-  "date": "2026-12-05"
+  "hash": "5ebad2486fdcdc4e1383a7761ad014f52bc51c3c",
+  "date": "2026-12-12"
  },
  "/standards/7-ee-b-3-multi-step-rational-problems.html": {
-  "hash": "4097ba76c7e541d7218549a33ef557dc8bc15a39",
-  "date": "2026-12-05"
+  "hash": "32afb44b7d43061a081b63c3c49da14c218e904c",
+  "date": "2026-12-12"
  },
  "/standards/7-ee-b-4a-two-step-equations.html": {
-  "hash": "49f814a468ed423beac96b9293a1f5a6c61d1541",
-  "date": "2026-12-05"
+  "hash": "d3ead504423cff92479199438476b05a09464cfb",
+  "date": "2026-12-12"
  },
  "/standards/7-ee-b-4b-two-step-inequalities.html": {
-  "hash": "54c1624435f3cd852813a232178d448c7e4849ba",
-  "date": "2026-12-05"
+  "hash": "b77b4c965c812f02783a65748045a42d87d643cb",
+  "date": "2026-12-12"
  },
  "/standards/7-g-a-1-scale-drawings.html": {
-  "hash": "355b8ebae0cedc644b947fe24ab7150ef2f73069",
-  "date": "2026-12-05"
+  "hash": "16e735e7a1cd3dcf8b36f598f2829b52e437cd55",
+  "date": "2026-12-12"
  },
  "/standards/7-g-a-2-triangle-inequality.html": {
-  "hash": "c2a550d03ce9c9a0c1b567ecce931324aeb9441a",
-  "date": "2026-12-05"
+  "hash": "0f454bd89237fd6389d182a4c6a33cbdea1197e0",
+  "date": "2026-12-12"
  },
  "/standards/7-g-a-3-cross-sections-of-3d-figures.html": {
-  "hash": "8b0a525b12019ab8a56751d5bfe59638c2c51d6c",
-  "date": "2026-12-05"
+  "hash": "679f46ab4ef544fd340cbaf43b13f51390616057",
+  "date": "2026-12-12"
  },
  "/standards/7-g-b-4-circumference-area-of-circles.html": {
-  "hash": "8cce8a7e1d396f4aceaf5d109add0c41ace5db82",
-  "date": "2026-12-05"
+  "hash": "6cee1afeb1a9c6ec4e8751d816e1699ca0cac2ec",
+  "date": "2026-12-12"
  },
  "/standards/7-g-b-5-angle-relationships.html": {
-  "hash": "c518dff6430dfca7ffcd4463223a8603f8e498ec",
-  "date": "2026-12-05"
+  "hash": "c389dce9bce09d0954e29729dc4f3cb79d8eebb8",
+  "date": "2026-12-12"
  },
  "/standards/7-g-b-6-composite-area-volume-surface-area.html": {
-  "hash": "139b0d792402a5e1c6ad1a0beaeac79a1fbad366",
-  "date": "2026-12-05"
+  "hash": "9c6eb7b8a07d223f031f8ab9c613a1c88f165dc1",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-1a-additive-inverse-opposites.html": {
-  "hash": "e155913c55751416aff63aa5530bb5b8a3d55e1a",
-  "date": "2026-12-05"
+  "hash": "204fe3248982f4a5b4a672b183a41af0ad140479",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-1b-adding-integers.html": {
-  "hash": "b1899d372e46eeda1766bee73995dd19b3096056",
-  "date": "2026-12-05"
+  "hash": "44808e43a5f1973c27f5c35c311cef4df3a6e59e",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-1c-subtracting-integers.html": {
-  "hash": "585de6e898b4bdfc37d4a662c2fd6c53aaa489d5",
-  "date": "2026-12-05"
+  "hash": "70f2e37f695a30bfc8c269b307821fa3ae5189e5",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-1d-adding-subtracting-rationals.html": {
-  "hash": "ab82db089cf2002dde4b4d7706b3e9f2974c2a35",
-  "date": "2026-12-05"
+  "hash": "3a6e98d9cea749006870b981e41645707e381bda",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-2a-multiplying-integers.html": {
-  "hash": "9bd9e7a2fd65d9f45dc1fe3153653639391e4a0e",
-  "date": "2026-12-05"
+  "hash": "7771e0ceda269217e8d9c9858ff5a429719fc854",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-2b-dividing-integers.html": {
-  "hash": "61d22947a6c6adcff8df854c27b03c4273323027",
-  "date": "2026-12-05"
+  "hash": "d867203782fb1f92758f00115658b58df4600daa",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-2c-multiplying-dividing-rationals.html": {
-  "hash": "95cf9d25e2d8cc464e25892f148440f96b515380",
-  "date": "2026-12-05"
+  "hash": "721f35ee2f244bb3d21cf8eed0b7f6f8b80c7802",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-2d-terminating-vs-repeating-decimals.html": {
-  "hash": "bb295b1f8faecd73cb258f8b928cf24e0d376614",
-  "date": "2026-12-05"
+  "hash": "bebee93f59112ddc41a4abfbae19c627347dd01e",
+  "date": "2026-12-12"
  },
  "/standards/7-ns-a-3-real-world-rational-number-problems.html": {
-  "hash": "13652b5fa0baf55f159a18f5bcbfe6c7140568f6",
-  "date": "2026-12-05"
+  "hash": "71e047aa36dcfc589131b95af6e3b502414b2340",
+  "date": "2026-12-12"
  },
  "/standards/7-rp-a-1-unit-rates.html": {
-  "hash": "c6e8fa76bbee7cbbe505a917799e0238660a3ac9",
-  "date": "2026-12-05"
+  "hash": "ada270c94304b224499f523f78876fe0966bb195",
+  "date": "2026-12-12"
  },
  "/standards/7-rp-a-2-constant-of-proportionality.html": {
-  "hash": "b8485fac38f9e60abe3e0b8922e88406f705bc97",
-  "date": "2026-12-05"
+  "hash": "7617466c2d1c321bd95770916782ff773c8a735e",
+  "date": "2026-12-12"
  },
  "/standards/7-rp-a-3-percent-problems.html": {
-  "hash": "1a7f016c9dbe6434ddd2247717228e1cdd33c392",
-  "date": "2026-12-05"
+  "hash": "97fed2c3f6bd21f6e918ebff2ac6a92e61dc0c8f",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-a-1-random-sampling.html": {
-  "hash": "7fbdb313070bc2265c3fc6a6e76482c821cf0eb3",
-  "date": "2026-12-05"
+  "hash": "a72b09aaf7ca4a2ebbc3e8c46e2a07942c10378e",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-a-2-inferences-from-random-samples.html": {
-  "hash": "3c379f75fdbb05fd1aaf0c46bef9df24d0cb89c4",
-  "date": "2026-12-05"
+  "hash": "0ab5789ea1a15086a82cfb2df2fbc4bb7eb913ab",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-b-3-comparing-populations-informally.html": {
-  "hash": "7df653f4418f00aea92ab341a113e16ff4b44581",
-  "date": "2026-12-05"
+  "hash": "254de6293e03e80841cbd6dc1020a3330c1c5baa",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-b-4-comparing-populations-numerically.html": {
-  "hash": "5b33038be634f11ea574a3c85b18b2306a9ad5aa",
-  "date": "2026-12-05"
+  "hash": "77ffc9514613b726e33dc6c45613ae926c589629",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-c-5-probability-scale-0-to-1.html": {
-  "hash": "0713ef721d1a3f050f6d6ef6581a0603b7e2989e",
-  "date": "2026-12-05"
+  "hash": "2704038b09cf71284c93f98c687cbf9b356fb196",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-c-6-experimental-theoretical-probability.html": {
-  "hash": "ef9afafcdd3a0cc467452fbbff764382711a200f",
-  "date": "2026-12-05"
+  "hash": "ee427ed36d0da3ea91d19649dd24ecfd60a50fad",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-c-7-probability-models.html": {
-  "hash": "38fba2183b5ca16eb4f3cdd892a9b5d7265a84a6",
-  "date": "2026-12-05"
+  "hash": "58323964ac8be4c42d61fffdba4ddc153d50dfe0",
+  "date": "2026-12-12"
  },
  "/standards/7-sp-c-8-compound-events.html": {
-  "hash": "6bd5258a0d58d61a3f85ef0bcd85b2db4160ba32",
-  "date": "2026-12-05"
+  "hash": "b67543d742fc28f81ea5a443b646651d86e9389a",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-a-1-exponent-rules.html": {
-  "hash": "fe29ede1d1cd7b299c56358c850ac14bae12b41b",
-  "date": "2026-12-05"
+  "hash": "5c39ecc8ea167957da229bb7b84c951a3c007a3f",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-a-2-square-cube-roots.html": {
-  "hash": "b507925439e180e0cd80d99d7c2fdaa21fff9a54",
-  "date": "2026-12-05"
+  "hash": "84e0c3107b3b49439278caf0df7c95ee1e2fc467",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-a-3-scientific-notation-conversion.html": {
-  "hash": "0030b3af28dcc6231abcec9bf6c554735eae9ba6",
-  "date": "2026-12-05"
+  "hash": "62933502cfbde178c68142e76b03caa298289653",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-a-4-operations-with-scientific-notation.html": {
-  "hash": "32ef2fa75aa32f2b64c2a8ee84bf7ac3b228bf26",
-  "date": "2026-12-05"
+  "hash": "69c4b9ebd5c6cc44eee67567830aa94be1f81e31",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-b-5-proportional-relationships.html": {
-  "hash": "0b571a690d5e6b57ae664d829fb55bbaf54a11c1",
-  "date": "2026-12-05"
+  "hash": "566e5c51b0e77b55646b3eb0fecfe91145b40df6",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-b-6-slope-intercept-form.html": {
-  "hash": "b5e56c91e93c1bb874aea1b08b73e295c6a617bf",
-  "date": "2026-12-05"
+  "hash": "bcba18290978f8a7203fa15851e0ea21d7d84815",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-c-7a-one-none-or-infinite-solutions.html": {
-  "hash": "5c360a9acffadee0e0643c173c4a252e57d35c8d",
-  "date": "2026-12-05"
+  "hash": "8480c3c82ba144b7c46a9d2beafc4d6ee0c8544a",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-c-7b-solving-linear-equations.html": {
-  "hash": "16c7a1e505f0ac4a96ebb4a1a03f57020146a5dc",
-  "date": "2026-12-05"
+  "hash": "2b18158947538672ea03182a5b2fedd4e3cf3a91",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-c-8-solving-systems.html": {
-  "hash": "984929e21c5660af295b069d229e9e127728cdd6",
-  "date": "2026-12-05"
+  "hash": "a10d5ace7a87323949d2975aead4d577797cba04",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-c-8a-systems-by-graphing.html": {
-  "hash": "f16350d01bfce7be992951f94e8d0f6935f3ce4a",
-  "date": "2026-12-05"
+  "hash": "58376bbda0316889e9076fd7ad0f6740faf3e877",
+  "date": "2026-12-12"
  },
  "/standards/8-ee-c-8c-systems-word-problems.html": {
-  "hash": "43866bbaf0eea43ccb43ad29d9641e527ccaf042",
-  "date": "2026-12-05"
+  "hash": "72c621d9d2716cf40341e763d68094c812c0b956",
+  "date": "2026-12-12"
  },
  "/standards/8-f-a-1-functions-definition.html": {
-  "hash": "5b804abf12e23bc46e786ec39d73ca96b02089da",
-  "date": "2026-12-05"
+  "hash": "ba4df0c51098c756fa8786c9d628db62f450b831",
+  "date": "2026-12-12"
  },
  "/standards/8-f-a-2-comparing-functions.html": {
-  "hash": "1b4d412e92ed7fb0a2f95e3de0795ef302dfcbe8",
-  "date": "2026-12-05"
+  "hash": "99a6bf5ea1bb078dfc6e4af68e8bc716d8db0e34",
+  "date": "2026-12-12"
  },
  "/standards/8-f-a-3-graphing-linear-equations.html": {
-  "hash": "b307720b467248d98ac0a6ffeca8189566ce8103",
-  "date": "2026-12-05"
+  "hash": "114dbb7b3599b14b762363a7678df340cc7ab5b6",
+  "date": "2026-12-12"
  },
  "/standards/8-f-b-4-constructing-linear-functions.html": {
-  "hash": "d0dd2e75e8bb56a24fd440ccfe3c009cb4c1db86",
-  "date": "2026-12-05"
+  "hash": "222efa6c64de202e8910f20035013d5ef4119652",
+  "date": "2026-12-12"
  },
  "/standards/8-f-b-5-qualitative-graph-features.html": {
-  "hash": "57b832b7260b87e30c1fb54ed1877bd0fba8b782",
-  "date": "2026-12-05"
+  "hash": "d6eb72e8c2a48076ec6d297db96f1f04e819a107",
+  "date": "2026-12-12"
  },
  "/standards/8-g-a-1-translations.html": {
-  "hash": "dcb81f65a5ad2023ae744ccb35ea67b10d0c74ea",
-  "date": "2026-12-05"
+  "hash": "6da82d0d024e4f78ee4ae069c034566a9a4bf9cd",
+  "date": "2026-12-12"
  },
  "/standards/8-g-a-2-reflections-congruence.html": {
-  "hash": "8f5f1d19ab595204a7b0695e503a82349248acf7",
-  "date": "2026-12-05"
+  "hash": "befb318c4bc79b8f4954a54316ce5aabd5a748a2",
+  "date": "2026-12-12"
  },
  "/standards/8-g-a-3-rotations.html": {
-  "hash": "d60d811129166b243c6441eea60f77b02a83aa1c",
-  "date": "2026-12-05"
+  "hash": "62e74878bdc047e6549c116d1309ba73da3dbfb2",
+  "date": "2026-12-12"
  },
  "/standards/8-g-a-4-dilations-similarity.html": {
-  "hash": "5de807d0e4d07bdc9c75c240742ddcb494d44fc3",
-  "date": "2026-12-05"
+  "hash": "83570149df5021b64b46dd950e00e1dd8c08316b",
+  "date": "2026-12-12"
  },
  "/standards/8-g-a-5-angle-relationships.html": {
-  "hash": "002bd8dbed94239bddae6f6220f49d105c9cd402",
-  "date": "2026-12-05"
+  "hash": "7eda0bd599ab64e11f8d7d33e8a0d168c6f8e537",
+  "date": "2026-12-12"
  },
  "/standards/8-g-b-6-converse-of-pythagorean-theorem.html": {
-  "hash": "8cb6d491d94c4bdf2667e85344d4309aa2c96c8f",
-  "date": "2026-12-05"
+  "hash": "0edb58dac68ad4525ca72c608486dd470c56523f",
+  "date": "2026-12-12"
  },
  "/standards/8-g-b-7-pythagorean-theorem.html": {
-  "hash": "c8df0938b9ed212f56a1334f7bdf5ee1da319c13",
-  "date": "2026-12-05"
+  "hash": "87ac5b7ca96548d15236a9b2f293922a5e99dcce",
+  "date": "2026-12-12"
  },
  "/standards/8-g-b-8-distance-on-coordinate-plane.html": {
-  "hash": "fdfea88d231137659f540cdd2325d2ef6ab88c72",
-  "date": "2026-12-05"
+  "hash": "72f5cde1a103a5e3465fdd656fc95cce3381dac9",
+  "date": "2026-12-12"
  },
  "/standards/8-g-c-9-volume-of-cones-cylinders-spheres.html": {
-  "hash": "3448d568867874b29cf262fbcd45b84b3e908598",
-  "date": "2026-12-05"
+  "hash": "439a06e91be487fab61e7add4b5e2128d7dba8ea",
+  "date": "2026-12-12"
  },
  "/standards/8-ns-a-1-rational-vs-irrational-numbers.html": {
-  "hash": "8b5d1057c47db0e945e2a6bf3945fe7737cf15db",
-  "date": "2026-12-05"
+  "hash": "d473ddab4017ea18c94656e4d71be8a16a89a494",
+  "date": "2026-12-12"
  },
  "/standards/8-ns-a-2-approximating-irrationals.html": {
-  "hash": "cfb812ca550f50c971c1dafde9fe61a3a5b8dd1f",
-  "date": "2026-12-05"
+  "hash": "35cb9f4ba03377ac58ebafc582086246d2d5f3f9",
+  "date": "2026-12-12"
  },
  "/standards/8-sp-a-1-scatter-plots.html": {
-  "hash": "530bf9677e71c9086bdd99812ca98b08f9d39979",
-  "date": "2026-12-05"
+  "hash": "82dd5c3686db0d3824eed562b6eedff59e0a416b",
+  "date": "2026-12-12"
  },
  "/standards/8-sp-a-2-lines-of-best-fit.html": {
-  "hash": "2df70ca44c778775366ddb3a00730f0f7df4c286",
-  "date": "2026-12-05"
+  "hash": "4379556e06ab2160866dcf002dc2d5af882528f4",
+  "date": "2026-12-12"
  },
  "/standards/8-sp-a-3-scatter-plot-slope-intercept.html": {
-  "hash": "556e531e28bcaee391bb17f1c7ef1493eb5130a1",
-  "date": "2026-12-05"
+  "hash": "39647effaf54368eca172d66c480eb856486edb1",
+  "date": "2026-12-12"
  },
  "/standards/8-sp-a-4-two-way-tables.html": {
-  "hash": "26a12bb464628525fdda0e0f5e2202d4003e3685",
-  "date": "2026-12-05"
+  "hash": "86fbaa41acff907f1d0e2e30f3f4f5bce8493c2a",
+  "date": "2026-12-12"
  },
  "/sub-plans.html": {
-  "hash": "24ce9f1c971cfe3a19a5f447cbadf8eccd35a780",
-  "date": "2026-12-05"
+  "hash": "53cef62f5c3d2729f5cdf53e5ef1ef288ae6cc16",
+  "date": "2026-12-12"
  },
  "/warm-ups.html": {
-  "hash": "24c9c0f42a0924af50b1d2caefc46c1329621e4f",
-  "date": "2026-12-05"
+  "hash": "145c6d3e2f9ca00a517f8b13e42b205bc6678717",
+  "date": "2026-12-12"
  },
  "/warm-ups/algebra-1.html": {
-  "hash": "0ce352a5a809f7642f9de263cdd24dc331ddba23",
-  "date": "2026-12-05"
+  "hash": "20dea872cb45422710d5ecf7729dd2e86f7c6fcd",
+  "date": "2026-12-12"
  },
  "/warm-ups/grade-5.html": {
-  "hash": "14384280d469d3e186f4dfeefdc10a42b25b04a0",
-  "date": "2026-12-05"
+  "hash": "74d6d8c3172a127bd15b9f4b2bc0850509366f5d",
+  "date": "2026-12-12"
  },
  "/warm-ups/grade-6.html": {
-  "hash": "06f9e6a843c16b32fee0a3ee7a0be6119c5a9c9c",
-  "date": "2026-12-05"
+  "hash": "15695c622ce12ef566d011da533fb4de0ecf8d1e",
+  "date": "2026-12-12"
  },
  "/warm-ups/grade-7.html": {
-  "hash": "f5116df7aff2f6b9b1552430b838aa50b263c598",
-  "date": "2026-12-05"
+  "hash": "98a15b22679a3a931e46d79075e5b1a4afecb94d",
+  "date": "2026-12-12"
  },
  "/warm-ups/grade-8.html": {
-  "hash": "a8153939e78800533f619c760fa4b6146060054e",
-  "date": "2026-12-05"
+  "hash": "f08a85866f03ef6290d5e109d8265edf8e3118e2",
+  "date": "2026-12-12"
  },
  "/word-wall.html": {
-  "hash": "866d8fa63587a3371e493bde456e10c8ae00ae15",
-  "date": "2026-12-05"
+  "hash": "0130976d94d7ea926b52b4565970d9ea98c498cb",
+  "date": "2026-12-12"
  },
  "/word-wall/30-60-90-triangle-geometry.html": {
-  "hash": "c8867a66f4c189bd65a769decc9ee73f9dd3ba10",
-  "date": "2026-12-05"
+  "hash": "cf5760611b824c093acac61ebe6729bd0285066c",
+  "date": "2026-12-12"
  },
  "/word-wall/45-45-90-triangle-geometry.html": {
-  "hash": "e12cc12e758b1fd50b9d4f4748207ab783b27b6b",
-  "date": "2026-12-05"
+  "hash": "229f3fa5f0595c267bb65589dbadee87f6af4848",
+  "date": "2026-12-12"
  },
  "/word-wall/aa-similarity-geometry.html": {
-  "hash": "905775c7c3f524a1fc18f726a2d2ce91a450b080",
-  "date": "2026-12-05"
+  "hash": "d88717bb6534c4c93727b0e10595301809511d29",
+  "date": "2026-12-12"
  },
  "/word-wall/aas-congruence-geometry.html": {
-  "hash": "7d6f342199ad8e4b245e44ee947ef31b6abfc630",
-  "date": "2026-12-05"
+  "hash": "00d3f6649467206b8f7cff8604e2a4c5e42b2dea",
+  "date": "2026-12-12"
  },
  "/word-wall/absolute-value-equation-algebra.html": {
-  "hash": "3633b959ecbb2e7f32bec0672e6635a3b207925c",
-  "date": "2026-12-05"
+  "hash": "0d44ccb0fb16ec5976e50b9f046003fa4e0958a2",
+  "date": "2026-12-12"
  },
  "/word-wall/absolute-value-grade-6.html": {
-  "hash": "5ae7d07331669ff1986811a48cc1175f174cbe2a",
-  "date": "2026-12-05"
+  "hash": "e8d0497b0e17c605698ed563b27b38f2565da87b",
+  "date": "2026-12-12"
  },
  "/word-wall/absolute-value-grade-7.html": {
-  "hash": "d948a64c53f76e63742ef7d6eea4cdcf5292156e",
-  "date": "2026-12-05"
+  "hash": "141bd4398586e35bfeb251878974632fd66f22ed",
+  "date": "2026-12-12"
  },
  "/word-wall/absolute-value-inequality-algebra.html": {
-  "hash": "b271ecb423ee778c15f336ee2e5e9d8bf4228b84",
-  "date": "2026-12-05"
+  "hash": "6bf37412fe6d4b941fb2d28c2566d808f2a35410",
+  "date": "2026-12-12"
  },
  "/word-wall/acute-angle-geometry.html": {
-  "hash": "d312e242a1d9abcc01f0d0dfc2dc263b1350081b",
-  "date": "2026-12-05"
+  "hash": "38ecef1fea83baea42898e292ec8630e35d2cce7",
+  "date": "2026-12-12"
  },
  "/word-wall/acute-obtuse-grade-8.html": {
-  "hash": "4302c3ed5be26cb92a43fd143150a98f2ee45ce7",
-  "date": "2026-12-05"
+  "hash": "e967cda64686547f722a5ed18ed0c5492c28e135",
+  "date": "2026-12-12"
  },
  "/word-wall/add-fractions-grade-5.html": {
-  "hash": "6521d3d253a8e625033786ec45e6f0c88d5a2063",
-  "date": "2026-12-05"
+  "hash": "9da9ba17366b82f5c0c939ebc2da551dcce7a47b",
+  "date": "2026-12-12"
  },
  "/word-wall/add-subtract-decimals-grade-5.html": {
-  "hash": "59de9f7059c6354cd665728447913eaa8de9e251",
-  "date": "2026-12-05"
+  "hash": "c53ca45adeed6111021d1747b072fb5d4357b54d",
+  "date": "2026-12-12"
  },
  "/word-wall/additive-inverse-grade-7.html": {
-  "hash": "73be7983e6d3cd45e0d4a777e6f97e74b4d1dc85",
-  "date": "2026-12-05"
+  "hash": "319ac183c491ead753de2bef4fa2c047c623af0f",
+  "date": "2026-12-12"
  },
  "/word-wall/adjacent-angles-geometry.html": {
-  "hash": "75a0f38a2820d13a06484c5037c7b35f022fad80",
-  "date": "2026-12-05"
+  "hash": "ef0f1a0b25b4f563ebad598cd0a0a251b3318c4e",
+  "date": "2026-12-12"
  },
  "/word-wall/algebraic-expression-grade-6.html": {
-  "hash": "0cb17a964e2cbe5206222762cd0c8a27e4c9a7aa",
-  "date": "2026-12-05"
+  "hash": "0b20d6a66727d39507f6c4f3e6a8bbf20d285da9",
+  "date": "2026-12-12"
  },
  "/word-wall/alternate-exterior-angles-geometry.html": {
-  "hash": "89a624b66d315a6ef67e70e17a7dfc86afb12dd4",
-  "date": "2026-12-05"
+  "hash": "c0e1225cd61b50b1eb5b2b4e0452faa522f9a218",
+  "date": "2026-12-12"
  },
  "/word-wall/alternate-interior-angles-geometry.html": {
-  "hash": "f82a0511d77769734c2a3f66b514ec50218bea7e",
-  "date": "2026-12-05"
+  "hash": "3d271f4c969190f329d92d0aa23a7df9ffccb67c",
+  "date": "2026-12-12"
  },
  "/word-wall/alternate-interior-angles-grade-8.html": {
-  "hash": "73c98c019d120b0443b523c4a81153e7659bfb1f",
-  "date": "2026-12-05"
+  "hash": "5c504fa05294bae5f1c29d61b8e9acd448619b99",
+  "date": "2026-12-12"
  },
  "/word-wall/altitude-of-a-triangle-geometry.html": {
-  "hash": "b72fc409888ece727eec4b63cb4fcb67928481e6",
-  "date": "2026-12-05"
+  "hash": "6fbfa714569219576a7bc910890eb132f3daec75",
+  "date": "2026-12-12"
  },
  "/word-wall/and-intersection-algebra.html": {
-  "hash": "7f0f11eef1339d47414a74940bc97b44af141e28",
-  "date": "2026-12-05"
+  "hash": "bb2b503addc0e0f261a38c93ee5f9175d31eb59c",
+  "date": "2026-12-12"
  },
  "/word-wall/angle-bisector-geometry.html": {
-  "hash": "d6486785904534ca821095d38b45b2fc0ea56538",
-  "date": "2026-12-05"
+  "hash": "d9d316ebf28177f79a76454dcabb36e1919b89de",
+  "date": "2026-12-12"
  },
  "/word-wall/angle-geometry.html": {
-  "hash": "cd0d5e7ed4c15e0a4d8b9e90d7739dbee7f32543",
-  "date": "2026-12-05"
+  "hash": "884d0f0a9ae25278119198fa0dab4bea4df9c798",
+  "date": "2026-12-12"
  },
  "/word-wall/angle-of-elevation-geometry.html": {
-  "hash": "8b393d7da5581855e885dceb4ee5ec18750d6812",
-  "date": "2026-12-05"
+  "hash": "2f731c63db29603ce2723a56bdf1211f24d4defc",
+  "date": "2026-12-12"
  },
  "/word-wall/angle-of-rotation-grade-8.html": {
-  "hash": "cbb4fa23a7b7a09a8c1e33c877038cbff36b7657",
-  "date": "2026-12-05"
+  "hash": "9553824f2e02348813eb543501fead4e35350da5",
+  "date": "2026-12-12"
  },
  "/word-wall/arc-geometry.html": {
-  "hash": "ce01cad92b50568a49189559fef7c4b355fd201a",
-  "date": "2026-12-05"
+  "hash": "5f5792ebeea384aa94e76f6ed36ff76f18b9cead",
+  "date": "2026-12-12"
  },
  "/word-wall/arc-length-geometry.html": {
-  "hash": "b125e281bdc108b9b2d33c1807dee65e04ab5aa2",
-  "date": "2026-12-05"
+  "hash": "798cbf3d9f3b86b7c39d3169235c2132c6995157",
+  "date": "2026-12-12"
  },
  "/word-wall/area-geometry.html": {
-  "hash": "ccd98a62ee268ede8634e6ed395f1c5c18a086c4",
-  "date": "2026-12-05"
+  "hash": "9a6e66ddaaba6838595462221cee64eb283fee07",
+  "date": "2026-12-12"
  },
  "/word-wall/area-model-grade-5.html": {
-  "hash": "7f7fd8f34e9c8d59358ccb2b7dab4084857326ed",
-  "date": "2026-12-05"
+  "hash": "f5250fd4bbc573b35ccd212a08d9078201017b0b",
+  "date": "2026-12-12"
  },
  "/word-wall/arithmetic-sequence-algebra.html": {
-  "hash": "4eddd69924adfb6f8d9cf09adb97ffa83cf5629c",
-  "date": "2026-12-05"
+  "hash": "389ef605a20e30d551cf9f634e2a435e916fc62b",
+  "date": "2026-12-12"
  },
  "/word-wall/asa-congruence-geometry.html": {
-  "hash": "a9a3b70a9c12b9270a1faa1dba0133361fc3b72e",
-  "date": "2026-12-05"
+  "hash": "d2abe3a901ea29402fc1aa2ffc4412499081fb99",
+  "date": "2026-12-12"
  },
  "/word-wall/association-grade-8.html": {
-  "hash": "4d53c0cf0339fd78ed5024b58afc761828d4b880",
-  "date": "2026-12-05"
+  "hash": "653fcd4e399dcbeb91b533c8851447ed58039e45",
+  "date": "2026-12-12"
  },
  "/word-wall/attribute-grade-5.html": {
-  "hash": "556e349163befdf1c70a07be2e308d37a3237b4d",
-  "date": "2026-12-05"
+  "hash": "745084a5740f923d69f7093ad2aaa83305e3eff1",
+  "date": "2026-12-12"
  },
  "/word-wall/axis-of-reflection-grade-8.html": {
-  "hash": "524a560e1a85a5f4fcd48555c6c9b7048c926aba",
-  "date": "2026-12-05"
+  "hash": "abe763fbd05f7f0d2dbf14497e8ccaef17cfcc73",
+  "date": "2026-12-12"
  },
  "/word-wall/axis-of-symmetry-algebra.html": {
-  "hash": "233ecb62051f14b12708a755fff56524d8afe98a",
-  "date": "2026-12-05"
+  "hash": "2560a91a30c072edc702a6b611d6b8e0897c209b",
+  "date": "2026-12-12"
  },
  "/word-wall/base-algebra.html": {
-  "hash": "461d701fd670c44adcc1d66bb950f5e43af12b85",
-  "date": "2026-12-05"
+  "hash": "c88f978c74ec0f5d3e897f5c52ce39c7c31688a2",
+  "date": "2026-12-12"
  },
  "/word-wall/base-area-grade-5.html": {
-  "hash": "56685e01e37f3bb3a5d5dda0c52189883fbfd36c",
-  "date": "2026-12-05"
+  "hash": "250384cffc4e1bbcbfe71f21656040051dae1867",
+  "date": "2026-12-12"
  },
  "/word-wall/base-area-grade-6.html": {
-  "hash": "ec0fa81da9fc6a9784548d11a9c9123c3e5388bb",
-  "date": "2026-12-05"
+  "hash": "7c67674615cfe14df430e43e1f497a17e9146212",
+  "date": "2026-12-12"
  },
  "/word-wall/base-exponents-grade-6.html": {
-  "hash": "06dc64a0d35b4baf96cb78df0609dbd697a9ccb4",
-  "date": "2026-12-05"
+  "hash": "f2f7d99d63776634ecab279de41154f9d82d3cdf",
+  "date": "2026-12-12"
  },
  "/word-wall/base-geometry-grade-6.html": {
-  "hash": "9c6c4a392808b9bc7cf39ebca5950c51266fb401",
-  "date": "2026-12-05"
+  "hash": "30a2970098ebf3eb557510a8876d278ea65150f4",
+  "date": "2026-12-12"
  },
  "/word-wall/benchmark-fraction-grade-5.html": {
-  "hash": "36126a60185467f741d6a3fde193005be0486513",
-  "date": "2026-12-05"
+  "hash": "edbcb9792980e34a8be3fec956da2463c4a6e4b5",
+  "date": "2026-12-12"
  },
  "/word-wall/binomial-algebra.html": {
-  "hash": "919001ebbba2963549d144bc7454a98c8ae2ff9d",
-  "date": "2026-12-05"
+  "hash": "dc3ad8d3b61312cc50f32c056bbea2256e81adcc",
+  "date": "2026-12-12"
  },
  "/word-wall/box-plot-grade-6.html": {
-  "hash": "92789f5bf23147f0514f1ad9fedc39ed1a9e07df",
-  "date": "2026-12-05"
+  "hash": "5514149f5724c8ef6559077a25a2725aaea92d04",
+  "date": "2026-12-12"
  },
  "/word-wall/brackets-grade-5.html": {
-  "hash": "7d6048ee73acfb03229d4ab73295ca35e3c83dd1",
-  "date": "2026-12-05"
+  "hash": "16f3c132da593dfe5b077088c27753ddacfca5b7",
+  "date": "2026-12-12"
  },
  "/word-wall/capacity-grade-5.html": {
-  "hash": "39ff8f8bd163f51c39dc87685d54c585be533dc4",
-  "date": "2026-12-05"
+  "hash": "9bf969a0f92f9d9134d06b97cc4bfbddc9514970",
+  "date": "2026-12-12"
  },
  "/word-wall/center-grade-6.html": {
-  "hash": "91e43a103f3223990ff2c7e2ef60c0bad5dc1b75",
-  "date": "2026-12-05"
+  "hash": "04ba89e159471fd8096a50fa277bc8f99bfb2680",
+  "date": "2026-12-12"
  },
  "/word-wall/center-grade-7.html": {
-  "hash": "c3c89e3c964b63f197e8fde39958af803d97e2dd",
-  "date": "2026-12-05"
+  "hash": "04e2bd1b6afabb7741dc5dd0cfb6e8f2305ba300",
+  "date": "2026-12-12"
  },
  "/word-wall/center-of-dilation-grade-8.html": {
-  "hash": "0d1a097f4560bfd6f9251a6c5333f679fb6cb7b0",
-  "date": "2026-12-05"
+  "hash": "64e15df0c4b0885f4a719b62da0ab6f3ab173c08",
+  "date": "2026-12-12"
  },
  "/word-wall/center-of-rotation-geometry.html": {
-  "hash": "838d67f1873c6d8111b46c4b6519d26784e2717f",
-  "date": "2026-12-05"
+  "hash": "373d8efa3e652c269c45f9b4536b7b47814a00a3",
+  "date": "2026-12-12"
  },
  "/word-wall/center-of-rotation-grade-8.html": {
-  "hash": "9dc8a005f45d6b924e00df4374b6b24456b9371a",
-  "date": "2026-12-05"
+  "hash": "b43dd848d81a9dc3047fefe64db05e41584e85c6",
+  "date": "2026-12-12"
  },
  "/word-wall/central-angle-geometry.html": {
-  "hash": "6257aea1867d4c8b76ef5ff14a4c70df1c75d433",
-  "date": "2026-12-05"
+  "hash": "92c8f93650e983a0bc21fea37b31ac48134ec29e",
+  "date": "2026-12-12"
  },
  "/word-wall/centroid-geometry.html": {
-  "hash": "f67ca38ef2a8d28824411879b8a3d661cda784c1",
-  "date": "2026-12-05"
+  "hash": "216fbe76342a4dc4d1901fbbdc04cf3d8f3f7a86",
+  "date": "2026-12-12"
  },
  "/word-wall/certain-event-grade-7.html": {
-  "hash": "fb73418b91076de3efe4c849527401012de77d13",
-  "date": "2026-12-05"
+  "hash": "ba34565ed15d0c7c4a5629de4870e43f4d7d36fc",
+  "date": "2026-12-12"
  },
  "/word-wall/chord-geometry.html": {
-  "hash": "5c3878c4c2400bfc10d1511d1bec91e7f7ad562a",
-  "date": "2026-12-05"
+  "hash": "c9583b1d08efda73bca2b96deafbab0357edc07e",
+  "date": "2026-12-12"
  },
  "/word-wall/circumcenter-geometry.html": {
-  "hash": "72e0015127aa48dc66e9ba1a7e59f9a8683fbf85",
-  "date": "2026-12-05"
+  "hash": "4aa7fcdd2e6239af36e6f3ea22c03000b239a5f0",
+  "date": "2026-12-12"
  },
  "/word-wall/circumference-grade-7.html": {
-  "hash": "07c95855c46ccd7a52ed6900107eed663cd22e7e",
-  "date": "2026-12-05"
+  "hash": "17fd89290a56a2dffc956397e1c0f584cc2d1c1e",
+  "date": "2026-12-12"
  },
  "/word-wall/classify-2d-figures-grade-5.html": {
-  "hash": "9fcfe4eb0042a1ed08c7969086a8ce12a558b7b0",
-  "date": "2026-12-05"
+  "hash": "7842277c78e281c6d12c8b336c64967bbd1fe993",
+  "date": "2026-12-12"
  },
  "/word-wall/clockwise-counterclockwise-grade-8.html": {
-  "hash": "41915f11f8c2f6f29fa6d9480624613f3a0ca92c",
-  "date": "2026-12-05"
+  "hash": "d808df9dab260cbbd5fb388e816182a64cd9e319",
+  "date": "2026-12-12"
  },
  "/word-wall/closed-circle-algebra.html": {
-  "hash": "5ae3ddad4e096a3fecb3a11b75af2731884cc0c4",
-  "date": "2026-12-05"
+  "hash": "9ab9eaabb32efbe0cbb157d071eae82f6fec7b36",
+  "date": "2026-12-12"
  },
  "/word-wall/closed-circle-grade-7.html": {
-  "hash": "f37a6d1e90629be5ee493beec9456a397ffa7793",
-  "date": "2026-12-05"
+  "hash": "3810ad7332719665188fcfc73ac48534d4408a19",
+  "date": "2026-12-12"
  },
  "/word-wall/co-interior-angles-geometry.html": {
-  "hash": "ce9a81c8df5607f7ea4aaa610292d429fdf10a3d",
-  "date": "2026-12-05"
+  "hash": "4ae90518d80a5985b8591bb6a11b2c02763f277c",
+  "date": "2026-12-12"
  },
  "/word-wall/co-interior-angles-grade-8.html": {
-  "hash": "82ed58df8d320b8a68e6bd5fbc4ef45e909904d2",
-  "date": "2026-12-05"
+  "hash": "b9f32d43d53c1bab94639dfb206716bb5e7431e4",
+  "date": "2026-12-12"
  },
  "/word-wall/coefficient-algebra.html": {
-  "hash": "3eb824b5000b613dd9ffdc618cdf129084a404fe",
-  "date": "2026-12-05"
+  "hash": "a0da02308d4967d169f18e67fe03961eb4be8404",
+  "date": "2026-12-12"
  },
  "/word-wall/coefficient-grade-6.html": {
-  "hash": "026cebdedeb6aeffe447312104463a441e40b9f6",
-  "date": "2026-12-05"
+  "hash": "a5b426a3f92b59f69e5cdcb307af1d79ea87a8d2",
+  "date": "2026-12-12"
  },
  "/word-wall/coefficient-grade-7.html": {
-  "hash": "79f113aefc078f9c87894e8d56b133814f0c1644",
-  "date": "2026-12-05"
+  "hash": "314c0c7083e809c0fd8298346d410e0ea9748161",
+  "date": "2026-12-12"
  },
  "/word-wall/coefficient-grade-8.html": {
-  "hash": "0094122c37b813a55fffb98abe4b6e33880eb373",
-  "date": "2026-12-05"
+  "hash": "7b649cfb1c75077676b3a9f9a3df788280f4bbe3",
+  "date": "2026-12-12"
  },
  "/word-wall/common-denominator-grade-5.html": {
-  "hash": "bad58203a35b38fc88c096fc7fd748607f8f8b89",
-  "date": "2026-12-05"
+  "hash": "b7c81dbd32980d8bd7551167ee56b65dae11efe3",
+  "date": "2026-12-12"
  },
  "/word-wall/common-denominator-grade-7.html": {
-  "hash": "86d8b5da527d41b342a5965d3f84853526ca051b",
-  "date": "2026-12-05"
+  "hash": "db9b1a92130ba8fa61ec7d5a9e8a2ad638feaa70",
+  "date": "2026-12-12"
  },
  "/word-wall/common-difference-algebra.html": {
-  "hash": "1af19112052df9d89c996d70c8d6012f0a815d84",
-  "date": "2026-12-05"
+  "hash": "2c2a4fa79facf96adccb051bcacef0d9cb18dc15",
+  "date": "2026-12-12"
  },
  "/word-wall/common-factor-grade-6.html": {
-  "hash": "cfa3600f74d107404bb3cd636229c9dd78e6c2e5",
-  "date": "2026-12-05"
+  "hash": "bef1ed25b33e0f9bc9c6c74861a915594e1bbfff",
+  "date": "2026-12-12"
  },
  "/word-wall/common-multiple-grade-6.html": {
-  "hash": "f5ce32242fe190b56164bd10641bd0e27ec58707",
-  "date": "2026-12-05"
+  "hash": "40a7a842af0c9cf45a4a7efae353b02100e1c9ae",
+  "date": "2026-12-12"
  },
  "/word-wall/common-ratio-algebra.html": {
-  "hash": "956422928d7182fa6883bcf931b5782f70187716",
-  "date": "2026-12-05"
+  "hash": "fccdd881983a82e8adca91ced02670080e9312c9",
+  "date": "2026-12-12"
  },
  "/word-wall/compare-decimals-grade-5.html": {
-  "hash": "609be5c68c6bbcee7f34d2af46ea6dae11ab3f3d",
-  "date": "2026-12-05"
+  "hash": "e17045741b5ed725808ad9498605c7d2712ae619",
+  "date": "2026-12-12"
  },
  "/word-wall/complementary-angles-geometry.html": {
-  "hash": "c94290269eb341cf0a87c4efe14afd0e016756fa",
-  "date": "2026-12-05"
+  "hash": "c97252216908f9a5d942cc6894210be992ea1155",
+  "date": "2026-12-12"
  },
  "/word-wall/complementary-grade-7.html": {
-  "hash": "8c107bbae20cae0806c355334c25b5d264d52e05",
-  "date": "2026-12-05"
+  "hash": "b104ffb804b80e69d5b35b21e67919cd177a9561",
+  "date": "2026-12-12"
  },
  "/word-wall/completing-the-square-algebra.html": {
-  "hash": "91530b6d572f55880f26cf08e40b47ccda723d4f",
-  "date": "2026-12-05"
+  "hash": "3fc77cd2432988010a039216598c3b36abfe9d7c",
+  "date": "2026-12-12"
  },
  "/word-wall/complex-fraction-grade-7.html": {
-  "hash": "611d7391a56b9b7178b400981cb34980caf0ba41",
-  "date": "2026-12-05"
+  "hash": "0ec023576840fba0e26c618a3d9639b241525f60",
+  "date": "2026-12-12"
  },
  "/word-wall/composite-figure-grade-7.html": {
-  "hash": "ccc586155bb423d49ee83be0cfc43e2dcfe977ed",
-  "date": "2026-12-05"
+  "hash": "2e60fa6f671a3159007ab71c378bc5804e188130",
+  "date": "2026-12-12"
  },
  "/word-wall/composite-solid-geometry.html": {
-  "hash": "aa99523b95d84039ffb211478abbd5216f6473e5",
-  "date": "2026-12-05"
+  "hash": "b52e1acd43796d6657bb507b175bb7a0a33bf693",
+  "date": "2026-12-12"
  },
  "/word-wall/composite-solid-grade-5.html": {
-  "hash": "3ec5bb090d02f9de9ad8fa75b2d59f42dded121c",
-  "date": "2026-12-05"
+  "hash": "2c1ccbb97078929bb0bbc013ee72b4c3310b63dc",
+  "date": "2026-12-12"
  },
  "/word-wall/composition-grade-8.html": {
-  "hash": "738728e094d8c3daf4cc26153e39454eca0bea4a",
-  "date": "2026-12-05"
+  "hash": "3dfe201359e26f431d0b44ccfecf3af1ba3febf1",
+  "date": "2026-12-12"
  },
  "/word-wall/composition-of-transformations-geometry.html": {
-  "hash": "fa239503ed9f421c883b77645a8e9fca7320c004",
-  "date": "2026-12-05"
+  "hash": "486b1cdb11df450c5c78ca07d3ca364d8a21e42a",
+  "date": "2026-12-12"
  },
  "/word-wall/compound-event-grade-7.html": {
-  "hash": "8dd5685854db0fbf608b4f504e342e14c0fb54c1",
-  "date": "2026-12-05"
+  "hash": "a32f79163de81bfe3291331b51cd07edd73f08fb",
+  "date": "2026-12-12"
  },
  "/word-wall/compound-inequality-algebra.html": {
-  "hash": "9cb783dc4d74580b20dc0f79014eecb6a1587c58",
-  "date": "2026-12-05"
+  "hash": "589255eebc2a92b304518dd86644d65b205360bc",
+  "date": "2026-12-12"
  },
  "/word-wall/conditional-frequency-grade-8.html": {
-  "hash": "044478e311db1342fc14c7c8d1001c08e66d5435",
-  "date": "2026-12-05"
+  "hash": "e879275ae0612fd81cde7178f92bbca4d336cf5a",
+  "date": "2026-12-12"
  },
  "/word-wall/cone-grade-8.html": {
-  "hash": "66475250ffab2206152131ae5dd397cdf92c0fb2",
-  "date": "2026-12-05"
+  "hash": "8aae2fff87d3bf3f37a74096d4153a724c52f9bd",
+  "date": "2026-12-12"
  },
  "/word-wall/congruent-angles-geometry.html": {
-  "hash": "87eb0fe6b6a4a7979e94c1d364438103236effec",
-  "date": "2026-12-05"
+  "hash": "bdaade50f8bb3fc16871ee6ca39bb9e7af4770ce",
+  "date": "2026-12-12"
  },
  "/word-wall/congruent-grade-8.html": {
-  "hash": "f5e6070d8372169ef745b598aadafad8a34cddb8",
-  "date": "2026-12-05"
+  "hash": "b35358174824470526f3e67a935e7924f1f9402f",
+  "date": "2026-12-12"
  },
  "/word-wall/congruent-segments-geometry.html": {
-  "hash": "0eeeb2c9a7c47fa8031c8112326049bf1fd86d70",
-  "date": "2026-12-05"
+  "hash": "fb1348819ae2445ef345b9445f9c055d3b7c6d7c",
+  "date": "2026-12-12"
  },
  "/word-wall/consecutive-integers-grade-8.html": {
-  "hash": "a6abea9cf32c1c46cb4477d6df8aca76e38f1828",
-  "date": "2026-12-05"
+  "hash": "1e93cf18a63ef08b66c9b2cac7fa90f893617ca6",
+  "date": "2026-12-12"
  },
  "/word-wall/constant-algebra.html": {
-  "hash": "a2a4d3cf4ce06ca1d84bd4374f1d4ecec71cda74",
-  "date": "2026-12-05"
+  "hash": "c494e2b741daad35a9090e4689a4c73439e26763",
+  "date": "2026-12-12"
  },
  "/word-wall/constant-grade-6.html": {
-  "hash": "2c7427c9c98432303998575cf8f4c2307f15445a",
-  "date": "2026-12-05"
+  "hash": "17c701551d6a5647dde2ae5b3a1008fd99e597c7",
+  "date": "2026-12-12"
  },
  "/word-wall/constant-grade-7.html": {
-  "hash": "ac3513a42f905fc919a53499c9b51aad05ab482f",
-  "date": "2026-12-05"
+  "hash": "567ea527affddcad780cae1260555d5f44d8eda1",
+  "date": "2026-12-12"
  },
  "/word-wall/constant-of-proportionality-grade-7.html": {
-  "hash": "6ac858b9632acde00f037dba6f43e3bc7749d09b",
-  "date": "2026-12-05"
+  "hash": "dd67464bc36adb03e2bc13577c1a426662db5779",
+  "date": "2026-12-12"
  },
  "/word-wall/constant-of-proportionality-grade-8.html": {
-  "hash": "8b761dbf482d780c19b2732308f8dfd7f1812bd6",
-  "date": "2026-12-05"
+  "hash": "47e09854d37a1b192875e45d66ba0b5f5704d0f0",
+  "date": "2026-12-12"
  },
  "/word-wall/constraint-grade-8.html": {
-  "hash": "5f5843ab78fb8193112dc8e830e1e77f52490c1a",
-  "date": "2026-12-05"
+  "hash": "9bf48f68e1d24b2bec1d74704ff665c777200ec1",
+  "date": "2026-12-12"
  },
  "/word-wall/context-check-grade-8.html": {
-  "hash": "e4da65d3930c0d20d7241d5ea5defca4377ff171",
-  "date": "2026-12-05"
+  "hash": "ac34ff6bdf2f3a8e0aa5f85ffae075bb230ba3c0",
+  "date": "2026-12-12"
  },
  "/word-wall/converse-grade-8.html": {
-  "hash": "b8c5d850e1f61b0916f22e5b40937e99b69fff6d",
-  "date": "2026-12-05"
+  "hash": "9b56ad21583715f85cfe2a5dfbd1f36e5962972c",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinate-grade-5.html": {
-  "hash": "0598684a09b070f8c6fdd42076f38fea69e3cb5d",
-  "date": "2026-12-05"
+  "hash": "eab2db93be2eabf09127eed722379d72c249c0de",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinate-grade-6.html": {
-  "hash": "3f7ef37e2e58af709632872d3a91db99894ae1d5",
-  "date": "2026-12-05"
+  "hash": "ac9ab533164a3859e4f5d9d50ef876e9c9824f2b",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinate-pattern-pairs-grade-5.html": {
-  "hash": "b3b5cafe6d0e830170308662e9283205ba9182be",
-  "date": "2026-12-05"
+  "hash": "b2ff66f66d6dad3599be9b3fb9c7c5222ed7b56c",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinate-plane-grade-5.html": {
-  "hash": "d7ed401e9bbaeb41726fe7f2e005f1ae4d990ce8",
-  "date": "2026-12-05"
+  "hash": "d37cf3af724b3c214fa1dc162f5c34a317e65ec6",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinate-plane-grade-6.html": {
-  "hash": "fb22d4b0861c51e321c78f18d009295de741c96c",
-  "date": "2026-12-05"
+  "hash": "c8311e9c860d588886ddb3e68dbdb7b836ec5c3d",
+  "date": "2026-12-12"
  },
  "/word-wall/coordinates-grade-8.html": {
-  "hash": "32bb2533de29e28840364f951b4abd77e02605d5",
-  "date": "2026-12-05"
+  "hash": "9c59b8549b999da40584192c6bc2addd41a8e2ae",
+  "date": "2026-12-12"
  },
  "/word-wall/correlation-algebra.html": {
-  "hash": "7c7084a8a220c9cea6a5d6b8554fd6e1e8991e4f",
-  "date": "2026-12-05"
+  "hash": "391c3e9126af71152b285abfb9b8187d9439dc16",
+  "date": "2026-12-12"
  },
  "/word-wall/correlation-vs-causation-algebra.html": {
-  "hash": "89ee019b5092af0ef7bcee1589c5fb6ec886c37b",
-  "date": "2026-12-05"
+  "hash": "526f1d4d4f6fa60104514bcbed2e8aaafc3233b2",
+  "date": "2026-12-12"
  },
  "/word-wall/corresponding-angles-geometry.html": {
-  "hash": "dd5451dec0e954280c283d8d5f660effb1b56daa",
-  "date": "2026-12-05"
+  "hash": "c77b557409632ad6494436b77dace30599e1fac4",
+  "date": "2026-12-12"
  },
  "/word-wall/corresponding-grade-8.html": {
-  "hash": "32cb927bc703a43611ece566b0c43ef9bf7d1383",
-  "date": "2026-12-05"
+  "hash": "32c2498c0853a63f371f2b53bc45827de59fe479",
+  "date": "2026-12-12"
  },
  "/word-wall/cosine-geometry.html": {
-  "hash": "209e6f7a19f219c5ce84e43e0ce3328644da78df",
-  "date": "2026-12-05"
+  "hash": "688e619dbf82350bef807b9b9fefb332864111e7",
+  "date": "2026-12-12"
  },
  "/word-wall/cpctc-geometry.html": {
-  "hash": "df53f60df8ff80fd13b9c7daff14292a47f3f597",
-  "date": "2026-12-05"
+  "hash": "965f48bf0830e58b69d1938d1808250b2528f07f",
+  "date": "2026-12-12"
  },
  "/word-wall/cross-section-geometry.html": {
-  "hash": "05ee6aaa3e04bceceb7dc4ad7da862c00bc0d9f3",
-  "date": "2026-12-05"
+  "hash": "419db1950bd4e44f1d05ce513360167629a3a931",
+  "date": "2026-12-12"
  },
  "/word-wall/cross-section-grade-7.html": {
-  "hash": "086ce808dab91c404ea5976682358ba3b795d3df",
-  "date": "2026-12-05"
+  "hash": "11698bad79896045dcc73a6b22a8b4b908cd788e",
+  "date": "2026-12-12"
  },
  "/word-wall/cube-root-grade-8.html": {
-  "hash": "19e07efd51df3210b8513469456a21401fc0bfc4",
-  "date": "2026-12-05"
+  "hash": "a4815daaf95766f55e6eeda4989b0b1ad3742310",
+  "date": "2026-12-12"
  },
  "/word-wall/cubic-unit-grade-5.html": {
-  "hash": "6537f98c2f4f088761334e369ae9719b1e39ae26",
-  "date": "2026-12-05"
+  "hash": "5a028a08d9d241f6ba6077d80ea2fbedc47b80eb",
+  "date": "2026-12-12"
  },
  "/word-wall/cubic-units-grade-6.html": {
-  "hash": "059800d37087f65a1384f1b7c5964004b8a24e34",
-  "date": "2026-12-05"
+  "hash": "9b08ec0976cdbd3be52eeb426aa997b03b5641d2",
+  "date": "2026-12-12"
  },
  "/word-wall/customary-units-grade-5.html": {
-  "hash": "d996185524fcaeeb2db69117e307f3c4fa1fb23c",
-  "date": "2026-12-05"
+  "hash": "561f84f84aaee9a376faec0e352402b31c92e53c",
+  "date": "2026-12-12"
  },
  "/word-wall/cylinder-grade-8.html": {
-  "hash": "88b523643be7308e4bec269885307f96d0d1ae9a",
-  "date": "2026-12-05"
+  "hash": "df1111e19397ed2323258c7e180e617d2b09cd2f",
+  "date": "2026-12-12"
  },
  "/word-wall/data-grade-6.html": {
-  "hash": "c7718fd8e6964452825d421b130d43fc82eb54ac",
-  "date": "2026-12-05"
+  "hash": "64d8df8257644ead196092a3b4face9cd23edc70",
+  "date": "2026-12-12"
  },
  "/word-wall/decimal-grade-5.html": {
-  "hash": "1116c2b625e517abf9e86528d320a74ca5792336",
-  "date": "2026-12-05"
+  "hash": "13c4d8a4a94286f13159c8fc778d5d1e9d625b7e",
+  "date": "2026-12-12"
  },
  "/word-wall/decompose-grade-6.html": {
-  "hash": "5e590f74bc8f1a1166b2084c124111d63ff66080",
-  "date": "2026-12-05"
+  "hash": "1c907b13332ac376f0dc04a3028dd864078bd67f",
+  "date": "2026-12-12"
  },
  "/word-wall/decompose-grade-7.html": {
-  "hash": "34ff88da4c9d2b4514190a9acfdb99a98f8567e8",
-  "date": "2026-12-05"
+  "hash": "1a1e9a84672750acae764431c661f43d53e35312",
+  "date": "2026-12-12"
  },
  "/word-wall/decreasing-grade-8.html": {
-  "hash": "24f9add4b107a953691a3e63f7a3a94fc9cd7250",
-  "date": "2026-12-05"
+  "hash": "86ad8bf63521f028e8c293827413fcc6cd1bbd47",
+  "date": "2026-12-12"
  },
  "/word-wall/define-the-variable-grade-8.html": {
-  "hash": "be86b3de33793056f011faf09c834188279a9906",
-  "date": "2026-12-05"
+  "hash": "7d3f17b301994a89db03f788df9748443441405f",
+  "date": "2026-12-12"
  },
  "/word-wall/define-variables-grade-8.html": {
-  "hash": "167ac0ffcaf7dd449d6d1a7e919007bc562c704c",
-  "date": "2026-12-05"
+  "hash": "5a7fc57ed19c5029f29120daaf13161e85256dd9",
+  "date": "2026-12-12"
  },
  "/word-wall/degenerate-triangle-grade-7.html": {
-  "hash": "e3a14eb4158ab91d40bba84080df12a2f97d681b",
-  "date": "2026-12-05"
+  "hash": "c63133f4a841d3636282c03fee5d5f8d4ae31d73",
+  "date": "2026-12-12"
  },
  "/word-wall/degree-algebra.html": {
-  "hash": "c36b50be6014c4dbf14f70e3464c215f57d9d1f7",
-  "date": "2026-12-05"
+  "hash": "fa7f71feacc534fb49fd05ab4c03ab38a6565723",
+  "date": "2026-12-12"
  },
  "/word-wall/degree-geometry.html": {
-  "hash": "7683eba11764ce24dd9840f97ace10d647c3f2e6",
-  "date": "2026-12-05"
+  "hash": "6ba3a86bb53718c35e9f8071047dd67059bf5c4b",
+  "date": "2026-12-12"
  },
  "/word-wall/denominator-grade-5.html": {
-  "hash": "337cf4438457d20cd09543cded4e3918ab2a8a18",
-  "date": "2026-12-05"
+  "hash": "71e339ca739c02a7eaf057bf6f501107234251dd",
+  "date": "2026-12-12"
  },
  "/word-wall/dependent-events-grade-7.html": {
-  "hash": "ee89debeb56c5e45dbb2561aff7bf68bb3d47b52",
-  "date": "2026-12-05"
+  "hash": "0ef13d4ff3a895ad1527284e54d1774ee98177a7",
+  "date": "2026-12-12"
  },
  "/word-wall/dependent-variable-grade-6.html": {
-  "hash": "c335ddda88d5e74e0496d99e66e10303f6f53c53",
-  "date": "2026-12-05"
+  "hash": "33d0c6c1fa1d9fe0fc4fa09fe3c3667e205c5c2d",
+  "date": "2026-12-12"
  },
  "/word-wall/diagonal-geometry.html": {
-  "hash": "af0cfcccea69a74c1379479e90b3a56955332a21",
-  "date": "2026-12-05"
+  "hash": "af56e71679e3482511353e049ae7a4ce1d451b22",
+  "date": "2026-12-12"
  },
  "/word-wall/diameter-geometry.html": {
-  "hash": "d3e1fe8cf7205f782193f1805b10cb010c89da97",
-  "date": "2026-12-05"
+  "hash": "1ffee270d3ed55fcce53aac18ae6a8bf0a3ba6e3",
+  "date": "2026-12-12"
  },
  "/word-wall/diameter-grade-7.html": {
-  "hash": "5b8ef239fe25ae67979d235fc19470d800202ab7",
-  "date": "2026-12-05"
+  "hash": "ef9614570d009a266b29a835d653ca764d3dd918",
+  "date": "2026-12-12"
  },
  "/word-wall/difference-grade-7.html": {
-  "hash": "eaf40158b6ba754829d11ab1d810b70de0d179d5",
-  "date": "2026-12-05"
+  "hash": "51efb291702d34639b99b186321fe574309f0078",
+  "date": "2026-12-12"
  },
  "/word-wall/difference-of-squares-algebra.html": {
-  "hash": "55b341cca8a8fc659c22fec688c4939426a3de5c",
-  "date": "2026-12-05"
+  "hash": "a0bbb25d00e8597479313d45166afef5bd3327e5",
+  "date": "2026-12-12"
  },
  "/word-wall/dilation-geometry.html": {
-  "hash": "71a018b2cec48acee0c464836c95bf0d664ff777",
-  "date": "2026-12-05"
+  "hash": "7889d3020d8a65a3c75ff351dbd95be39717f5fd",
+  "date": "2026-12-12"
  },
  "/word-wall/dilation-grade-8.html": {
-  "hash": "8fe6a79325306afb32e1314b5d84f9f301974e44",
-  "date": "2026-12-05"
+  "hash": "88ae79b1efe38eb5470f48e0359aa848d5231c92",
+  "date": "2026-12-12"
  },
  "/word-wall/direct-variation-algebra.html": {
-  "hash": "2fb2b118f79e9399948f698c23174edff0957edb",
-  "date": "2026-12-05"
+  "hash": "287a0451f0886284638c145249d678bf29e2e84d",
+  "date": "2026-12-12"
  },
  "/word-wall/discriminant-algebra.html": {
-  "hash": "0c4de262176824ccea8d3d470bc3b4a1734b0db0",
-  "date": "2026-12-05"
+  "hash": "4309d7eb50056e8ba62013845a0bfc854083c039",
+  "date": "2026-12-12"
  },
  "/word-wall/distance-formula-geometry.html": {
-  "hash": "c652a57f5d8a000afb734567461b67ce22d64f2f",
-  "date": "2026-12-05"
+  "hash": "559d23f4c819ca49e035723b5f1ab708119a9830",
+  "date": "2026-12-12"
  },
  "/word-wall/distance-grade-7.html": {
-  "hash": "6bb412f1ff75be8f2604cb7ca78cbf0b4506a70e",
-  "date": "2026-12-05"
+  "hash": "148ecb8fc604791811e17db58afa37c8408e11dc",
+  "date": "2026-12-12"
  },
  "/word-wall/distance-grade-8.html": {
-  "hash": "49fdd9af1c51c0e7445ea0247398c37c71aec843",
-  "date": "2026-12-05"
+  "hash": "c85c924c5874640bfb477b985bebb28fa87f2965",
+  "date": "2026-12-12"
  },
  "/word-wall/distribution-grade-6.html": {
-  "hash": "4f7bbc6aecc90aa084006263e3fbe9c4df609f3c",
-  "date": "2026-12-05"
+  "hash": "c9d5b2c623eed86480291adf3ec4538317ecd691",
+  "date": "2026-12-12"
  },
  "/word-wall/distribution-grade-7.html": {
-  "hash": "e04e878c5554644b7fbad17ec4ce270e3cc85336",
-  "date": "2026-12-05"
+  "hash": "b5da48a04a595a85e1788dc76b6eba96f42dc7c8",
+  "date": "2026-12-12"
  },
  "/word-wall/distributive-property-algebra.html": {
-  "hash": "d967abca6b71f759133bbe9d7932996096a22e7c",
-  "date": "2026-12-05"
+  "hash": "77141607be90e23cd6e00e36515195cdff5e377f",
+  "date": "2026-12-12"
  },
  "/word-wall/distributive-property-grade-6.html": {
-  "hash": "6baa55874efbd3eaeb02a43fec423a26d728d417",
-  "date": "2026-12-05"
+  "hash": "feacd61a32b2d6435e9e3d2dacbe326e0be89a35",
+  "date": "2026-12-12"
  },
  "/word-wall/distributive-property-grade-7.html": {
-  "hash": "44e369bb4851679050d8507022ed1184d9be3984",
-  "date": "2026-12-05"
+  "hash": "b28c03e864933771ec7dae2c383af378dd58e606",
+  "date": "2026-12-12"
  },
  "/word-wall/distributive-property-grade-8.html": {
-  "hash": "3ff39d760bb5ddf23886afd2ef6f0b4ce1450ddb",
-  "date": "2026-12-05"
+  "hash": "dfd34f501301649be889f001446a0a445ea17184",
+  "date": "2026-12-12"
  },
  "/word-wall/divide-with-fractions-grade-5.html": {
-  "hash": "0297b56caa1586dcc2b22dc6f4a9e243c8d59261",
-  "date": "2026-12-05"
+  "hash": "10be75109aad78b169bf74e39381f8e722c4c3c9",
+  "date": "2026-12-12"
  },
  "/word-wall/dividend-grade-6.html": {
-  "hash": "560cba7c5a803889ca9ce5118fc15909875a39c5",
-  "date": "2026-12-05"
+  "hash": "a56363cacbcdd4f4c924666835c68876a3e43828",
+  "date": "2026-12-12"
  },
  "/word-wall/dividend-grade-7.html": {
-  "hash": "585799d9b97be921b47d9b160a35d7ba9240024f",
-  "date": "2026-12-05"
+  "hash": "5d78014cd9a696f45bdfedd7edcc567ccaf4c43f",
+  "date": "2026-12-12"
  },
  "/word-wall/division-grade-5.html": {
-  "hash": "cbabab0f250debab827a203dcb340377583a7844",
-  "date": "2026-12-05"
+  "hash": "72ea726947aaa9374660fc599f9e7bdaf24b3a4b",
+  "date": "2026-12-12"
  },
  "/word-wall/divisor-grade-6.html": {
-  "hash": "b19b5c6f2cc1325bc97b89f913ac7702ad04b4c5",
-  "date": "2026-12-05"
+  "hash": "380bce2fe3b866428152007bb7ecd4b32539b5f7",
+  "date": "2026-12-12"
  },
  "/word-wall/divisor-grade-7.html": {
-  "hash": "56d0d9ac143ed76339fa036d16c99eb1ff2cc045",
-  "date": "2026-12-05"
+  "hash": "b6534fe062372e5c2de8806c4555abc173f009db",
+  "date": "2026-12-12"
  },
  "/word-wall/domain-algebra.html": {
-  "hash": "7e519b036c1f6f051814f2f27b94822e168da838",
-  "date": "2026-12-05"
+  "hash": "fbe25dcb92d3bb3840067444492ab3dd43660b2e",
+  "date": "2026-12-12"
  },
  "/word-wall/dot-plot-grade-6.html": {
-  "hash": "3532d329d126fb10abe0912f1db19f75ca110697",
-  "date": "2026-12-05"
+  "hash": "ee44871763b99f7fa2a04877109ffae7ecc732ee",
+  "date": "2026-12-12"
  },
  "/word-wall/double-prime-grade-8.html": {
-  "hash": "fc915b2a4e73e50b77d9e500643257904c2f5daf",
-  "date": "2026-12-05"
+  "hash": "f853a9b43cb945cd5c85104d31f189254985f802",
+  "date": "2026-12-12"
  },
  "/word-wall/edge-length-grade-6.html": {
-  "hash": "751b436d7a52024decd18a72213164ee3dbaf28d",
-  "date": "2026-12-05"
+  "hash": "b12672d29da9354953ac695cb50ec5e0bc1804e4",
+  "date": "2026-12-12"
  },
  "/word-wall/elimination-grade-8.html": {
-  "hash": "8f13b733367d51549a05e3af4a8c8f122d29c912",
-  "date": "2026-12-05"
+  "hash": "a9b00867878584a1c0435e86ef893ca1a445ec60",
+  "date": "2026-12-12"
  },
  "/word-wall/elimination-method-algebra.html": {
-  "hash": "799eb066ea0b81316c65adee8f90c414f2b9f7c1",
-  "date": "2026-12-05"
+  "hash": "f59fcc246c8830d17139f778a1fc0c5503892323",
+  "date": "2026-12-12"
  },
  "/word-wall/equally-likely-grade-7.html": {
-  "hash": "b1ff0ea2d18ea507bfba97dd79e6086b632fb84c",
-  "date": "2026-12-05"
+  "hash": "618df0e4d0d79eb0570fbdc69e00039998641282",
+  "date": "2026-12-12"
  },
  "/word-wall/equation-algebra.html": {
-  "hash": "09591c321325beb4e03086bb64df39d27e93a325",
-  "date": "2026-12-05"
+  "hash": "ec5c7e06d0ace774e5f832fa8fd1c65c5cb06b69",
+  "date": "2026-12-12"
  },
  "/word-wall/equation-grade-6.html": {
-  "hash": "4108055792c896bcb07725d1c0a41f87b9f3cc2e",
-  "date": "2026-12-05"
+  "hash": "3ff8f4a51a5593901181494aa57a8811bff98b8f",
+  "date": "2026-12-12"
  },
  "/word-wall/equation-grade-8.html": {
-  "hash": "4dd5b72291d2d1acad5dae769391eb05d458b705",
-  "date": "2026-12-05"
+  "hash": "c604f4932bc8d598c576b03e09bae3df4d1c9a36",
+  "date": "2026-12-12"
  },
  "/word-wall/equation-of-a-circle-geometry.html": {
-  "hash": "2d35f00ebf64f4c72eba8626d148561d0f0a23bb",
-  "date": "2026-12-05"
+  "hash": "03db3c56deabda86f39159072759e1ddf671323b",
+  "date": "2026-12-12"
  },
  "/word-wall/equilateral-triangle-geometry.html": {
-  "hash": "8ae5312b26794ee53a1d30c61c7a4e1c6444b048",
-  "date": "2026-12-05"
+  "hash": "e8c9aaf989752485837f0da2ab234a70f6aec60e",
+  "date": "2026-12-12"
  },
  "/word-wall/equivalent-expressions-grade-6.html": {
-  "hash": "8f181f84513bf5ee5d483f1c21b447e34bf308ec",
-  "date": "2026-12-05"
+  "hash": "64823a5bad4c4a1b3f597bfcd07744f6607894f0",
+  "date": "2026-12-12"
  },
  "/word-wall/equivalent-expressions-grade-7.html": {
-  "hash": "eee3aab526d9a7d2b62be7cb9f2521b58a55a7ee",
-  "date": "2026-12-05"
+  "hash": "a153025530bae3988ee8c92a08472cb26598b258",
+  "date": "2026-12-12"
  },
  "/word-wall/equivalent-fractions-grade-5.html": {
-  "hash": "5944ddb51a8b9df29cb9f3f834fb4bed243948ed",
-  "date": "2026-12-05"
+  "hash": "0dd46256a13975261c69df1c8dc41cb01b1c7fac",
+  "date": "2026-12-12"
  },
  "/word-wall/equivalent-ratios-grade-6.html": {
-  "hash": "ff9db8088bafcf2ffd0da21e96496aff21f1b036",
-  "date": "2026-12-05"
+  "hash": "f404fee493b57e82ad6e32942cbdf371556f6f4a",
+  "date": "2026-12-12"
  },
  "/word-wall/estimate-grade-7.html": {
-  "hash": "71e3bfbf1479070f449897fe019556a82099b459",
-  "date": "2026-12-05"
+  "hash": "18be7306c33733b12ba8c719380e5f38ec50977c",
+  "date": "2026-12-12"
  },
  "/word-wall/estimation-grade-7.html": {
-  "hash": "c170b6e284fa1959aac6bd8879cba03e50638e46",
-  "date": "2026-12-05"
+  "hash": "15ec5032a1b13c8d1279a4d0365db8259ea1b717",
+  "date": "2026-12-12"
  },
  "/word-wall/evaluate-a-function-algebra.html": {
-  "hash": "67c76446b4abcd64d89ee14f1de161b533569a2a",
-  "date": "2026-12-05"
+  "hash": "d9fd3860c4031e8b4514f388070aeef1d211aa4d",
+  "date": "2026-12-12"
  },
  "/word-wall/evaluate-grade-5.html": {
-  "hash": "cf2c736f68d2a7445c4c356cd93ce51e1c9d6fe1",
-  "date": "2026-12-05"
+  "hash": "363ca7627be98774187537b7ecd4e9b4abd29b70",
+  "date": "2026-12-12"
  },
  "/word-wall/evaluate-grade-6.html": {
-  "hash": "2cb61dc62e6b469d8dfec8f2165b8711f61d8cb7",
-  "date": "2026-12-05"
+  "hash": "a3364dfdb9794b61b6984f927279c6f57e965352",
+  "date": "2026-12-12"
  },
  "/word-wall/event-grade-7.html": {
-  "hash": "3df34c741e77b2525eb41f1a0127f6666b7414ae",
-  "date": "2026-12-05"
+  "hash": "61a8c9f9cea73e51c3f98010c6ec0d7b2c49e126",
+  "date": "2026-12-12"
  },
  "/word-wall/expand-grade-6.html": {
-  "hash": "8c89e7a982d8a045c387556b70e57361e2decee0",
-  "date": "2026-12-05"
+  "hash": "77d3d145462785149df61d2d05b5ea67e8a3e96e",
+  "date": "2026-12-12"
  },
  "/word-wall/expanded-form-grade-5.html": {
-  "hash": "5d5bfacaac4c8d70902ec0a483e342afcf07a4d4",
-  "date": "2026-12-05"
+  "hash": "9baad493f1806aecb4b1bf5c9537b6ffc5d799a7",
+  "date": "2026-12-12"
  },
  "/word-wall/experimental-probability-grade-7.html": {
-  "hash": "7ae56dafb56f6ab82d84f1327045a591f3fb78b7",
-  "date": "2026-12-05"
+  "hash": "cc35e03436ef4db8cf45b1b539f517eddb445db6",
+  "date": "2026-12-12"
  },
  "/word-wall/exponent-algebra.html": {
-  "hash": "228d81a5dda54c9b73f8cc7d7db795e2937643cb",
-  "date": "2026-12-05"
+  "hash": "c1d8213a5e1558d6ba5fa430bcb6071d154b5d4e",
+  "date": "2026-12-12"
  },
  "/word-wall/exponent-grade-6.html": {
-  "hash": "a3a9fc1257b2bdb2f97ce8a8e0f11741e88aecf3",
-  "date": "2026-12-05"
+  "hash": "7348669580439b2e0530708a3b5f62004499e9d5",
+  "date": "2026-12-12"
  },
  "/word-wall/exponential-decay-algebra.html": {
-  "hash": "c496067603196577350ad60e4d306ce8805e8275",
-  "date": "2026-12-05"
+  "hash": "c4f47b713d86160b93fea7158d45cb26701ebda5",
+  "date": "2026-12-12"
  },
  "/word-wall/exponential-function-algebra.html": {
-  "hash": "03cb7162dbba44ce6f81bd53fbb31fcdf1a89097",
-  "date": "2026-12-05"
+  "hash": "27eb4f0d9fdfa40d83285dc75456f8d73df00cf0",
+  "date": "2026-12-12"
  },
  "/word-wall/exponential-growth-algebra.html": {
-  "hash": "4b8f33746cd970a1107064a497b5132dbba16962",
-  "date": "2026-12-05"
+  "hash": "71af185704e9e7d4f28c1b7fa3761ddafc527c07",
+  "date": "2026-12-12"
  },
  "/word-wall/expression-algebra.html": {
-  "hash": "44899ddc773cb0fc109ad90419d3ecd50b25d983",
-  "date": "2026-12-05"
+  "hash": "ea0df59657933fb90b0984eda55900e86d360efc",
+  "date": "2026-12-12"
  },
  "/word-wall/expression-grade-6.html": {
-  "hash": "56494d8ec50881d945fa406a2b615aa182dcb8cb",
-  "date": "2026-12-05"
+  "hash": "eb3f9df12fca6891b1ec64ef5a077bafbf2121e4",
+  "date": "2026-12-12"
  },
  "/word-wall/exterior-angle-sum-geometry.html": {
-  "hash": "8e67de56f25b97ae1b1ad95ba60067856d50aef7",
-  "date": "2026-12-05"
+  "hash": "08635bebbba0f313ddd1fa73f6b26f8b15ea3f01",
+  "date": "2026-12-12"
  },
  "/word-wall/exterior-angle-theorem-geometry.html": {
-  "hash": "1b5195e151a6d5f2e15a21a7e8f9f06938583cb5",
-  "date": "2026-12-05"
+  "hash": "511847aacac57f7c7fb17ed26ec8a4d6da1547c1",
+  "date": "2026-12-12"
  },
  "/word-wall/face-grade-6.html": {
-  "hash": "fe96b876ff80d8a77c007cfc0dfd14248b7e2870",
-  "date": "2026-12-05"
+  "hash": "aa6abf829825d9eed6061d45a0fa2e8ebd6887f3",
+  "date": "2026-12-12"
  },
  "/word-wall/fact-family-grade-7.html": {
-  "hash": "fcbfebe0e0e8c65d684a8394506fb1cde00219ea",
-  "date": "2026-12-05"
+  "hash": "03a3f531a80c24d6cb2e52fab55de5937a03ad93",
+  "date": "2026-12-12"
  },
  "/word-wall/factor-algebra.html": {
-  "hash": "329aeaae23ba7de403afcff671003fcce725b142",
-  "date": "2026-12-05"
+  "hash": "c9c191103d966550516b8104ed2b1ba1504f2bb7",
+  "date": "2026-12-12"
  },
  "/word-wall/factor-grade-6.html": {
-  "hash": "3b01ac2ba4f129ef2b3bcfb98e8b76e219b9f95d",
-  "date": "2026-12-05"
+  "hash": "ec2dbcdfbfa6ee14899ee069f07ebdb9afac19c9",
+  "date": "2026-12-12"
  },
  "/word-wall/factor-grade-7.html": {
-  "hash": "90a758799563ce3c3115600aa955190eba8960c9",
-  "date": "2026-12-05"
+  "hash": "38938999ab56dda91760269fd47aca17c044b2e0",
+  "date": "2026-12-12"
  },
  "/word-wall/factoring-trinomials-algebra.html": {
-  "hash": "94cf065953827f93514e674c5aca698d2e29f364",
-  "date": "2026-12-05"
+  "hash": "957c2dbc1e1b593da84e5e13b988cabb921d2ce5",
+  "date": "2026-12-12"
  },
  "/word-wall/flip-the-inequality-algebra.html": {
-  "hash": "fb226d722334cca7f72f707b97ec7b5d99a7af44",
-  "date": "2026-12-05"
+  "hash": "2daf3c697f0382a9c2fae9704d9fae65d0c9ae7b",
+  "date": "2026-12-12"
  },
  "/word-wall/foil-method-algebra.html": {
-  "hash": "fff96eb3950621446cceeabd5daeb308f7760769",
-  "date": "2026-12-05"
+  "hash": "9f9f232fd7a5975dc184b3752e02cafd93c960da",
+  "date": "2026-12-12"
  },
  "/word-wall/fraction-as-division-grade-5.html": {
-  "hash": "848bc2672b26f92f34cebbace57011c9b2047f20",
-  "date": "2026-12-05"
+  "hash": "c24f81457cfd8da3be354abcd4d496d60acf5781",
+  "date": "2026-12-12"
  },
  "/word-wall/fraction-grade-5.html": {
-  "hash": "5b5c96566e728c8e464e8bd9bd4da28022bc4256",
-  "date": "2026-12-05"
+  "hash": "c590fc35fd396cd966414188364f88d1b133fe1d",
+  "date": "2026-12-12"
  },
  "/word-wall/frequency-grade-6.html": {
-  "hash": "d990c9f7feae78348bac56829361cb449f0db29b",
-  "date": "2026-12-05"
+  "hash": "e4aab3037d7af8a292e77b02c9b7da98906b4654",
+  "date": "2026-12-12"
  },
  "/word-wall/function-algebra.html": {
-  "hash": "abfed085bd5f43e29e14f8b129f01c70c80ff2ca",
-  "date": "2026-12-05"
+  "hash": "9d69463c91e249b9b4e75f6100a66d564c5dd11e",
+  "date": "2026-12-12"
  },
  "/word-wall/function-grade-8.html": {
-  "hash": "cda199867b53f9b8dfb1c990e09ffd5d3208dfd5",
-  "date": "2026-12-05"
+  "hash": "9f0f1c9171004477f169d9a3d100e3089df792f6",
+  "date": "2026-12-12"
  },
  "/word-wall/function-notation-algebra.html": {
-  "hash": "6a220903b94bc07a81c11a90236fb223803743ec",
-  "date": "2026-12-05"
+  "hash": "ed389314ad1191c64eed8798daee79dc6881673f",
+  "date": "2026-12-12"
  },
  "/word-wall/geometric-sequence-algebra.html": {
-  "hash": "b1cb3dd43b6dd5a3d80dc5cb5636144ed6dbba95",
-  "date": "2026-12-05"
+  "hash": "ee32b5e6a5f29b03b7cdf66780d7ba637b855550",
+  "date": "2026-12-12"
  },
  "/word-wall/greatest-common-factor-algebra.html": {
-  "hash": "4b7358bbb069e54440e52c314b412f51c27962df",
-  "date": "2026-12-05"
+  "hash": "7aac635b6040aa297ab11d3f3f2a25c389909a65",
+  "date": "2026-12-12"
  },
  "/word-wall/greatest-common-factor-grade-6.html": {
-  "hash": "4ac5975e1dfb4a8b4293f8f8234d20ca8b1bed0c",
-  "date": "2026-12-05"
+  "hash": "d40ac44883e17bdcfe107e4c4f162c8381a0831f",
+  "date": "2026-12-12"
  },
  "/word-wall/greatest-common-factor-grade-7.html": {
-  "hash": "60bd21298b952719ae25abcfe98ec31519064806",
-  "date": "2026-12-05"
+  "hash": "4398a0c5b7ca53cd50573410b74aa7cdad7d72d7",
+  "date": "2026-12-12"
  },
  "/word-wall/growth-factor-algebra.html": {
-  "hash": "96a33d78009b95b55034b265294d7a70e467fa8e",
-  "date": "2026-12-05"
+  "hash": "1cc15e3a9f06d623973ac5f091f611206f490909",
+  "date": "2026-12-12"
  },
  "/word-wall/height-grade-6.html": {
-  "hash": "38124d2fe9a74df58f6a7568fb9c5a75db958139",
-  "date": "2026-12-05"
+  "hash": "f0aeef6b19db5cbfe8cd52321c42b35f7ebef390",
+  "date": "2026-12-12"
  },
  "/word-wall/histogram-grade-6.html": {
-  "hash": "345251b8cef774f547ad160d258cd0b86b32bf8e",
-  "date": "2026-12-05"
+  "hash": "09fcf8f432a2fa29b29c1c676057aa9b181c9a75",
+  "date": "2026-12-12"
  },
  "/word-wall/hl-congruence-geometry.html": {
-  "hash": "1266aca416541e6b10014ee1318c6151d9efcf41",
-  "date": "2026-12-05"
+  "hash": "51c4201c0bdb33a50fd87d2bae548159f14ed5b7",
+  "date": "2026-12-12"
  },
  "/word-wall/horizontal-side-grade-6.html": {
-  "hash": "132b37d7b45a0e47839631b466fb1b1aab80eed4",
-  "date": "2026-12-05"
+  "hash": "78e72c9edb9c6513db17843263826ee71570997c",
+  "date": "2026-12-12"
  },
  "/word-wall/hundredths-grade-5.html": {
-  "hash": "feb0bbc0324414bfcfcf5b767ffbb1327d765511",
-  "date": "2026-12-05"
+  "hash": "36500ccd92a4aaba11eaa5a5b3cf1bf01522e448",
+  "date": "2026-12-12"
  },
  "/word-wall/hypotenuse-geometry.html": {
-  "hash": "2f9e169bdbe2381dc7c675ad45533bcbfe6c0021",
-  "date": "2026-12-05"
+  "hash": "203bb575ad10ef342417bdcb4798c553d469f5f5",
+  "date": "2026-12-12"
  },
  "/word-wall/hypotenuse-grade-8.html": {
-  "hash": "70ed484d0ba0ebb3f9dc23484178a671ae50939f",
-  "date": "2026-12-05"
+  "hash": "db699cea41817aad9077964ba74bbac7f936d670",
+  "date": "2026-12-12"
  },
  "/word-wall/identity-grade-8.html": {
-  "hash": "6bc7d3e1dfd652f6e0850fc6030fc9b4c986f228",
-  "date": "2026-12-05"
+  "hash": "70dc26d3ca9776b5ee0529db0ae4b3c15b7c912f",
+  "date": "2026-12-12"
  },
  "/word-wall/image-grade-8.html": {
-  "hash": "9ac26c6c1417face1fe9e385497a596f9a4d227c",
-  "date": "2026-12-05"
+  "hash": "a511588ae58f09f570c8ceeb7297e291216c2121",
+  "date": "2026-12-12"
  },
  "/word-wall/impossible-event-grade-7.html": {
-  "hash": "c540d3c7953873d7cfc27964edbaf04d614d1b8e",
-  "date": "2026-12-05"
+  "hash": "c913d8533bc0738955e07298fe76f0cabcdde049",
+  "date": "2026-12-12"
  },
  "/word-wall/improper-fraction-grade-5.html": {
-  "hash": "9a0bddc4e05c9aec06464701eb029bfc80039b22",
-  "date": "2026-12-05"
+  "hash": "c62851a37a7712459e61770bfabe4e6ae5582eee",
+  "date": "2026-12-12"
  },
  "/word-wall/incenter-geometry.html": {
-  "hash": "52fccc97fd4c785db0910a22cfa62138c79517d6",
-  "date": "2026-12-05"
+  "hash": "6750f964feb903d0653bb489af634f7fd61cdc97",
+  "date": "2026-12-12"
  },
  "/word-wall/increasing-grade-8.html": {
-  "hash": "4f072806579c58a40b8f9d02af5227fa839a7cdf",
-  "date": "2026-12-05"
+  "hash": "129513e7527c768f2e85ed7ef6f8d9257b2cbdd5",
+  "date": "2026-12-12"
  },
  "/word-wall/independent-events-grade-7.html": {
-  "hash": "6cdeaab9e1efaf9c41c265fa80ee1d25f5af2189",
-  "date": "2026-12-05"
+  "hash": "88a60300e4295125f59526e6e77d69adf27f7016",
+  "date": "2026-12-12"
  },
  "/word-wall/independent-variable-grade-6.html": {
-  "hash": "ef09fe4112a07280d4d6ab1951fc16818585e2fd",
-  "date": "2026-12-05"
+  "hash": "de4719d5c4dd9ac68d23190a59fd8b1fa80e9527",
+  "date": "2026-12-12"
  },
  "/word-wall/inequality-algebra.html": {
-  "hash": "5791f124177b2199d3aae3a03148f5b555dfb925",
-  "date": "2026-12-05"
+  "hash": "a4d86281b0632aee59f78abd34a4c04638dfc7da",
+  "date": "2026-12-12"
  },
  "/word-wall/inequality-grade-6.html": {
-  "hash": "b006b1b694167c1fa5076cf3b0e465d6cdb99769",
-  "date": "2026-12-05"
+  "hash": "f606427835d5bdacd82e9eba00bf0c9e484b3a68",
+  "date": "2026-12-12"
  },
  "/word-wall/inference-grade-7.html": {
-  "hash": "dc3eba56d1c77948f38da4d947f9cca595f0b4b2",
-  "date": "2026-12-05"
+  "hash": "017342302e85e5931d90c751ec767280d32bca0c",
+  "date": "2026-12-12"
  },
  "/word-wall/infinitely-many-grade-8.html": {
-  "hash": "a798ea887168dbdb51caf2b9ec5186b536479217",
-  "date": "2026-12-05"
+  "hash": "9bb0c7fa7fb3f58e06f8c48b44576edc288b7fc8",
+  "date": "2026-12-12"
  },
  "/word-wall/infinitely-many-solutions-algebra.html": {
-  "hash": "16808510489780e518ab5b0e4e7b33d78af004f6",
-  "date": "2026-12-05"
+  "hash": "f8a37ed5211fd054fb7a392de4717cfed9207cd8",
+  "date": "2026-12-12"
  },
  "/word-wall/informal-comparative-inference-grade-7.html": {
-  "hash": "7457e523b0acaf17fb637c2a44464aebf3af2c74",
-  "date": "2026-12-05"
+  "hash": "2a31a7edf3388c6f88b6d38b75fb10e44029e389",
+  "date": "2026-12-12"
  },
  "/word-wall/initial-value-grade-8.html": {
-  "hash": "b6af27047aaf7aa34cf07b5bdda115aaffb7673a",
-  "date": "2026-12-05"
+  "hash": "f23e41dd240a72df5145b1caabf7396651e1399a",
+  "date": "2026-12-12"
  },
  "/word-wall/input-and-output-algebra.html": {
-  "hash": "3d213e6e890ded672be487b587d30e99fde37440",
-  "date": "2026-12-05"
+  "hash": "dd5da68bac9b39fc229163f2febd7519301ee9d4",
+  "date": "2026-12-12"
  },
  "/word-wall/input-grade-8.html": {
-  "hash": "955ace2238a22912c7444e86ec27e6b0bb938d96",
-  "date": "2026-12-05"
+  "hash": "a206469febaa0b03c4828ccdfa29737f906a7155",
+  "date": "2026-12-12"
  },
  "/word-wall/inscribed-angle-geometry.html": {
-  "hash": "5098399f804d27731ab89c78ae3d11f9dcf859a4",
-  "date": "2026-12-05"
+  "hash": "3b04abeef1508e714f4e7df6ac5bcae70bac9bb3",
+  "date": "2026-12-12"
  },
  "/word-wall/integer-exponent-grade-8.html": {
-  "hash": "d0b6f7639a4dd58649816a03340810a542fe4174",
-  "date": "2026-12-05"
+  "hash": "5df3f2fcc97d50d4a1d7c55c4f0bf6fef9201a3b",
+  "date": "2026-12-12"
  },
  "/word-wall/integer-grade-6.html": {
-  "hash": "7d8fdd84ad8214e82fb5ccbad527f110fdf4e354",
-  "date": "2026-12-05"
+  "hash": "52d780ba9664cb431c247faef8ab4b5471eac54d",
+  "date": "2026-12-12"
  },
  "/word-wall/integer-grade-7.html": {
-  "hash": "99787c9105e44aa569bb23fe6eaf2f690665e6fd",
-  "date": "2026-12-05"
+  "hash": "df54030db7267f4a88c54adfd1e54d9e3b03efa4",
+  "date": "2026-12-12"
  },
  "/word-wall/interior-angle-sum-geometry.html": {
-  "hash": "4d78bbc4e2525fcfbe4fdf80c329ebc05830aed9",
-  "date": "2026-12-05"
+  "hash": "daaac5c8948a9bf735b88076e1f644ef322c4c05",
+  "date": "2026-12-12"
  },
  "/word-wall/interpret-grade-8.html": {
-  "hash": "e49c80f7543aa5aa5842449f20f02c155cf8c46b",
-  "date": "2026-12-05"
+  "hash": "9e2bb94cfcecf026dc011bd0dd4584fa54984bb3",
+  "date": "2026-12-12"
  },
  "/word-wall/interquartile-range-grade-6.html": {
-  "hash": "e03844ea612ee42ed484efe2da648dd40604e4db",
-  "date": "2026-12-05"
+  "hash": "5d209d4bb51f1100d5cec45991b41c89645d55ae",
+  "date": "2026-12-12"
  },
  "/word-wall/inverse-operation-algebra.html": {
-  "hash": "90d16fcab604b1d4c5d302954d40e7b40359e631",
-  "date": "2026-12-05"
+  "hash": "643f5626e19d7627a8b1136fe1ecb05f8530b074",
+  "date": "2026-12-12"
  },
  "/word-wall/inverse-operation-grade-6.html": {
-  "hash": "6d8954f1276838d266b6894104fe75bc26f7f3ef",
-  "date": "2026-12-05"
+  "hash": "7905d5edccc41724af1171cde68c2b4a13b9a99e",
+  "date": "2026-12-12"
  },
  "/word-wall/inverse-operation-grade-8.html": {
-  "hash": "0bc63bbdeef54aa55bc48723e1f3db925f8029b6",
-  "date": "2026-12-05"
+  "hash": "9a0b96cfff0a9abf3d2b2b13f4b6e724b17cb35f",
+  "date": "2026-12-12"
  },
  "/word-wall/inverse-operations-grade-7.html": {
-  "hash": "997776f28eab0b0111a5bb873842f46a80d0e432",
-  "date": "2026-12-05"
+  "hash": "f7c85c71540ac30f2dd15dfde64b27de8a245c0a",
+  "date": "2026-12-12"
  },
  "/word-wall/irrational-number-grade-8.html": {
-  "hash": "9770dda0d2aac0bc0935495ed2fce16ec8e08499",
-  "date": "2026-12-05"
+  "hash": "d4363b28a59b9bb282342ff55d5f3354c6f651d0",
+  "date": "2026-12-12"
  },
  "/word-wall/isolate-grade-8.html": {
-  "hash": "d46526aaa2c5680dd1367b632bd5ae7f8976a74d",
-  "date": "2026-12-05"
+  "hash": "f2f3013acbad4315a729804f92ba7826f10f51b7",
+  "date": "2026-12-12"
  },
  "/word-wall/isolate-the-variable-algebra.html": {
-  "hash": "253a559b0ea6a11254a89f127d358b9df0ab99ec",
-  "date": "2026-12-05"
+  "hash": "9d864b653b787a095b55f646b2300788c06d3a1e",
+  "date": "2026-12-12"
  },
  "/word-wall/isosceles-triangle-geometry.html": {
-  "hash": "bb946e0758505ec2b81e6e2305c6b04dde14e47d",
-  "date": "2026-12-05"
+  "hash": "bdd6e5ab2dab8ae1b47dba164793e805322bf061",
+  "date": "2026-12-12"
  },
  "/word-wall/joint-frequency-grade-8.html": {
-  "hash": "1e5609170e19bbef85ce06bec966fbb93555ca97",
-  "date": "2026-12-05"
+  "hash": "64a194950b90b83709e4418f3c25940ce2bd72e6",
+  "date": "2026-12-12"
  },
  "/word-wall/kcc-grade-7.html": {
-  "hash": "d6def4288e3688077694f6a3cb16ca635bc2c818",
-  "date": "2026-12-05"
+  "hash": "15976bdf0972bc19a9a6ad50fe3e1ae44108e44b",
+  "date": "2026-12-12"
  },
  "/word-wall/kcf-grade-7.html": {
-  "hash": "6e513fe42b1df66262d636de910dbd67f7aad862",
-  "date": "2026-12-05"
+  "hash": "8acbaf61af4ddde42cb90bdc68163fd404953121",
+  "date": "2026-12-12"
  },
  "/word-wall/kite-geometry.html": {
-  "hash": "99b452893e4d904f2f4262e9068888dc253176a0",
-  "date": "2026-12-05"
+  "hash": "aae6d79b552f2da1e1ed7a9e5c679b34b35ac2d5",
+  "date": "2026-12-12"
  },
  "/word-wall/lateral-area-geometry.html": {
-  "hash": "051807c9b04296b09b521b6537cb33b6c4946d29",
-  "date": "2026-12-05"
+  "hash": "a03e2fc7e01c0da9180d0419d70291bf746cc162",
+  "date": "2026-12-12"
  },
  "/word-wall/lcd-grade-8.html": {
-  "hash": "27293eb4c52c005c40acd5a41405e6ca8e8ee012",
-  "date": "2026-12-05"
+  "hash": "e7359745e599088f7683b8590d4c052f4043e5e2",
+  "date": "2026-12-12"
  },
  "/word-wall/leading-coefficient-algebra.html": {
-  "hash": "62cff8abb22656827886de1a381b7017c0a55de0",
-  "date": "2026-12-05"
+  "hash": "29682b712c15c9db033072872039f6338a0cda46",
+  "date": "2026-12-12"
  },
  "/word-wall/least-common-denominator-grade-6.html": {
-  "hash": "c6df2c910a3cc05a45a1ebc0314ed1af4f3d39fd",
-  "date": "2026-12-05"
+  "hash": "96d71f6144a1e399e1337ade17a3ad6f3b4c3f33",
+  "date": "2026-12-12"
  },
  "/word-wall/least-common-multiple-grade-6.html": {
-  "hash": "b0d90563aae8390a96cde58585ce8e9f458bac69",
-  "date": "2026-12-05"
+  "hash": "9ebd46481e6b776db5558b289543ff20b975ddc5",
+  "date": "2026-12-12"
  },
  "/word-wall/leg-geometry.html": {
-  "hash": "a924923bfbfbcbd92dc833fd6665a245ab074e1c",
-  "date": "2026-12-05"
+  "hash": "14908b28c39d7b815d6411cf82b999012c905714",
+  "date": "2026-12-12"
  },
  "/word-wall/leg-grade-8.html": {
-  "hash": "1f294cad7dc6652c08f8035154aae034009ba782",
-  "date": "2026-12-05"
+  "hash": "6c12f7768e9adf95c7c4c8e81c078de2cc58befb",
+  "date": "2026-12-12"
  },
  "/word-wall/legs-grade-8.html": {
-  "hash": "e504b8313ca5eb78aed85ae649bebde73531010a",
-  "date": "2026-12-05"
+  "hash": "40fe5be28f714108a7d193933d7fe319541fc3d3",
+  "date": "2026-12-12"
  },
  "/word-wall/like-base-grade-8.html": {
-  "hash": "71050bb8d6cd589633040d2e242216c302609c9d",
-  "date": "2026-12-05"
+  "hash": "a86819163185fa801d18f8a9f1d98c9eeb967574",
+  "date": "2026-12-12"
  },
  "/word-wall/like-terms-algebra.html": {
-  "hash": "329b8e72e494ed7d12cd3ed15150e5d044962f9b",
-  "date": "2026-12-05"
+  "hash": "5b40146e364cf85e9cb46777977778b6e2f6ccb1",
+  "date": "2026-12-12"
  },
  "/word-wall/like-terms-grade-6.html": {
-  "hash": "7f50c70a480158248cf978d95b823f5d3ab9b826",
-  "date": "2026-12-05"
+  "hash": "93e9df32c44e1c6330403e21a310347c2e359ae5",
+  "date": "2026-12-12"
  },
  "/word-wall/like-terms-grade-7.html": {
-  "hash": "993d76074bd4b78d0869bbd7b7bad262c3bcd799",
-  "date": "2026-12-05"
+  "hash": "52ae5998e8ee30c06d5eba9b7b9c79809c929628",
+  "date": "2026-12-12"
  },
  "/word-wall/like-terms-grade-8.html": {
-  "hash": "ed352327f8366e5043ef9577e8a0ed26bd0860b6",
-  "date": "2026-12-05"
+  "hash": "1baf3d55e5f06249790b6e298b06bdbd8f9d5bac",
+  "date": "2026-12-12"
  },
  "/word-wall/line-geometry.html": {
-  "hash": "39e5fbc598c343839cabbb3f489197757db66bd0",
-  "date": "2026-12-05"
+  "hash": "951c54de2d10b90ce5fff8de5f43ece275481031",
+  "date": "2026-12-12"
  },
  "/word-wall/line-of-best-fit-algebra.html": {
-  "hash": "e85b001eca80140b3acd6ab36e399dc5f38c874e",
-  "date": "2026-12-05"
+  "hash": "cbee5de090bed7cdd9b8aa660c0fa98df006ca5e",
+  "date": "2026-12-12"
  },
  "/word-wall/line-of-best-fit-grade-8.html": {
-  "hash": "2e4da0dadf31fda199512d0c7db250724fb570e2",
-  "date": "2026-12-05"
+  "hash": "0c4201bc13dee51b9764060ec55c727645c2884a",
+  "date": "2026-12-12"
  },
  "/word-wall/line-of-symmetry-geometry.html": {
-  "hash": "3bf908cd694e99a8e7bacf8a70b5019ca87c64d1",
-  "date": "2026-12-05"
+  "hash": "2d1ac68b9eb95fcb55f43e5caf0feff525a90055",
+  "date": "2026-12-12"
  },
  "/word-wall/line-plot-grade-5.html": {
-  "hash": "54d0add697d8ace7f9f1610903e35b27a0839f26",
-  "date": "2026-12-05"
+  "hash": "c4a810d8a8c1ab36d9b70ed4e4a9c0972f427e0e",
+  "date": "2026-12-12"
  },
  "/word-wall/line-segment-geometry.html": {
-  "hash": "d1823d5d95fab989190363f93e407e8a41d372da",
-  "date": "2026-12-05"
+  "hash": "01043c1f7d92da976dc74c82480ae8a874bd28b9",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-function-algebra.html": {
-  "hash": "a5c5bf9c2f746f23bca2b4189adace555c0598a9",
-  "date": "2026-12-05"
+  "hash": "c55c81248f4ccf5dffacad7f690c65dd4f038a01",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-function-grade-8.html": {
-  "hash": "9e135c067d6a7efcf922e16ccb9316d14a210ea0",
-  "date": "2026-12-05"
+  "hash": "a95955874e01996b2e508c8896005770e4954939",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-inequality-graph-algebra.html": {
-  "hash": "ad02364c9cf88d0da0de5eb58cf6c47a2a99aaa2",
-  "date": "2026-12-05"
+  "hash": "ab2d123cffe24c9df012180da9a8076cae6da425",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-model-grade-8.html": {
-  "hash": "2780f2e520734a5ea0ffa9844cabad354c59f2e4",
-  "date": "2026-12-05"
+  "hash": "a6745bf7ecc4a4bdc45e25e91b3b21003b815231",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-pair-geometry.html": {
-  "hash": "debe99d6ef3a0a7caea019b4ad0bd9d33972d8e1",
-  "date": "2026-12-05"
+  "hash": "64fc7abe8426c7b7a139b9da6ee990912eca0c0e",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-pair-grade-7.html": {
-  "hash": "8de985f5c34639a6751c61093c0071b23115e579",
-  "date": "2026-12-05"
+  "hash": "60a322c80692626ff6260264e9ff6cadfb6770df",
+  "date": "2026-12-12"
  },
  "/word-wall/linear-vs-exponential-algebra.html": {
-  "hash": "80958ee6f2f245982dc998f02f9fe1f941ad5cae",
-  "date": "2026-12-05"
+  "hash": "4131c0cdf0e924b1e9de6dfa3db170dd173f6d10",
+  "date": "2026-12-12"
  },
  "/word-wall/literal-equation-algebra.html": {
-  "hash": "8e4d429b3411b26c140ddd4ee099913664ce4d58",
-  "date": "2026-12-05"
+  "hash": "7464ed018e6f0ad5e77e70c41d682c9f734eb027",
+  "date": "2026-12-12"
  },
  "/word-wall/marginal-frequency-grade-8.html": {
-  "hash": "ae9e4f4afcfb23bf9c3984bb1f2143db645bf8a1",
-  "date": "2026-12-05"
+  "hash": "0e48e341cc582996e9d445088df42f1381259aa6",
+  "date": "2026-12-12"
  },
  "/word-wall/matching-exponents-grade-8.html": {
-  "hash": "ec181c94afc8edcafeaaa62bf7c87ef096059e20",
-  "date": "2026-12-05"
+  "hash": "e9a466219c3c47da1d5a466aa45f72a90d314414",
+  "date": "2026-12-12"
  },
  "/word-wall/mean-absolute-deviation-grade-6.html": {
-  "hash": "308756b8940cb3d4ef532631dbfe64e1fbffa4e4",
-  "date": "2026-12-05"
+  "hash": "b18db754cba31fa8df5c832aa4d26585840705a0",
+  "date": "2026-12-12"
  },
  "/word-wall/mean-absolute-deviation-mad-grade-7.html": {
-  "hash": "6c88a4a15c2082554f3a9bd29c2b203760f2cdf5",
-  "date": "2026-12-05"
+  "hash": "154cdca902d22712c012d1240b4cb8522a3cda1f",
+  "date": "2026-12-12"
  },
  "/word-wall/mean-grade-6.html": {
-  "hash": "b46206332541b3b075fe11b711d8c18c7038cc8a",
-  "date": "2026-12-05"
+  "hash": "e62c8b3443b869d133b79e43e899261fb7db900f",
+  "date": "2026-12-12"
  },
  "/word-wall/measure-of-center-grade-7.html": {
-  "hash": "17c471d97c52ccc3cdcf98c27e8f8f3cbc3a9ee4",
-  "date": "2026-12-05"
+  "hash": "f8d6f9fa122f5c20423c6621e7a8a7f32e825cfc",
+  "date": "2026-12-12"
  },
  "/word-wall/measure-of-variability-grade-7.html": {
-  "hash": "a598e0839dcd5befaf607eec678b86427217dff5",
-  "date": "2026-12-05"
+  "hash": "85d2d51f5a59a3cdf98a1fed8dd9826cac4a718b",
+  "date": "2026-12-12"
  },
  "/word-wall/measure-of-variation-grade-6.html": {
-  "hash": "dee4bd4c912f9bd3e34ade624dffbf10a0ec4f95",
-  "date": "2026-12-05"
+  "hash": "8c0fd6e2518711db5cedef00baf86275113beffe",
+  "date": "2026-12-12"
  },
  "/word-wall/measurement-conversion-grade-5.html": {
-  "hash": "43d778abe1511836acb8832dab7d8248458ea86a",
-  "date": "2026-12-05"
+  "hash": "fdd7f113d7c0fd399dfd9aa738b98fd7ee3437eb",
+  "date": "2026-12-12"
  },
  "/word-wall/median-grade-6.html": {
-  "hash": "f51b4ec2b89b363f34f532dc790e8ab6c0a3ef18",
-  "date": "2026-12-05"
+  "hash": "4d7fc003f4f057464cd506695d1ca60ff0e4da61",
+  "date": "2026-12-12"
  },
  "/word-wall/median-of-a-triangle-geometry.html": {
-  "hash": "081c75b1f1a42d238c222a0dfd99eb1616f62176",
-  "date": "2026-12-05"
+  "hash": "4fc33f53e4f3da8d3d8feaeb7241bf92924d714a",
+  "date": "2026-12-12"
  },
  "/word-wall/metric-system-grade-5.html": {
-  "hash": "18938d68e9ec36c8e842bb86783c23f2b3c71c5e",
-  "date": "2026-12-05"
+  "hash": "d297a1bbc977c603ed5b76d5605342713ae054af",
+  "date": "2026-12-12"
  },
  "/word-wall/midpoint-formula-geometry.html": {
-  "hash": "17368002e90c57997c867aed8b44d9207e1ce246",
-  "date": "2026-12-05"
+  "hash": "e07e6e9a48d674c3b0bc97e1fd7528c777c47711",
+  "date": "2026-12-12"
  },
  "/word-wall/midpoint-geometry.html": {
-  "hash": "452b764b84938278951425e4a21e1a20a1b812cf",
-  "date": "2026-12-05"
+  "hash": "de9e76525aaaecb4d33ad22d4a9abd7fde90139f",
+  "date": "2026-12-12"
  },
  "/word-wall/midsegment-geometry.html": {
-  "hash": "7f69bf8d7efec3c8a01d69076d41748156e9098d",
-  "date": "2026-12-05"
+  "hash": "25b13ba7fdbe33150dc7c4fc53379a0cad55fd15",
+  "date": "2026-12-12"
  },
  "/word-wall/minor-and-major-arc-geometry.html": {
-  "hash": "00ab29ebd40e3fb65a52e114e484d84cb82b11d2",
-  "date": "2026-12-05"
+  "hash": "2d0be2e8c7181a18db279641b916fed54558ccbc",
+  "date": "2026-12-12"
  },
  "/word-wall/mixed-number-grade-5.html": {
-  "hash": "acaf2a17af7d2b6442f40220008f6514329c40ba",
-  "date": "2026-12-05"
+  "hash": "584affac31c8ae79a128aa9a813387f6314a7b08",
+  "date": "2026-12-12"
  },
  "/word-wall/model-fit-grade-8.html": {
-  "hash": "475125f65ff2a1596a47f78dc300f51e452b486d",
-  "date": "2026-12-05"
+  "hash": "a45ba14d42a6729dbe2b0e331ea3814c6bab1c85",
+  "date": "2026-12-12"
  },
  "/word-wall/monomial-algebra.html": {
-  "hash": "7d8902a10b2ba50c9b178d1d025ecc3983b3736b",
-  "date": "2026-12-05"
+  "hash": "e511b12cc2d0cee72b163fbcf6ee9e9d3b7ad869",
+  "date": "2026-12-12"
  },
  "/word-wall/multi-step-equation-algebra.html": {
-  "hash": "120f7368d2cf2b762ce7905e9c39b75879d207fc",
-  "date": "2026-12-05"
+  "hash": "3cd12b6704fb3adde9cf7d6fae02bce26e1b7849",
+  "date": "2026-12-12"
  },
  "/word-wall/multi-step-problem-grade-7.html": {
-  "hash": "904b1976857b13a775baab13699a99cd9d298677",
-  "date": "2026-12-05"
+  "hash": "4d7efebbc6d4e4c2e5da9298367ee8104a144109",
+  "date": "2026-12-12"
  },
  "/word-wall/multiple-grade-6.html": {
-  "hash": "9d1344c329c38d0a5c92d90f9eb01b081dba1fc1",
-  "date": "2026-12-05"
+  "hash": "8149234d29f15a629ea436ffe2deeed77c685064",
+  "date": "2026-12-12"
  },
  "/word-wall/multiply-decimals-grade-5.html": {
-  "hash": "b94e49b79add4404e8af88ab271c875e23ba6e0a",
-  "date": "2026-12-05"
+  "hash": "b82663db7eada10cccda303707469a36f12ab47f",
+  "date": "2026-12-12"
  },
  "/word-wall/multiply-fractions-grade-5.html": {
-  "hash": "e9202c2bc51a8c1f1313e1706aaecd6d999f4bd7",
-  "date": "2026-12-05"
+  "hash": "56d1b0a65cc3c7fb366afbf99c3b19c550105ade",
+  "date": "2026-12-12"
  },
  "/word-wall/multiply-mixed-numbers-grade-5.html": {
-  "hash": "24a445d70c94be9a1dd4d2fcff5d0bcc82f4e54f",
-  "date": "2026-12-05"
+  "hash": "bb4757eb6735a7b0747df0de557f3fba0140b6e8",
+  "date": "2026-12-12"
  },
  "/word-wall/multiply-whole-numbers-grade-5.html": {
-  "hash": "d094c8d65d1b06f4fd7f5d77c47294c8bd75cb45",
-  "date": "2026-12-05"
+  "hash": "5aa7a78543f5762aa2f1ced10d15ac21cc56a799",
+  "date": "2026-12-12"
  },
  "/word-wall/negative-exponent-algebra.html": {
-  "hash": "019c7dacdc4d7933a69aa8512c27f1ea6a7e9097",
-  "date": "2026-12-05"
+  "hash": "12eb5b0919b5fe764e546dd9beacb915ed2d4e5c",
+  "date": "2026-12-12"
  },
  "/word-wall/negative-exponent-grade-8.html": {
-  "hash": "596682ac42f7773a995eebd8fe44bb5e8182a331",
-  "date": "2026-12-05"
+  "hash": "bd9920465d50f7da82715c0f97fda38f25fba2e1",
+  "date": "2026-12-12"
  },
  "/word-wall/negative-number-grade-6.html": {
-  "hash": "4b4e4f2e2407ca0a5ee0b251d1cdebbf46ff9710",
-  "date": "2026-12-05"
+  "hash": "87e5262164647197b81ff027832fcadca7f50cf5",
+  "date": "2026-12-12"
  },
  "/word-wall/negative-rational-grade-7.html": {
-  "hash": "c783d85d136a4b465e271e7358b77ab4b09954ed",
-  "date": "2026-12-05"
+  "hash": "5a4ba859cae9779bb304c98f02ca0b176017baa2",
+  "date": "2026-12-12"
  },
  "/word-wall/net-grade-6.html": {
-  "hash": "52a969b09e17a1bfd782eb89cc0bc9ca7adb99d3",
-  "date": "2026-12-05"
+  "hash": "6a97edfedd4787838a84a0794332a6bfee7845d2",
+  "date": "2026-12-12"
  },
  "/word-wall/no-solution-algebra.html": {
-  "hash": "bc00a3da7b11ef52ab350098b6128c42fed541ee",
-  "date": "2026-12-05"
+  "hash": "ba4dd023f59d5e2b156f6db8efe88fc5b17daee8",
+  "date": "2026-12-12"
  },
  "/word-wall/no-solution-grade-8.html": {
-  "hash": "d32cb74067b2e07e955bd37ad6afaf213c3d0d54",
-  "date": "2026-12-05"
+  "hash": "3fbfa19292d566d912f9b74e2f2fba19d6af98ad",
+  "date": "2026-12-12"
  },
  "/word-wall/non-statistical-question-grade-6.html": {
-  "hash": "27ce0e9e920307fb1cc29395f277b210c202441c",
-  "date": "2026-12-05"
+  "hash": "89161697840f6778c6702c3d8145e86d74d963dd",
+  "date": "2026-12-12"
  },
  "/word-wall/non-uniform-probability-model-grade-7.html": {
-  "hash": "e37cc8f3b7922b7499f9ada47fbfea44cd4adbcb",
-  "date": "2026-12-05"
+  "hash": "022446dcf12afcc9d0de4a91061482d6c3a84ef9",
+  "date": "2026-12-12"
  },
  "/word-wall/nonlinear-grade-8.html": {
-  "hash": "22a8769c1ab315dfadcef584f4a671b054ab84c7",
-  "date": "2026-12-05"
+  "hash": "58b70f2c6c25b6540497bdad018e2acdd2c771d7",
+  "date": "2026-12-12"
  },
  "/word-wall/number-line-grade-6.html": {
-  "hash": "df286e94d48cdee79f712e2096bcb92a9730a24b",
-  "date": "2026-12-05"
+  "hash": "8f557e967363471b8750be36c17e4d3e7b8af09a",
+  "date": "2026-12-12"
  },
  "/word-wall/numerator-grade-5.html": {
-  "hash": "71771c35b4a13484f1c9c902a0d9d7824fce5b81",
-  "date": "2026-12-05"
+  "hash": "a221d26cb0459b9d470d4f6f1d84edbae921d841",
+  "date": "2026-12-12"
  },
  "/word-wall/numerical-expression-grade-5.html": {
-  "hash": "030f1e68b602268a3c1f28d02fa4878cf8d7d2cc",
-  "date": "2026-12-05"
+  "hash": "bee6f586e28bdc53245fc84f6db8cde0585db740",
+  "date": "2026-12-12"
  },
  "/word-wall/numerical-pattern-grade-5.html": {
-  "hash": "2a78f51d64771e9daad8378f74fffaae5fac3058",
-  "date": "2026-12-05"
+  "hash": "6ee0f5c54ca9b607645835aee4f8b98001a583b4",
+  "date": "2026-12-12"
  },
  "/word-wall/obtuse-angle-geometry.html": {
-  "hash": "dae2187377f87f82ecb46450676818b113a487f2",
-  "date": "2026-12-05"
+  "hash": "26570fa898ae4e38207199dcc6e4f2be7cd5e593",
+  "date": "2026-12-12"
  },
  "/word-wall/open-circle-algebra.html": {
-  "hash": "90651503ab6e0aa8ed81ae6d0860fa82496ae4d0",
-  "date": "2026-12-05"
+  "hash": "f5a5dfa481788379d60ed42741a3b79ecca292e8",
+  "date": "2026-12-12"
  },
  "/word-wall/open-circle-grade-6.html": {
-  "hash": "10eec7dd99aa19f8f55ac3a3655ea005672fc861",
-  "date": "2026-12-05"
+  "hash": "7a7a72a524186bd6531a517fdd6af13f8dac1376",
+  "date": "2026-12-12"
  },
  "/word-wall/open-circle-grade-7.html": {
-  "hash": "91de5db3ea83689f1323cf51fdf634acbc353b0c",
-  "date": "2026-12-05"
+  "hash": "b226198897a514974ea00715d990aaca14a49b5a",
+  "date": "2026-12-12"
  },
  "/word-wall/operation-grade-7.html": {
-  "hash": "8b8d67754472ef242598d512cd1b57ba6fd2d662",
-  "date": "2026-12-05"
+  "hash": "5dc4f0a7ec121c426fe308ae1038c41d3e9c299c",
+  "date": "2026-12-12"
  },
  "/word-wall/opposite-grade-6.html": {
-  "hash": "01160cc476d17f96b56d13c4d8a27138a2ff451a",
-  "date": "2026-12-05"
+  "hash": "51cc88ea54b58c0e47f3b2f83046594292ecb872",
+  "date": "2026-12-12"
  },
  "/word-wall/opposite-grade-7.html": {
-  "hash": "06a79f46fbbac979dae028024ef1697d15d7726b",
-  "date": "2026-12-05"
+  "hash": "0de9ec7c174d85fc067615eca8b68f960346bd37",
+  "date": "2026-12-12"
  },
  "/word-wall/opposites-grade-7.html": {
-  "hash": "40dc3552b739295e1345efb234815e52064e64e7",
-  "date": "2026-12-05"
+  "hash": "ae94596a95f0d6ebb165375662b12573bea985c6",
+  "date": "2026-12-12"
  },
  "/word-wall/or-union-algebra.html": {
-  "hash": "d90239c1d19b8de5922ea5c46d5f412c34e27c56",
-  "date": "2026-12-05"
+  "hash": "17f822369ad9c8aaa70f2b2212e67345aa919ac1",
+  "date": "2026-12-12"
  },
  "/word-wall/order-of-operations-grade-5.html": {
-  "hash": "4b3c91f999d465d835d9f20ec45b240c7caea083",
-  "date": "2026-12-05"
+  "hash": "a948246435de599625f9b3e83b0dd4225faafe62",
+  "date": "2026-12-12"
  },
  "/word-wall/order-of-operations-grade-6.html": {
-  "hash": "eec163123c05ddefa1de913b40879960d09dfbf5",
-  "date": "2026-12-05"
+  "hash": "0770852d8f7e35c7b7ebf2d5bf321ab810ee9e71",
+  "date": "2026-12-12"
  },
  "/word-wall/order-of-operations-grade-7.html": {
-  "hash": "a84015be853c4d98d53c6dff7d3d34f9461949ab",
-  "date": "2026-12-05"
+  "hash": "91896f809b4930802a191b5ad68e848d04c459b6",
+  "date": "2026-12-12"
  },
  "/word-wall/ordered-pair-grade-5.html": {
-  "hash": "af9ed670b6cd108064243a83009ca9d7c1ff6811",
-  "date": "2026-12-05"
+  "hash": "032d7fedaaa75c7357c669389a781d21608be0a5",
+  "date": "2026-12-12"
  },
  "/word-wall/ordered-pair-grade-6.html": {
-  "hash": "73856f7f806cbbff9c910308ad7e9fbacb81bc10",
-  "date": "2026-12-05"
+  "hash": "6caac55953beba94e41f03c3f38d07a935980b1a",
+  "date": "2026-12-12"
  },
  "/word-wall/ordering-grade-6.html": {
-  "hash": "a88ad259bd37c29e58142650207281aef12a26ac",
-  "date": "2026-12-05"
+  "hash": "eee55b154c7d1dd6db1daf6bc0845d20ea5413d2",
+  "date": "2026-12-12"
  },
  "/word-wall/origin-grade-5.html": {
-  "hash": "c5b1d055d3bfcd81de88ee62e9990634ec6e0ab1",
-  "date": "2026-12-05"
+  "hash": "4de49acf81ff202717ae5c4f17a120534c9499e6",
+  "date": "2026-12-12"
  },
  "/word-wall/origin-grade-6.html": {
-  "hash": "19c8008a11456b57339abca504fdf98e0a657a94",
-  "date": "2026-12-05"
+  "hash": "109fd109af6511be915f66118bccb2f612c7cb37",
+  "date": "2026-12-12"
  },
  "/word-wall/origin-grade-7.html": {
-  "hash": "45aab62d35945cff0d8b713436fb53d928766f1f",
-  "date": "2026-12-05"
+  "hash": "b74ab7639faea0d75e009adf4d946b4284e028b7",
+  "date": "2026-12-12"
  },
  "/word-wall/origin-grade-8.html": {
-  "hash": "1331196b193e09bf3123689ee9e7fb91d177bb5e",
-  "date": "2026-12-05"
+  "hash": "230315457f61bffaaaa4a4c24e068f3960285706",
+  "date": "2026-12-12"
  },
  "/word-wall/outlier-grade-6.html": {
-  "hash": "ad6367caf36dc096a70f72c376224200289dd86f",
-  "date": "2026-12-05"
+  "hash": "2a2ce93b42af047a25decb0108be4be25f929f13",
+  "date": "2026-12-12"
  },
  "/word-wall/outlier-grade-8.html": {
-  "hash": "751e8c6290df9a5c85a45b6b225c1152349fa3d5",
-  "date": "2026-12-05"
+  "hash": "69dab8ad3ca805d0820fa08d39a37e3cbb81ee94",
+  "date": "2026-12-12"
  },
  "/word-wall/output-grade-8.html": {
-  "hash": "3e85881fadd0e2d5191d345070235710b55e18c3",
-  "date": "2026-12-05"
+  "hash": "9447794c1e9605beb44a4e905089d69aa53a9865",
+  "date": "2026-12-12"
  },
  "/word-wall/parabola-algebra.html": {
-  "hash": "817e8d8f65e41d853ac812575681ddbd4e41b7f2",
-  "date": "2026-12-05"
+  "hash": "43b3639223162c225c26a1a58a772aedcfcc1770",
+  "date": "2026-12-12"
  },
  "/word-wall/parallel-lines-algebra.html": {
-  "hash": "a6856081667d53cec9f29d0473b237620ecfeefe",
-  "date": "2026-12-05"
+  "hash": "9bbc73f82c6bd82dbe90c0869e087c438bceba49",
+  "date": "2026-12-12"
  },
  "/word-wall/parallel-lines-geometry.html": {
-  "hash": "ba9ff137f579b7706b1aaf05e248ce578e72caa2",
-  "date": "2026-12-05"
+  "hash": "3a46dc227ba58e95bf013eabc3f45e9ff53511ee",
+  "date": "2026-12-12"
  },
  "/word-wall/parallel-lines-grade-8.html": {
-  "hash": "a674381ef7bab5571e2f91730f20664d534c2588",
-  "date": "2026-12-05"
+  "hash": "d8a2ec598481cd3d1dc2e4830227b5a9e0d56656",
+  "date": "2026-12-12"
  },
  "/word-wall/parallel-slopes-geometry.html": {
-  "hash": "3cbb5787caa1a94daa687c8d3467ba0926f9d99c",
-  "date": "2026-12-05"
+  "hash": "6d60a8cd56fb39da0785233c4f6ca725dc7a0214",
+  "date": "2026-12-12"
  },
  "/word-wall/parallelogram-geometry.html": {
-  "hash": "8154b47154908d3b6633ce9485e2dd325fa9e1ce",
-  "date": "2026-12-05"
+  "hash": "398ff7190b3728371bbdc1f1b1eb7bd82cf602e7",
+  "date": "2026-12-12"
  },
  "/word-wall/parallelogram-grade-6.html": {
-  "hash": "3964cdf0b667c39d6ff62d1e4412b3504fc25a38",
-  "date": "2026-12-05"
+  "hash": "daedee2114487a2fdb6f5dbc69934c999b832619",
+  "date": "2026-12-12"
  },
  "/word-wall/parentheses-grade-5.html": {
-  "hash": "96f4c3d28e7b13d8928aa94b9651d4730b902b7e",
-  "date": "2026-12-05"
+  "hash": "b66b095e319d596b7340b318406eb0f0b03f7ff4",
+  "date": "2026-12-12"
  },
  "/word-wall/part-to-part-ratio-grade-6.html": {
-  "hash": "bd5edb1caf13fcda751ffee719958c8d4541a664",
-  "date": "2026-12-05"
+  "hash": "7a0ec9298de78481822a273cdf73e46cbcfd62d6",
+  "date": "2026-12-12"
  },
  "/word-wall/part-to-whole-ratio-grade-6.html": {
-  "hash": "26a3228f5a97a148e5bcabaae6f7027fff0c0b86",
-  "date": "2026-12-05"
+  "hash": "61ccdb74ecf907abd1178e10f6d21bf8a60f21f4",
+  "date": "2026-12-12"
  },
  "/word-wall/partition-a-segment-geometry.html": {
-  "hash": "f8537dfe7570e8e179bae9127bf0ee7061e4089e",
-  "date": "2026-12-05"
+  "hash": "47f458f35343928a89a30578f2149bbc51647c2d",
+  "date": "2026-12-12"
  },
  "/word-wall/per-grade-6.html": {
-  "hash": "8b90edbdec922db09fffb1de2f71644a056b662f",
-  "date": "2026-12-05"
+  "hash": "92652925914c2bdd5a624501d13f9a1189023cdd",
+  "date": "2026-12-12"
  },
  "/word-wall/percent-change-grade-7.html": {
-  "hash": "3f59ce6d1827a60e4422da0f3a281b8e56383593",
-  "date": "2026-12-05"
+  "hash": "3a354e173f5bc19bfda6504863e006e3e4710bff",
+  "date": "2026-12-12"
  },
  "/word-wall/percent-decrease-grade-7.html": {
-  "hash": "8c7b5e4c3267514d6864b8f1715518ab107d7185",
-  "date": "2026-12-05"
+  "hash": "a4ab001458a8631392dc44ddcdf12744ec9b192e",
+  "date": "2026-12-12"
  },
  "/word-wall/percent-grade-6.html": {
-  "hash": "3d4f932fd5676269f1e0a70f7eed30175bc8f04f",
-  "date": "2026-12-05"
+  "hash": "ec96d174f51871422e2fb119307684ae035ab466",
+  "date": "2026-12-12"
  },
  "/word-wall/percent-grade-7.html": {
-  "hash": "a64c7887849e160ca336193a4f4483de2dc47d40",
-  "date": "2026-12-05"
+  "hash": "4bac772f733ecc55224efa8a66ebba41cd516e08",
+  "date": "2026-12-12"
  },
  "/word-wall/percent-increase-grade-7.html": {
-  "hash": "7047d33389a62d5231997c2a413a45127658d95b",
-  "date": "2026-12-05"
+  "hash": "5a08d4253cf422c5bd0413e9b13df09633305398",
+  "date": "2026-12-12"
  },
  "/word-wall/perfect-cube-grade-8.html": {
-  "hash": "4fc2f18f883005848ce8ba24cb53fe5c85be34bd",
-  "date": "2026-12-05"
+  "hash": "510e26c1db9b141b5d03c8d29c9cc81a42a3a414",
+  "date": "2026-12-12"
  },
  "/word-wall/perfect-square-grade-8.html": {
-  "hash": "3412bb88dfdbdee41dd5176dfb8d02ed9a9bb4fd",
-  "date": "2026-12-05"
+  "hash": "a773c2b2a3d561037ccf16b1d794f79535557514",
+  "date": "2026-12-12"
  },
  "/word-wall/perfect-square-trinomial-algebra.html": {
-  "hash": "063c56809967acdd1db5915f50a7a00626753341",
-  "date": "2026-12-05"
+  "hash": "8bd981a85e19dec0744d2ca62b7b8f9d8ac38954",
+  "date": "2026-12-12"
  },
  "/word-wall/perimeter-geometry.html": {
-  "hash": "6c59b76e07ab2f4d72d0baf4716bb25f02294332",
-  "date": "2026-12-05"
+  "hash": "f9d42865f3e51b1c5ddec55e20b6d9ec237fed9a",
+  "date": "2026-12-12"
  },
  "/word-wall/perimeter-grade-6.html": {
-  "hash": "a099c02d9e6e6b2ff2b0d3e356d5dfb82faf54db",
-  "date": "2026-12-05"
+  "hash": "dc502058e19e0e59bf975ef8a62e0ca0c49283d4",
+  "date": "2026-12-12"
  },
  "/word-wall/perpendicular-geometry.html": {
-  "hash": "f4374dceb3baf05e390c098886c901818ffa816e",
-  "date": "2026-12-05"
+  "hash": "35206a7f70816f640be50cf1a8cb073824ea1406",
+  "date": "2026-12-12"
  },
  "/word-wall/perpendicular-lines-algebra.html": {
-  "hash": "d9028e310cdb8376870ea26a6f6b6d347ebf20d1",
-  "date": "2026-12-05"
+  "hash": "22b3374cbdaa91ab03b6c580f69cb0bd59ba93a4",
+  "date": "2026-12-12"
  },
  "/word-wall/perpendicular-lines-geometry.html": {
-  "hash": "317ba77897ada78834ac8869de6fb7b74340b4d7",
-  "date": "2026-12-05"
+  "hash": "bd84a5935942f933fd63d7b6ba7fa50431dbf973",
+  "date": "2026-12-12"
  },
  "/word-wall/perpendicular-slopes-geometry.html": {
-  "hash": "9c2b5d41ae128daa687c761e6d6537ad08c85fdf",
-  "date": "2026-12-05"
+  "hash": "2c2b16f4c361f309d635c851de881e089a81157c",
+  "date": "2026-12-12"
  },
  "/word-wall/pi-grade-7.html": {
-  "hash": "4181f409e0e46842cb8cdc9e16ac8db1dfecf984",
-  "date": "2026-12-05"
+  "hash": "a987885657fb87a1c8900aab62b03b387b294d8f",
+  "date": "2026-12-12"
  },
  "/word-wall/place-value-grade-5.html": {
-  "hash": "bce281f4800366d72d5e03c713095c015960a0df",
-  "date": "2026-12-05"
+  "hash": "9abe2414426006cc4be80af4be8abbbe11276ecf",
+  "date": "2026-12-12"
  },
  "/word-wall/plane-geometry.html": {
-  "hash": "450d66abd48e368fd784ceb1915743497c8dabd3",
-  "date": "2026-12-05"
+  "hash": "92962deb30a622391001e976b9aa0223341ad5bf",
+  "date": "2026-12-12"
  },
  "/word-wall/plane-grade-7.html": {
-  "hash": "d465196bd51639de6471669ef54dae59d6a1f955",
-  "date": "2026-12-05"
+  "hash": "0eb86edfd2f3294f58ef4c6e2e4a261571831d8e",
+  "date": "2026-12-12"
  },
  "/word-wall/plot-a-point-grade-5.html": {
-  "hash": "3a1d10bd46ed9b582de361398d765c5654decc77",
-  "date": "2026-12-05"
+  "hash": "6df87588688254645b1ff514782aea18e3e3520e",
+  "date": "2026-12-12"
  },
  "/word-wall/point-geometry.html": {
-  "hash": "0041dca560941244655fd27eefeb713b947fdc3f",
-  "date": "2026-12-05"
+  "hash": "039ae6a898022c25d7f07dde94aa7665d68319a7",
+  "date": "2026-12-12"
  },
  "/word-wall/point-slope-form-algebra.html": {
-  "hash": "10ab0a84a9dec095d8a49d30e3f83f98bf543c1d",
-  "date": "2026-12-05"
+  "hash": "f8443aac64f9e4eb5407e3643cf5c148949ae7d6",
+  "date": "2026-12-12"
  },
  "/word-wall/polygon-geometry.html": {
-  "hash": "3642e43bb4770813ca65542230a8563e2961258f",
-  "date": "2026-12-05"
+  "hash": "c8f7ed8e7404ccd2e1f1e1e2aa1f36ecb99df575",
+  "date": "2026-12-12"
  },
  "/word-wall/polygon-grade-5.html": {
-  "hash": "ebb107cac692daace2349a8acd478d60afb12cb3",
-  "date": "2026-12-05"
+  "hash": "ba9363fdcccf3b0a7ba31fa0ad56a44c22623a82",
+  "date": "2026-12-12"
  },
  "/word-wall/polygon-grade-6.html": {
-  "hash": "88e91bc7158785028d0125bb9bae68bec7fad02d",
-  "date": "2026-12-05"
+  "hash": "ea0b62c8c87497b3b7d3db0db7b74a35715e074a",
+  "date": "2026-12-12"
  },
  "/word-wall/polynomial-algebra.html": {
-  "hash": "92949c8a0a31b3686979aa01f521a1e3d9c524fb",
-  "date": "2026-12-05"
+  "hash": "d3059360b80b95ff9642c8d3323f560fbd5bb576",
+  "date": "2026-12-12"
  },
  "/word-wall/population-grade-7.html": {
-  "hash": "361e445e8864370fc733c3ea66d69850a7804f1c",
-  "date": "2026-12-05"
+  "hash": "478abfa4218eacab5ed6518fe4d2eeb6252b7441",
+  "date": "2026-12-12"
  },
  "/word-wall/population-parameter-grade-7.html": {
-  "hash": "52435e9b99bac13642ef79ff91903cb31f3a7ae6",
-  "date": "2026-12-05"
+  "hash": "660d45f5ea5faa6a86d58d8e6047b474553e6525",
+  "date": "2026-12-12"
  },
  "/word-wall/positive-number-grade-6.html": {
-  "hash": "5cfe40cec4ca7f19464cccad06b0fa7f615c23ff",
-  "date": "2026-12-05"
+  "hash": "389e09395da500f7ec2aaee6c338a830d3671870",
+  "date": "2026-12-12"
  },
  "/word-wall/power-grade-6.html": {
-  "hash": "4c4292ecc6c9e90a61dd32a2041a0ba1bd508ad9",
-  "date": "2026-12-05"
+  "hash": "a34e918f8221d8df19617b1ab532832f4c45448e",
+  "date": "2026-12-12"
  },
  "/word-wall/power-of-10-grade-8.html": {
-  "hash": "942925634dc819d25389209d62c3b9f5f16d5d47",
-  "date": "2026-12-05"
+  "hash": "136c7442086958e5baf3f9ef86d334a2eed230d5",
+  "date": "2026-12-12"
  },
  "/word-wall/power-of-a-power-algebra.html": {
-  "hash": "d948703343b9755954ac10117a6f616611182344",
-  "date": "2026-12-05"
+  "hash": "ae7de15d93675667ce31972f9a5dfb608eaaa1e0",
+  "date": "2026-12-12"
  },
  "/word-wall/power-of-a-power-grade-8.html": {
-  "hash": "0ed7d4dd727d90a8d3249aa337928b00ae8cb306",
-  "date": "2026-12-05"
+  "hash": "836fc7f882241ca8903b2dcd3ef3e8d27ae08765",
+  "date": "2026-12-12"
  },
  "/word-wall/powers-of-ten-grade-5.html": {
-  "hash": "02c17a26003cbe625d1dfd58975f64427824a388",
-  "date": "2026-12-05"
+  "hash": "98e8136f11df6705fb9c246b2a5fa3a212a21d5b",
+  "date": "2026-12-12"
  },
  "/word-wall/pre-image-and-image-geometry.html": {
-  "hash": "57a09eb66b4d2fd30efb79b90c8db696253c5a83",
-  "date": "2026-12-05"
+  "hash": "15823fefe6b74204e5a01a22467f395cd32ddaea",
+  "date": "2026-12-12"
  },
  "/word-wall/prediction-grade-8.html": {
-  "hash": "9201001fc42be17db2749aa8370a93bc81e5fa8f",
-  "date": "2026-12-05"
+  "hash": "a8fc40a26ab105d90c2ce37588583a17f8de7f1a",
+  "date": "2026-12-12"
  },
  "/word-wall/preimage-grade-8.html": {
-  "hash": "bbcbf819ec9d0a2a956b04bb8be5e7ba7eb3e344",
-  "date": "2026-12-05"
+  "hash": "79076f4fb6f56eead9b05fa75938b85f65ca72b5",
+  "date": "2026-12-12"
  },
  "/word-wall/prime-factor-grade-6.html": {
-  "hash": "0b1a4ca65b522fbb0d848e88e0b3d1d69a01eaf0",
-  "date": "2026-12-05"
+  "hash": "bf207ac60763bd65deb3418d32bb0efd95108555",
+  "date": "2026-12-12"
  },
  "/word-wall/prime-not-factorable-algebra.html": {
-  "hash": "fdf1888c5c1ec450866aa1b598ce6c50688e3fef",
-  "date": "2026-12-05"
+  "hash": "341b8776edf7d055d7fe8b1f62d76ccb283d6b01",
+  "date": "2026-12-12"
  },
  "/word-wall/prism-grade-6.html": {
-  "hash": "6395c8238b281143f0787332f9f6295ab9627c73",
-  "date": "2026-12-05"
+  "hash": "b61bdde8e75f0e5733056308d5c1bd8d177837e2",
+  "date": "2026-12-12"
  },
  "/word-wall/prism-grade-7.html": {
-  "hash": "c8f8cee9ceb27c02a306f92dea5507b0049ed0f4",
-  "date": "2026-12-05"
+  "hash": "ba46ebbf9ad808e415081512eec4839aa31e1017",
+  "date": "2026-12-12"
  },
  "/word-wall/probability-grade-7.html": {
-  "hash": "51bbc03ac18ac5814ff39fadb1ad1cb1a69aa1e7",
-  "date": "2026-12-05"
+  "hash": "2def68f9d36b81b507d6c048f85501df06d4a767",
+  "date": "2026-12-12"
  },
  "/word-wall/probability-model-grade-7.html": {
-  "hash": "35852680580cc90df62e9af83be31783952e5b39",
-  "date": "2026-12-05"
+  "hash": "ca09895e074a2cc1564f3ebedb16f7f1a3c5173f",
+  "date": "2026-12-12"
  },
  "/word-wall/product-grade-5.html": {
-  "hash": "b64e5b3c2572a24476c08e44e69812c2deb62f9f",
-  "date": "2026-12-05"
+  "hash": "1a0818da5e5c770787fb9f88fbe04708096604fa",
+  "date": "2026-12-12"
  },
  "/word-wall/product-grade-6.html": {
-  "hash": "9be1e038538f2a8365fb884fc176d299291c6a93",
-  "date": "2026-12-05"
+  "hash": "07a0569d79e2bb64dac31960af5ae95788ab059b",
+  "date": "2026-12-12"
  },
  "/word-wall/product-grade-7.html": {
-  "hash": "a8cd7ad3e6201a003d88fa2d36460eb6f72b1d13",
-  "date": "2026-12-05"
+  "hash": "058285ad994eca82852d06da84611c94f12906a7",
+  "date": "2026-12-12"
  },
  "/word-wall/product-rule-algebra.html": {
-  "hash": "575b5d4e0d7a846981d4b47fca08b456b353dbef",
-  "date": "2026-12-05"
+  "hash": "04efa7e2bb7b9dc592fd8b2fc388cec92bf9d8b2",
+  "date": "2026-12-12"
  },
  "/word-wall/product-rule-grade-8.html": {
-  "hash": "48a0b8798ced0fc035bc50fe11df6e8c273acaf7",
-  "date": "2026-12-05"
+  "hash": "9901cf914b1a7fd6a85d9adcc3f20938793d20ac",
+  "date": "2026-12-12"
  },
  "/word-wall/proportional-grade-7.html": {
-  "hash": "e3bcf5129f81854bcda2ad84ae92413345152d7a",
-  "date": "2026-12-05"
+  "hash": "544fda1f6212adc5e7fea691e3f95638c2cc0176",
+  "date": "2026-12-12"
  },
  "/word-wall/proportional-relationship-grade-7.html": {
-  "hash": "c6f821bd17463276eda72cb158d8637a9740fcea",
-  "date": "2026-12-05"
+  "hash": "42000aa4ee4c02233a51e1e795708bc471aeceb8",
+  "date": "2026-12-12"
  },
  "/word-wall/proportional-relationship-grade-8.html": {
-  "hash": "12616e51a2a41ac4142b3bdcfed0ebc7260a39c1",
-  "date": "2026-12-05"
+  "hash": "e9ed38acdb46848b84fd0e7e88b715c1de736b37",
+  "date": "2026-12-12"
  },
  "/word-wall/pyramid-grade-7.html": {
-  "hash": "34f4e7d6bb2a66018c3957426280040f65c56276",
-  "date": "2026-12-05"
+  "hash": "00c2f768bffed51f80c51de5963071e322d5c492",
+  "date": "2026-12-12"
  },
  "/word-wall/pythagorean-theorem-geometry.html": {
-  "hash": "6bc5f5f54b7fcbd5fff648c608212178943dad12",
-  "date": "2026-12-05"
+  "hash": "1d40a6e3e0b9110559cb295c5e9c4e4eb85aae3e",
+  "date": "2026-12-12"
  },
  "/word-wall/pythagorean-theorem-grade-8.html": {
-  "hash": "0fd3c9cb0ab89821a8493e6b48c833084111d75a",
-  "date": "2026-12-05"
+  "hash": "75285a8a10e5cc87b12f1dce2c6c461b06e17f4e",
+  "date": "2026-12-12"
  },
  "/word-wall/quadrant-grade-6.html": {
-  "hash": "befbb5d843bfd1db3b4c27f00a3da0aedd94f054",
-  "date": "2026-12-05"
+  "hash": "93f77b8d9a53333868662e8ee9763d63621a193d",
+  "date": "2026-12-12"
  },
  "/word-wall/quadratic-formula-algebra.html": {
-  "hash": "13923a73fb6982ebce65743763ea0ada63dc153b",
-  "date": "2026-12-05"
+  "hash": "cb673d52b951f3af2a524251f72284ae919f809c",
+  "date": "2026-12-12"
  },
  "/word-wall/quadratic-function-algebra.html": {
-  "hash": "6dfcb0c9c94a1319aa7333a3bb907c3da667af9d",
-  "date": "2026-12-05"
+  "hash": "bb402fdda63c471ef3205bb6f1327f4c26f3a682",
+  "date": "2026-12-12"
  },
  "/word-wall/quadrilateral-grade-5.html": {
-  "hash": "0fc80b770fab12b63d6628959ff840cf2670f459",
-  "date": "2026-12-05"
+  "hash": "ecc88fe15c1c3a1801e10eaafdab3f4692e2e5af",
+  "date": "2026-12-12"
  },
  "/word-wall/quadrilateral-grade-6.html": {
-  "hash": "56c3367102ff068367f4aaea5b841ab40f36f49f",
-  "date": "2026-12-05"
+  "hash": "5e82409c5cdb8d12e6b0db1a2dd5f7e87fc73577",
+  "date": "2026-12-12"
  },
  "/word-wall/quartile-grade-6.html": {
-  "hash": "2b4e82edda268f5ec3af0e1e62336318cddde49a",
-  "date": "2026-12-05"
+  "hash": "f4e63fd91fcb94edb3da80dd5922c032b2c6d2a4",
+  "date": "2026-12-12"
  },
  "/word-wall/quotient-grade-5.html": {
-  "hash": "fb7b4b5298e2b7922eb34aa74f848880fe6418c2",
-  "date": "2026-12-05"
+  "hash": "39780e8a14b336c932551ee49f9d3d1225f4f67d",
+  "date": "2026-12-12"
  },
  "/word-wall/quotient-grade-6.html": {
-  "hash": "a8ccc6797d47ca6df068226411b02e06acdf7753",
-  "date": "2026-12-05"
+  "hash": "b30fd26e10690fa288b60b112b07f7484d99bbeb",
+  "date": "2026-12-12"
  },
  "/word-wall/quotient-grade-7.html": {
-  "hash": "763c0a5a5d9de06c9fd4c839b2ee743d63b41c88",
-  "date": "2026-12-05"
+  "hash": "8a71837cc91fc5b5e9f70b3682fa32ce0877b394",
+  "date": "2026-12-12"
  },
  "/word-wall/quotient-rule-algebra.html": {
-  "hash": "398a7ddbdf20ee68c1f9e1d7040eb73d2b958aaf",
-  "date": "2026-12-05"
+  "hash": "cb92198d7b4be28ccb0d789c3c21b1366a153f17",
+  "date": "2026-12-12"
  },
  "/word-wall/quotient-rule-grade-8.html": {
-  "hash": "cb4f66b9015b4a39b784e859e4547112db06ce2d",
-  "date": "2026-12-05"
+  "hash": "4160274b9077877a4be551a2ce143d3220bd5480",
+  "date": "2026-12-12"
  },
  "/word-wall/radius-geometry.html": {
-  "hash": "af4c54034887ec3b56d158b72a5a2cb09fc0305f",
-  "date": "2026-12-05"
+  "hash": "c108790baf768e7c93862531438d3337294fbdea",
+  "date": "2026-12-12"
  },
  "/word-wall/radius-grade-7.html": {
-  "hash": "785338913015b38426e07a36809b7dec5f3c50fb",
-  "date": "2026-12-05"
+  "hash": "f444d8596f0df0a79532d3f0ca1ea1703dc248c2",
+  "date": "2026-12-12"
  },
  "/word-wall/random-sample-grade-7.html": {
-  "hash": "522537711d4d7590fa4134c43b3a92039001f95c",
-  "date": "2026-12-05"
+  "hash": "d8759f774fc7999667c19d730b74c3f572f4316d",
+  "date": "2026-12-12"
  },
  "/word-wall/range-algebra.html": {
-  "hash": "545e428f3c5a45036b856fd08bb5ae2c5728d65f",
-  "date": "2026-12-05"
+  "hash": "f78e7faa0da1a6f48bb2cb084b13d0f579e46609",
+  "date": "2026-12-12"
  },
  "/word-wall/range-grade-6.html": {
-  "hash": "1f5c7c363e0fa9f58e04f6b29cd716a547f3ef47",
-  "date": "2026-12-05"
+  "hash": "53d52bbb52f0721f7250a391bd2bc7d2c440d1e8",
+  "date": "2026-12-12"
  },
  "/word-wall/range-of-the-third-side-grade-7.html": {
-  "hash": "c0468adfe286b47395325fed457db6ab994ce0ee",
-  "date": "2026-12-05"
+  "hash": "ef01f4cbb5677641036f60aab67e0b1813204b46",
+  "date": "2026-12-12"
  },
  "/word-wall/rate-grade-6.html": {
-  "hash": "95224fc7aaacc957909df4db2d99cceb05b1d9c9",
-  "date": "2026-12-05"
+  "hash": "322dd924556ae2976c47df43e6ac313f55eb1526",
+  "date": "2026-12-12"
  },
  "/word-wall/rate-grade-7.html": {
-  "hash": "eadf5b7848ee6e872a5ce8915719be3e0467fd2e",
-  "date": "2026-12-05"
+  "hash": "42a2b3e8e838401a4424c2014a1a1e8f7d2e1b48",
+  "date": "2026-12-12"
  },
  "/word-wall/rate-of-change-algebra.html": {
-  "hash": "5111a4c478840a45180253bafadbd8123ec5a16d",
-  "date": "2026-12-05"
+  "hash": "243ceb87dfb251989ed4f6e3357e68b19913c5e8",
+  "date": "2026-12-12"
  },
  "/word-wall/rate-of-change-grade-8.html": {
-  "hash": "37f7a7d1e8a2fdc1e97f6e7dfb82c9493a782b5d",
-  "date": "2026-12-05"
+  "hash": "c0a0067a2819db0d65ac7c4385db89a6f73c7d2c",
+  "date": "2026-12-12"
  },
  "/word-wall/ratio-grade-6.html": {
-  "hash": "50da426b7bb3a739477da5a59bb288879cc5b417",
-  "date": "2026-12-05"
+  "hash": "dee9dcad607158a3cf9075eaf09d617a943e382b",
+  "date": "2026-12-12"
  },
  "/word-wall/ratio-language-grade-6.html": {
-  "hash": "4cb91ea890fc522f84550ac6a60f66ce0f306179",
-  "date": "2026-12-05"
+  "hash": "f969fa112fea70eafa3346dcbc31412d215370c9",
+  "date": "2026-12-12"
  },
  "/word-wall/ratio-table-grade-6.html": {
-  "hash": "3b8b2c67d858c4bef5877b84f8a9539a6c5faf60",
-  "date": "2026-12-05"
+  "hash": "8c24ee9a03ee3ee8b7f4db0cb9e6652047899c29",
+  "date": "2026-12-12"
  },
  "/word-wall/rational-approximation-grade-8.html": {
-  "hash": "0ffc851ae66747d9c27e1c17bcaedf7ca506a12e",
-  "date": "2026-12-05"
+  "hash": "309ec85d4b3b73bd6d5a905b44200f75657c5422",
+  "date": "2026-12-12"
  },
  "/word-wall/rational-number-grade-6.html": {
-  "hash": "f986f212fafd6e25892262dd96493aa2533bf46e",
-  "date": "2026-12-05"
+  "hash": "4e9a787e733abb14a8ad59fc8ecd994aad6f76e5",
+  "date": "2026-12-12"
  },
  "/word-wall/rational-number-grade-7.html": {
-  "hash": "40bdf1e85a0d1ae132e25120c0dcbb6cc986006d",
-  "date": "2026-12-05"
+  "hash": "785e269aed0157369c57c0da34900f3d82f3371b",
+  "date": "2026-12-12"
  },
  "/word-wall/rational-number-grade-8.html": {
-  "hash": "c930532fa4a270269103519b0bb3b1bb7c251c86",
-  "date": "2026-12-05"
+  "hash": "9f140797b0e357715e29928f5361cd2d1dadf2d0",
+  "date": "2026-12-12"
  },
  "/word-wall/ray-geometry.html": {
-  "hash": "32c767b8e72dc016c7b2b7ac4ddb32e32f3c439e",
-  "date": "2026-12-05"
+  "hash": "b655476fe748434a8c932ac5e4da14584f7f2bbd",
+  "date": "2026-12-12"
  },
  "/word-wall/reasonableness-grade-7.html": {
-  "hash": "09e7204b3f910f0cac665c68ffd7317a860d958c",
-  "date": "2026-12-05"
+  "hash": "b9f54888be7b8c71b0a773e984867697a8f743d6",
+  "date": "2026-12-12"
  },
  "/word-wall/reciprocal-grade-6.html": {
-  "hash": "35e9e8f6fc631568ece0556978bae4b92bf5a2b8",
-  "date": "2026-12-05"
+  "hash": "f1279290c4a13b3d7d22288b25380edba58bc637",
+  "date": "2026-12-12"
  },
  "/word-wall/reciprocal-grade-7.html": {
-  "hash": "aca710a3f219d0105ab8e547ae20528341c5bbe3",
-  "date": "2026-12-05"
+  "hash": "42103380a66be12da9c5dd10b7ed1b1b61573d5f",
+  "date": "2026-12-12"
  },
  "/word-wall/reciprocal-grade-8.html": {
-  "hash": "172231fc78bcd3c2be96465e0253febd19dd6f1d",
-  "date": "2026-12-05"
+  "hash": "e4eb1f1e6f7d2e0897c655f2e59426889c75014c",
+  "date": "2026-12-12"
  },
  "/word-wall/rectangle-geometry.html": {
-  "hash": "6fc270bad11f8af733f746a2fa733d43f99517b4",
-  "date": "2026-12-05"
+  "hash": "18a619ce7b065ae172e813e830e61305f677dfa7",
+  "date": "2026-12-12"
  },
  "/word-wall/reflection-geometry.html": {
-  "hash": "4b80d003179c2ae43c10732d938b4275239b3b0a",
-  "date": "2026-12-05"
+  "hash": "cb3654a626f0e3c327246f0528405949eccfc951",
+  "date": "2026-12-12"
  },
  "/word-wall/reflection-grade-6.html": {
-  "hash": "2bda208898eac54c2baea4ef11775b2679f01afb",
-  "date": "2026-12-05"
+  "hash": "260b7fd2efe0f5e838ab6d1d7c386b25670b4852",
+  "date": "2026-12-12"
  },
  "/word-wall/reflection-grade-8.html": {
-  "hash": "3812e1d72569a7b14456d02a918508bc3fcb1704",
-  "date": "2026-12-05"
+  "hash": "f6c4edfaf881c96247959d94499a432dd1011847",
+  "date": "2026-12-12"
  },
  "/word-wall/regrouping-fractions-grade-5.html": {
-  "hash": "7921504c8fd1687deeec6fbd9fa572c73a173da4",
-  "date": "2026-12-05"
+  "hash": "3f6b47e0cf485120228e753048c76dc334e72a5d",
+  "date": "2026-12-12"
  },
  "/word-wall/regular-polygon-geometry.html": {
-  "hash": "b0d8ac9b1f51d323cba9bf6b9761da3d27d81c32",
-  "date": "2026-12-05"
+  "hash": "ca4aba772625c2de481a9a0d3f63541fa95635f5",
+  "date": "2026-12-12"
  },
  "/word-wall/relation-algebra.html": {
-  "hash": "10baca41eed91fbbcb4b12fe4ed92c6516961ea0",
-  "date": "2026-12-05"
+  "hash": "936e6d6f9269dd6c984206452722b1a77dfc6dd3",
+  "date": "2026-12-12"
  },
  "/word-wall/relation-grade-8.html": {
-  "hash": "48c32ec7603580b0a34e15ca6b09a57277fe026e",
-  "date": "2026-12-05"
+  "hash": "0a92431902dae66f300b40af1ba5316a8ce4dca0",
+  "date": "2026-12-12"
  },
  "/word-wall/relative-frequency-grade-7.html": {
-  "hash": "75de476098a0540b74d548a36e63ed3f3fc8b4b1",
-  "date": "2026-12-05"
+  "hash": "63302ab08dd9b7d44ffc265a72d638553cbc3c94",
+  "date": "2026-12-12"
  },
  "/word-wall/remainder-grade-5.html": {
-  "hash": "744433954edf4e5332a64fe990fd49736c4c3f73",
-  "date": "2026-12-05"
+  "hash": "f7edbf79ad76c866b6667fc8fa989b2981bfa750",
+  "date": "2026-12-12"
  },
  "/word-wall/renormalize-grade-8.html": {
-  "hash": "6c1dc969f9d97cb026359c97b42615f5c1586a52",
-  "date": "2026-12-05"
+  "hash": "aa4a2311921e4aa2343745992256a90f3b56da84",
+  "date": "2026-12-12"
  },
  "/word-wall/repeated-addition-grade-7.html": {
-  "hash": "4e106e644b9a084b2b2e3e35194e2dc68fe7fdc6",
-  "date": "2026-12-05"
+  "hash": "3143f5e8b2633d7eabc26109fdf5ac0ee437cf99",
+  "date": "2026-12-12"
  },
  "/word-wall/repeating-decimal-grade-7.html": {
-  "hash": "7199cc9ca6d9fe3b1e7afd0d9322ec5cf3d1d557",
-  "date": "2026-12-05"
+  "hash": "cf2de76e59ff9d38bdaaca78bda0a3f7c95c927a",
+  "date": "2026-12-12"
  },
  "/word-wall/repeating-decimal-grade-8.html": {
-  "hash": "2e9ca4fbeff7154f3eded830967a4bfe62493934",
-  "date": "2026-12-05"
+  "hash": "71eea54b73a1ca9a559f0bf820bc4136ba9cfdc6",
+  "date": "2026-12-12"
  },
  "/word-wall/representation-grade-8.html": {
-  "hash": "a4489a56c1b7d39a0b3832b1fec547b0f616a197",
-  "date": "2026-12-05"
+  "hash": "be1e284eb3ff9a8a85eae6cadaa0172860f71b35",
+  "date": "2026-12-12"
  },
  "/word-wall/representative-grade-7.html": {
-  "hash": "fe82cfa9f0161cac6d122c22a4f875ec0cd334f3",
-  "date": "2026-12-05"
+  "hash": "60b2a2c4f014ae264da68f77bb2a5945716b08ab",
+  "date": "2026-12-12"
  },
  "/word-wall/residual-grade-8.html": {
-  "hash": "791207c825e762ddf89727ad1b59329c0a0daa45",
-  "date": "2026-12-05"
+  "hash": "52d3f879e0a5015f26f1bbe74bea00e39be2653f",
+  "date": "2026-12-12"
  },
  "/word-wall/rhombus-geometry.html": {
-  "hash": "08b49d3ab12bc9f6ce7f8b79013e054840fce107",
-  "date": "2026-12-05"
+  "hash": "236a10ba66c8491ffdda293058ef87cb00f67f93",
+  "date": "2026-12-12"
  },
  "/word-wall/right-angle-geometry.html": {
-  "hash": "2af9d00a38046118a50a5896e075916039d1a590",
-  "date": "2026-12-05"
+  "hash": "7a9298fb7092d4fe1a5b0c48a5fcb4f32bbac8b1",
+  "date": "2026-12-12"
  },
  "/word-wall/right-angle-grade-8.html": {
-  "hash": "b0ab34e761f7614100bf64568b8693b6d56d7f14",
-  "date": "2026-12-05"
+  "hash": "f453e8df4a1bfb5346352f24fd7f2622eaa485fb",
+  "date": "2026-12-12"
  },
  "/word-wall/rigid-motion-geometry.html": {
-  "hash": "d69c106a4bcd51d3c9dbcdfce121ea34dc81fcca",
-  "date": "2026-12-05"
+  "hash": "ef9412b8b8789daa4ed3eb9f1ca29c5bb374184c",
+  "date": "2026-12-12"
  },
  "/word-wall/rigid-motion-grade-8.html": {
-  "hash": "5b6582edab76b2535422f5482412f3af12e3bb01",
-  "date": "2026-12-05"
+  "hash": "230f728dfff6979c5a9f5ad89009673d203d4c44",
+  "date": "2026-12-12"
  },
  "/word-wall/rise-over-run-grade-8.html": {
-  "hash": "5ba92380b40c568bec01794b7375ae76f6fa6734",
-  "date": "2026-12-05"
+  "hash": "dfb43cb386bd64fc2a7d488e07a0166c97648180",
+  "date": "2026-12-12"
  },
  "/word-wall/rotation-geometry.html": {
-  "hash": "211c8865f8f91718c15dbe4dae429e4296200dd1",
-  "date": "2026-12-05"
+  "hash": "306a419cccdb67c6426177f7d6e902050b5ecced",
+  "date": "2026-12-12"
  },
  "/word-wall/rotation-grade-8.html": {
-  "hash": "5bc7524d7a51daf928ce781c056c3bc3c4502fc3",
-  "date": "2026-12-05"
+  "hash": "f49850f0d98f655a37467f29ce7680ed23070ea1",
+  "date": "2026-12-12"
  },
  "/word-wall/rotational-symmetry-geometry.html": {
-  "hash": "328c082c7b5e6fe94be6938d322aa514ecafb5f3",
-  "date": "2026-12-05"
+  "hash": "062083070af6be718c1711bdf0d828dedab7e751",
+  "date": "2026-12-12"
  },
  "/word-wall/round-decimals-grade-5.html": {
-  "hash": "74238cbe82457ec9afebca61bca756f3427f2671",
-  "date": "2026-12-05"
+  "hash": "e3b928e65559a8589c7612a7b2b5a6c5b9bc35bf",
+  "date": "2026-12-12"
  },
  "/word-wall/rule-grade-5.html": {
-  "hash": "8ef2653d5291dbf8172904b096568e921e99e213",
-  "date": "2026-12-05"
+  "hash": "89852957b171daa0f40a49ec0bd3acff7b40ee96",
+  "date": "2026-12-12"
  },
  "/word-wall/sample-grade-7.html": {
-  "hash": "96bcf326806b03927a5e36210a39702331bdf4a4",
-  "date": "2026-12-05"
+  "hash": "48cda2d5e3cf6171c0c2bb7890d65de1a27e48f4",
+  "date": "2026-12-12"
  },
  "/word-wall/sample-space-grade-7.html": {
-  "hash": "29381e44187e0a27657ef4e91611e94ec3703bf0",
-  "date": "2026-12-05"
+  "hash": "d9236fef721e1f70f323f9e37f4026f08cc161af",
+  "date": "2026-12-12"
  },
  "/word-wall/sample-statistic-grade-7.html": {
-  "hash": "fc5251c26621cf0f0354503f4681c191e54d517e",
-  "date": "2026-12-05"
+  "hash": "3ea47cf0e3c3c1ec5b801ae480586e484a3fc52a",
+  "date": "2026-12-12"
  },
  "/word-wall/sas-congruence-geometry.html": {
-  "hash": "b77c4e2416c0ec469331e97d1019415c42f807e3",
-  "date": "2026-12-05"
+  "hash": "b24426431b8e67a0fc7c7fe25273ea94285d337b",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-drawing-grade-7.html": {
-  "hash": "0d764b243561f3bf73bc89aceaf125bc1c8be961",
-  "date": "2026-12-05"
+  "hash": "cb301665d439f1fae73aca57a5cb740d36e28bb8",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-factor-geometry.html": {
-  "hash": "b14b3a61dab8ea7e3631cf14ddabfb35f1b55a5f",
-  "date": "2026-12-05"
+  "hash": "b1002d7c94289be21f67ee595cdc660936fb2352",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-factor-grade-6.html": {
-  "hash": "bc200955c202a2b8cc7eaebd02aa5603ed9801cc",
-  "date": "2026-12-05"
+  "hash": "b87d9c9c0c1e0bbc33b36154d62f9f18c8eb1145",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-factor-grade-7.html": {
-  "hash": "7c54092512c56495949cfa4bd41941a096f3e67f",
-  "date": "2026-12-05"
+  "hash": "b3ee9065cfee9343f25aa93513cfeaa6d7d928e7",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-factor-grade-8.html": {
-  "hash": "622cbda2509e5f931ea3c7d1db2e1bf7ec6e5b5d",
-  "date": "2026-12-05"
+  "hash": "c91c3dad80a472a85045080635bb2845540d1092",
+  "date": "2026-12-12"
  },
  "/word-wall/scale-grade-7.html": {
-  "hash": "4cd498a8913be13a0424015ebb06c59de98c05bb",
-  "date": "2026-12-05"
+  "hash": "a69ed56ce60885641415a48ddbbc8f0c347d4b49",
+  "date": "2026-12-12"
  },
  "/word-wall/scalene-triangle-geometry.html": {
-  "hash": "4df1f89a7dd3f791dc920a85a6c2068772e861d8",
-  "date": "2026-12-05"
+  "hash": "380a6d3788469c01491289a8d90f9fae4f93f60f",
+  "date": "2026-12-12"
  },
  "/word-wall/scaling-grade-5.html": {
-  "hash": "357a3e35fb4a889b4d6051fae166ba0a45d859e4",
-  "date": "2026-12-05"
+  "hash": "33563a3271d00924c4b8a1ced30e735039a49e31",
+  "date": "2026-12-12"
  },
  "/word-wall/scatter-plot-algebra.html": {
-  "hash": "5be07c22be3c78a5cd36b621ab874fe111a87b05",
-  "date": "2026-12-05"
+  "hash": "5dd69687d1058e74687bc87127199ff339b54d34",
+  "date": "2026-12-12"
  },
  "/word-wall/scatter-plot-grade-8.html": {
-  "hash": "0cad94b673ed7ec9fd8af52f6b4facee8252fd14",
-  "date": "2026-12-05"
+  "hash": "2e75a97f263731cfea81c9caf17f8e0074e6166b",
+  "date": "2026-12-12"
  },
  "/word-wall/scientific-notation-algebra.html": {
-  "hash": "c11ea49c6d3efcf7bd32024e1cb67fdd4f697b27",
-  "date": "2026-12-05"
+  "hash": "4f6597cd5c175faf8146ba1ed4a05b15f4348374",
+  "date": "2026-12-12"
  },
  "/word-wall/scientific-notation-grade-8.html": {
-  "hash": "284a6bcc4f3618176e03e31a7be76da621eddc1c",
-  "date": "2026-12-05"
+  "hash": "6c448c04a0cd729eb7563c3ca4a235051d8ccf50",
+  "date": "2026-12-12"
  },
  "/word-wall/secant-geometry.html": {
-  "hash": "bbe50d266512e38db7a7a96a9ca15bf1817e591a",
-  "date": "2026-12-05"
+  "hash": "6cbb8e4bc1698ab45818be3b7f4453c8e7f66138",
+  "date": "2026-12-12"
  },
  "/word-wall/sector-geometry.html": {
-  "hash": "17f0756a642f27ff6248d341aa8e862499498b23",
-  "date": "2026-12-05"
+  "hash": "43ee206dcf4c70fa0b71a98498c49c1999720397",
+  "date": "2026-12-12"
  },
  "/word-wall/segment-bisector-geometry.html": {
-  "hash": "5b329fa7ed709545d377a7dc39c64591ecab0766",
-  "date": "2026-12-05"
+  "hash": "91303e658e3a789f3916e94068b9d7594fa0c515",
+  "date": "2026-12-12"
  },
  "/word-wall/sequence-algebra.html": {
-  "hash": "9f6e2b1aa27d79106f09782cd46a76def42b0a61",
-  "date": "2026-12-05"
+  "hash": "5cc84a8b396fc3c1d67afbfa328125556ddf6f6d",
+  "date": "2026-12-12"
  },
  "/word-wall/shape-grade-6.html": {
-  "hash": "1d53580065cd9f52e1ee6077b5d15c6d0309e538",
-  "date": "2026-12-05"
+  "hash": "01ca2fcd8c1e6743377ef7bf356c3551813e332e",
+  "date": "2026-12-12"
  },
  "/word-wall/sign-rules-grade-7.html": {
-  "hash": "7644a1b72aade7a5e9d1e8955b88f7657dd1a732",
-  "date": "2026-12-05"
+  "hash": "80f1ac31200896de1d49b1ab42be9725d3bf54af",
+  "date": "2026-12-12"
  },
  "/word-wall/similar-figures-geometry.html": {
-  "hash": "ea0a7b8f5dfcb6d500ee44c3d9b96cb4d89b7a5e",
-  "date": "2026-12-05"
+  "hash": "3b4ed345328ee9950dd9b25397740021bcd17f99",
+  "date": "2026-12-12"
  },
  "/word-wall/similar-figures-grade-8.html": {
-  "hash": "f62adb697bfcca85d4c05bf8b4df220f60cb5733",
-  "date": "2026-12-05"
+  "hash": "4a782e29d1253cb16328d582bdfc717f7b9408f0",
+  "date": "2026-12-12"
  },
  "/word-wall/simplest-form-grade-5.html": {
-  "hash": "3a67c451823a1bd4af006b2638d54473f973dd80",
-  "date": "2026-12-05"
+  "hash": "15c68b955d8d91f87721558cda7f53226eece8df",
+  "date": "2026-12-12"
  },
  "/word-wall/simplify-algebra.html": {
-  "hash": "7c7d6fecb53fe8ccb583662976a6562be3a37ddd",
-  "date": "2026-12-05"
+  "hash": "1fbad25e1ae741eb214daf7c82704a4e5edddc32",
+  "date": "2026-12-12"
  },
  "/word-wall/simplify-grade-6.html": {
-  "hash": "712dc33f3b0f3bdc9fbf6cb0030489b6d8305e06",
-  "date": "2026-12-05"
+  "hash": "a4eb719ff40dc7b5b6fdeffe48cdd8ca1e3b6e94",
+  "date": "2026-12-12"
  },
  "/word-wall/sine-geometry.html": {
-  "hash": "5fffc0b107e8050f6a8003c53f76646b2f201e03",
-  "date": "2026-12-05"
+  "hash": "d29dfe873dc25262fd31a7e6e4d46fab9dcf90f2",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-algebra.html": {
-  "hash": "d0a413060f69188127c7aca69648207e6a6be35c",
-  "date": "2026-12-05"
+  "hash": "c2e2695d08240c417508add562bef22ae14e577c",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-formula-grade-8.html": {
-  "hash": "3ee76d1362e8af8bc6f558d98d6c2cf391065b59",
-  "date": "2026-12-05"
+  "hash": "cab211d16bb7a7a9e8038f705c884446ea6812b4",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-geometry.html": {
-  "hash": "6859a814c3a4781153947f9653bc74db46c63ea4",
-  "date": "2026-12-05"
+  "hash": "2ea966e588e87d575f7bc75f32dd045c6c7d6a82",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-grade-8.html": {
-  "hash": "87fa0340d6c51d0a15b3119406acae00833c45f7",
-  "date": "2026-12-05"
+  "hash": "1d5459fb85f952d079dbdfc01537aa9c6331fe31",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-in-context-algebra.html": {
-  "hash": "eb95c9b3ac6128d0c2a3e3eacced992ec0444322",
-  "date": "2026-12-05"
+  "hash": "0e015bb1d431ca4f860a12d27baaed57f94081c5",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-intercept-form-algebra.html": {
-  "hash": "4114bd21aa721f13b2cffe4a7b474cfb1a08d57d",
-  "date": "2026-12-05"
+  "hash": "832035c5792f7efc2eb42a104f34b75a7cdd4cac",
+  "date": "2026-12-12"
  },
  "/word-wall/slope-intercept-form-grade-8.html": {
-  "hash": "fd87d58fe4c03055c0473748986da289fc5ac4f4",
-  "date": "2026-12-05"
+  "hash": "0e7fcc82e8a18449d675472322726b8613636097",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-algebra.html": {
-  "hash": "9b5aba4dd4a84897ff84851957a9ea8ce1abe1de",
-  "date": "2026-12-05"
+  "hash": "6188bd2fd5bb4b51984edc44d7d9b4589bad1efa",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-grade-6.html": {
-  "hash": "735c463d41438b6ec5dc3f1bcfc209dff00fa7b1",
-  "date": "2026-12-05"
+  "hash": "6ca88c6a218069e7723ccc6e9080827574518789",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-grade-7.html": {
-  "hash": "b451e10400000ba66ed8726cca33d8b510344920",
-  "date": "2026-12-05"
+  "hash": "5dfb32a08203ea2ab630906c98b410989b95eb43",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-grade-8.html": {
-  "hash": "267a341e6e4291d53b3753fd0a61f2a5d71b651f",
-  "date": "2026-12-05"
+  "hash": "76c684c49a263e0b45d97701034e93decb966bc0",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-of-a-system-algebra.html": {
-  "hash": "451199b4798d52e2bd93c26b0ac922d7e6915671",
-  "date": "2026-12-05"
+  "hash": "0395e140be8b2a15a06c03e780bd82a3686c12d8",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-of-a-system-grade-8.html": {
-  "hash": "a84c58cd8b9166ebe49efbc5229cbfc17fe9629e",
-  "date": "2026-12-05"
+  "hash": "29bd2e9d9ca99da2f194f085e0c45d3f31e6bb2d",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-set-algebra.html": {
-  "hash": "060714112e0cbd4bde81a8f092778555f4c83233",
-  "date": "2026-12-05"
+  "hash": "3fea9a2981bccf02e0934d9ff28f50dd3e017066",
+  "date": "2026-12-12"
  },
  "/word-wall/solution-set-grade-7.html": {
-  "hash": "6b5eb2bcef90e15ec9ff7b55bc2f566136d2e290",
-  "date": "2026-12-05"
+  "hash": "154f3049c3eb89398e92b3c5c1db1facc2be74fc",
+  "date": "2026-12-12"
  },
  "/word-wall/solving-by-graphing-algebra.html": {
-  "hash": "b10b7ae9589d0a22a0a47f79fc11516bc83225bb",
-  "date": "2026-12-05"
+  "hash": "dd5f472ad53454c444d631c0b9147578d069165c",
+  "date": "2026-12-12"
  },
  "/word-wall/sphere-grade-8.html": {
-  "hash": "f60f76bdd2308de4401204742b9b4548274505b9",
-  "date": "2026-12-05"
+  "hash": "46cf2c4e1f666299a2e04af68c91629fedd976c8",
+  "date": "2026-12-12"
  },
  "/word-wall/spread-grade-6.html": {
-  "hash": "5c82ad16f15dbc435cc629f87482a6f09cee278a",
-  "date": "2026-12-05"
+  "hash": "da61bc1f2843538a07dde89ff9a8c79703934a00",
+  "date": "2026-12-12"
  },
  "/word-wall/square-geometry.html": {
-  "hash": "ee7f703e1e3b2644f4b876cbd3062f4106bb9ea9",
-  "date": "2026-12-05"
+  "hash": "65eb1283e80c400dce0ac1cbd498a082c372c233",
+  "date": "2026-12-12"
  },
  "/word-wall/square-root-grade-8.html": {
-  "hash": "2a4ce670534c350ff709604846cedd0a17e54bd1",
-  "date": "2026-12-05"
+  "hash": "2419c6059b89bcfaa7729cdb054c1a492f47ac72",
+  "date": "2026-12-12"
  },
  "/word-wall/sss-congruence-geometry.html": {
-  "hash": "75e7e191b2fec34a9862256d9e21cce54d2714b1",
-  "date": "2026-12-05"
+  "hash": "367927af48fba1618f2c22f2a3ec478342bda0ab",
+  "date": "2026-12-12"
  },
  "/word-wall/standard-form-algebra.html": {
-  "hash": "f4344f3567d3a36b66c1ec9bd96b59ecdb05da12",
-  "date": "2026-12-05"
+  "hash": "66b932a4b259cc3187c7b5e0047cdbb672af1258",
+  "date": "2026-12-12"
  },
  "/word-wall/standard-form-grade-5.html": {
-  "hash": "48ba4028abcfc6c7f628f64c4a4a94ea30ee564c",
-  "date": "2026-12-05"
+  "hash": "1b917e8ec9c2a4afb184d6a8f3cb931f9d2a3648",
+  "date": "2026-12-12"
  },
  "/word-wall/standard-form-grade-8.html": {
-  "hash": "6a3f218559faab5907e8791a9284f45e3ad79780",
-  "date": "2026-12-05"
+  "hash": "a8eed557dc563975aa75a4a5ee319371e7459c23",
+  "date": "2026-12-12"
  },
  "/word-wall/statistical-question-grade-6.html": {
-  "hash": "7cb519d3c42858f618a24d830b6d7e7f924ae152",
-  "date": "2026-12-05"
+  "hash": "b1cff9edbd6755533875a6141f13655435434d0d",
+  "date": "2026-12-12"
  },
  "/word-wall/straight-angle-geometry.html": {
-  "hash": "c0f765b476ed3c2c9f82fd1a9564b36e864653a4",
-  "date": "2026-12-05"
+  "hash": "6ed9404d04cedd70310165ac155ebc9046daaf4e",
+  "date": "2026-12-12"
  },
  "/word-wall/substitute-grade-6.html": {
-  "hash": "bce92c90e383e0a2db3b9b4f4542481dd54e8508",
-  "date": "2026-12-05"
+  "hash": "51fd5644472904d2715975955e72403b941d9383",
+  "date": "2026-12-12"
  },
  "/word-wall/substitution-grade-6.html": {
-  "hash": "eb0910cb0acdc3510abe196c69c6dac0db311203",
-  "date": "2026-12-05"
+  "hash": "d7359fdd7898fde2e5ec3886e9268494125c3e8c",
+  "date": "2026-12-12"
  },
  "/word-wall/substitution-grade-8.html": {
-  "hash": "5647d85f77e02c1a761ec05244d079d4f18a8628",
-  "date": "2026-12-05"
+  "hash": "c61a8e6c226ef1424fa13f91f672da7b1367200b",
+  "date": "2026-12-12"
  },
  "/word-wall/substitution-method-algebra.html": {
-  "hash": "9f4954551a7a5a955fe692696da6f1d011038064",
-  "date": "2026-12-05"
+  "hash": "77eede7b8880acfce22a65d7786321da92a3718c",
+  "date": "2026-12-12"
  },
  "/word-wall/subtract-fractions-grade-5.html": {
-  "hash": "6cc4ddc0c0739166c56c8e4ca4c19c66e9153f86",
-  "date": "2026-12-05"
+  "hash": "6fb3e00818273fa92d7efcd8589ccae7778fe9ab",
+  "date": "2026-12-12"
  },
  "/word-wall/sum-grade-7.html": {
-  "hash": "46f0c72f9c2255fb03691c4909d2693c7f50a25f",
-  "date": "2026-12-05"
+  "hash": "4da88e13e6810e9fd7b483499afdd561850eb2cb",
+  "date": "2026-12-12"
  },
  "/word-wall/supplementary-angles-geometry.html": {
-  "hash": "ce0f30c7d9d47344bee011b657af06dd2f4218de",
-  "date": "2026-12-05"
+  "hash": "41a4c6197359b36566619e2ae8a0d4033b1ccd2a",
+  "date": "2026-12-12"
  },
  "/word-wall/supplementary-grade-7.html": {
-  "hash": "02801db2b5bb6488fe86519581414ca093fffe9d",
-  "date": "2026-12-05"
+  "hash": "b640d8a1989997f538061866509027e5e392d03c",
+  "date": "2026-12-12"
  },
  "/word-wall/surface-area-geometry.html": {
-  "hash": "b39cd48d9aac2f44ba38c32c4097745c04646a74",
-  "date": "2026-12-05"
+  "hash": "49297524414eebeed9411b78a491002afe07cf5f",
+  "date": "2026-12-12"
  },
  "/word-wall/surface-area-grade-6.html": {
-  "hash": "358ad590adbfe71e63db9be040f0d657ab436bc7",
-  "date": "2026-12-05"
+  "hash": "31eea7bb17f6360e1414430f41868fef7c81cc18",
+  "date": "2026-12-12"
  },
  "/word-wall/surface-area-grade-7.html": {
-  "hash": "dab56f824228ce7ccf295592b4b5f1faeccf8cb8",
-  "date": "2026-12-05"
+  "hash": "140dee17674bd79ce8dd86e286abe64c3f346e14",
+  "date": "2026-12-12"
  },
  "/word-wall/system-of-equations-algebra.html": {
-  "hash": "800eedcfa15cc4e0326651e9645a93bfe3299871",
-  "date": "2026-12-05"
+  "hash": "8c1806ae35b57c84bfd209a543a29c7ae0069763",
+  "date": "2026-12-12"
  },
  "/word-wall/system-of-equations-grade-8.html": {
-  "hash": "21e41948ec95e4291cf386bb7fa43b8f6d307c20",
-  "date": "2026-12-05"
+  "hash": "99cdfb1d5e0c8e7360f8361be7b1ef38f20bdce0",
+  "date": "2026-12-12"
  },
  "/word-wall/table-grade-6.html": {
-  "hash": "c8943b1e6c8b36aa7aabad30a9edb9749b7d2dac",
-  "date": "2026-12-05"
+  "hash": "e65f3d7cf4363eae590374d58c4a1bf048a41db4",
+  "date": "2026-12-12"
  },
  "/word-wall/tangent-circle-geometry.html": {
-  "hash": "cd96cdea57a2513e7bd36dc3ff0b7c24643410b0",
-  "date": "2026-12-05"
+  "hash": "c7fc19e612fae220d93cde4aec90f55dcdd62962",
+  "date": "2026-12-12"
  },
  "/word-wall/tangent-trigonometry-geometry.html": {
-  "hash": "5179b1369310b5fba99b4e47ee425245ee59dd84",
-  "date": "2026-12-05"
+  "hash": "716aee9ba186389945c5762f25664d75f291a3c5",
+  "date": "2026-12-12"
  },
  "/word-wall/tenths-grade-5.html": {
-  "hash": "4b0bda18dce1e161fb93d1aa9f28d3593bc1b3b3",
-  "date": "2026-12-05"
+  "hash": "ee58df62eddbca879c40ddcdab2f3c57ca34f4c4",
+  "date": "2026-12-12"
  },
  "/word-wall/term-algebra.html": {
-  "hash": "74bf85f97c9bbca10a16194854d4f179b3741357",
-  "date": "2026-12-05"
+  "hash": "b87b3fdfb7d7d190092e9ee1677fdb8f8ee31d5b",
+  "date": "2026-12-12"
  },
  "/word-wall/term-grade-6.html": {
-  "hash": "b0050f3322c22822e9a5494f075c134c43e69a29",
-  "date": "2026-12-05"
+  "hash": "fc5fd08790854ee2b72e8d4dcec95c59f6f70dd1",
+  "date": "2026-12-12"
  },
  "/word-wall/term-grade-7.html": {
-  "hash": "abc000b76f3a2f7f4b0fad96651d710b38fb3900",
-  "date": "2026-12-05"
+  "hash": "142b4490779048fbece65f4c47b9b880683b5128",
+  "date": "2026-12-12"
  },
  "/word-wall/terminating-decimal-grade-7.html": {
-  "hash": "109b3f7c6ef30cd7a84d7a11f5f304f46a4cd28d",
-  "date": "2026-12-05"
+  "hash": "fce39f6d03e6bbb1b163c8a577cfad467b8ec7b9",
+  "date": "2026-12-12"
  },
  "/word-wall/terminating-decimal-grade-8.html": {
-  "hash": "b9f5e5dfeb12fc8afc867603acd84588e057805d",
-  "date": "2026-12-05"
+  "hash": "3bf4f34c3de6d5880ea0ca32a613275ee611fcdc",
+  "date": "2026-12-12"
  },
  "/word-wall/theoretical-probability-grade-7.html": {
-  "hash": "357991ac4be82df1133665f4646a5bfbcf30dc23",
-  "date": "2026-12-05"
+  "hash": "0ec04c8215ea898ed0ba009e3cd5c75fcfc65850",
+  "date": "2026-12-12"
  },
  "/word-wall/thousandths-grade-5.html": {
-  "hash": "07d0407dc79930479b654abd27b041267b999748",
-  "date": "2026-12-05"
+  "hash": "010579686d3cad24a995d992a0ebe00d2e4e910f",
+  "date": "2026-12-12"
  },
  "/word-wall/translation-geometry.html": {
-  "hash": "7e27049c6b64b4482e06f6d5175261a0f7236078",
-  "date": "2026-12-05"
+  "hash": "b7d4aac45dade28ad64a5759c31540f14900e632",
+  "date": "2026-12-12"
  },
  "/word-wall/translation-grade-8.html": {
-  "hash": "c12f92cd24ebb0afc3b7bdd1e13616eb723d585f",
-  "date": "2026-12-05"
+  "hash": "62b950f48f36c91dc176d770999e491a4fe763ba",
+  "date": "2026-12-12"
  },
  "/word-wall/transversal-geometry.html": {
-  "hash": "357f1e3799a580194d24a488238c8958574df9cb",
-  "date": "2026-12-05"
+  "hash": "fc23d8375ae7b80ee7bc859ee6a83de721035fbc",
+  "date": "2026-12-12"
  },
  "/word-wall/transversal-grade-8.html": {
-  "hash": "7aa60efbbcebe3b6fc4d7440f78d91146d65ffc2",
-  "date": "2026-12-05"
+  "hash": "678a45eb558a9d082b0d6bce933b52b0580dbe89",
+  "date": "2026-12-12"
  },
  "/word-wall/trapezoid-geometry.html": {
-  "hash": "4d2818576f820ac951857954f3ff7eaaf418aa1a",
-  "date": "2026-12-05"
+  "hash": "7e025e246f8d5f95b2bd54fdd1e32cf8e989d622",
+  "date": "2026-12-12"
  },
  "/word-wall/trapezoid-grade-6.html": {
-  "hash": "d0d977958fd166b841632e4ef31e7c28dab9ed0e",
-  "date": "2026-12-05"
+  "hash": "386c77ee5eb8f3d68a9e93be7231e5daa9498182",
+  "date": "2026-12-12"
  },
  "/word-wall/tree-diagram-grade-7.html": {
-  "hash": "28ab191ba40f2a37c411cf160cb1a42e6a7eea98",
-  "date": "2026-12-05"
+  "hash": "cacf0a61280b3e5b7517357c072f10dcb0344f99",
+  "date": "2026-12-12"
  },
  "/word-wall/triangle-angle-sum-geometry.html": {
-  "hash": "2e46324dfe295faef8983e2e02630b3cc4227fb7",
-  "date": "2026-12-05"
+  "hash": "fe6246528e2f57b1417e465f335fd4705362ffe5",
+  "date": "2026-12-12"
  },
  "/word-wall/triangle-inequality-theorem-grade-7.html": {
-  "hash": "799f993be6fe6a6e709345e2d50a83395f88c00a",
-  "date": "2026-12-05"
+  "hash": "baa2e1e7213bec07a69dc1976465b4008fcb6981",
+  "date": "2026-12-12"
  },
  "/word-wall/trinomial-algebra.html": {
-  "hash": "f91d6a43e20dddd353976a731457f34fd090800a",
-  "date": "2026-12-05"
+  "hash": "9a1e8998f54a5d4848a3490d213cac19748af9e2",
+  "date": "2026-12-12"
  },
  "/word-wall/turning-point-grade-8.html": {
-  "hash": "a3ab9ae46e55bfafd0a1c017b047eb5945012058",
-  "date": "2026-12-05"
+  "hash": "2bc496b4af6e72d2df7ee6e9df73c2d27eeb0178",
+  "date": "2026-12-12"
  },
  "/word-wall/two-step-equation-grade-7.html": {
-  "hash": "2f0d5c32cb3fdaad10b72f20948aab1b4be8ee2f",
-  "date": "2026-12-05"
+  "hash": "24a95eb529b1ef9f82601ddfa4bc73d581a8bb60",
+  "date": "2026-12-12"
  },
  "/word-wall/two-step-inequality-grade-7.html": {
-  "hash": "bc516f231513d92b37a62543f728e01b69526b21",
-  "date": "2026-12-05"
+  "hash": "638ba9dedac01b9e736374e32aac7aacb636cf9a",
+  "date": "2026-12-12"
  },
  "/word-wall/two-way-table-grade-8.html": {
-  "hash": "03c8fff734d60a3800bf9812e475485e0607e97f",
-  "date": "2026-12-05"
+  "hash": "6933d8dc94c51bbb2e51fb3cbb63455bccf1bfed",
+  "date": "2026-12-12"
  },
  "/word-wall/uniform-probability-model-grade-7.html": {
-  "hash": "ae4abdec1690f86adc6c9f92d0bd102e13fe9d61",
-  "date": "2026-12-05"
+  "hash": "49dbeb04b7733bb0077b3c47dec08109ba6241f0",
+  "date": "2026-12-12"
  },
  "/word-wall/unit-fraction-grade-5.html": {
-  "hash": "109cdece5fcc9b44654ad1fe415b86bda7462201",
-  "date": "2026-12-05"
+  "hash": "74d7cfa293670dc3d7fb64f7834920a70d289ec9",
+  "date": "2026-12-12"
  },
  "/word-wall/unit-price-grade-6.html": {
-  "hash": "5876fd1e1c23e4ed16a7142e9a55099f50272886",
-  "date": "2026-12-05"
+  "hash": "e0e83ef806c6845f094eae40952edda16fa2113f",
+  "date": "2026-12-12"
  },
  "/word-wall/unit-rate-grade-6.html": {
-  "hash": "c20efa01d2cf9693f38b3598603c006978c8bb28",
-  "date": "2026-12-05"
+  "hash": "467b5ca9f20b6b16b15675c0b2eb4ea2abdfa608",
+  "date": "2026-12-12"
  },
  "/word-wall/unit-rate-grade-7.html": {
-  "hash": "8a7413cdb335b405e3d41f341812655667b9c304",
-  "date": "2026-12-05"
+  "hash": "8c025611e9f1f5143405348c67f34dbc8be5a533",
+  "date": "2026-12-12"
  },
  "/word-wall/unit-rate-grade-8.html": {
-  "hash": "bb4dd1858f96ab7542067e3c7ab6b679e4c16431",
-  "date": "2026-12-05"
+  "hash": "3139bb7df1140de8e32af9c221e9268ee5dd5bbe",
+  "date": "2026-12-12"
  },
  "/word-wall/unlike-denominators-grade-5.html": {
-  "hash": "99fda6f4bedeb9a820e89033a01c12fd0de5bc24",
-  "date": "2026-12-05"
+  "hash": "fe0f0c931f869929666e974828dc8f3cbabe2d8d",
+  "date": "2026-12-12"
  },
  "/word-wall/valid-triangle-grade-7.html": {
-  "hash": "0f0c047d2b2e9b0bf24f98a015fee255a149371d",
-  "date": "2026-12-05"
+  "hash": "ba62ca504dfe96b49ad7ff40496830f84007b947",
+  "date": "2026-12-12"
  },
  "/word-wall/variability-grade-6.html": {
-  "hash": "47f1ad0f300de6be92f65284013547b1f1367187",
-  "date": "2026-12-05"
+  "hash": "a9ff7af11300ad2927c8d2ce712899799194f25b",
+  "date": "2026-12-12"
  },
  "/word-wall/variability-grade-7.html": {
-  "hash": "efd5b25c060b60cb7bd0ac84ebc8282cbb31def4",
-  "date": "2026-12-05"
+  "hash": "a1f1eb4785c8f19e4a824439195c90501ac01b59",
+  "date": "2026-12-12"
  },
  "/word-wall/variable-algebra.html": {
-  "hash": "b393352cd17eb9abc6e5ed49877e50ad18abd243",
-  "date": "2026-12-05"
+  "hash": "0a34e453b596fd5c203f1693df90dc9b03e28306",
+  "date": "2026-12-12"
  },
  "/word-wall/variable-grade-6.html": {
-  "hash": "9a326181bc729eff0341c8e14f4abc1e345b991c",
-  "date": "2026-12-05"
+  "hash": "788a6fcabc4196b5152ac0398be8894c3601604b",
+  "date": "2026-12-12"
  },
  "/word-wall/variables-on-both-sides-algebra.html": {
-  "hash": "2982e1f26104522e8145d4a6d8e2c33e0c54b604",
-  "date": "2026-12-05"
+  "hash": "a869e90956d4c8d745bd39830ce53e097e386e11",
+  "date": "2026-12-12"
  },
  "/word-wall/vector-grade-8.html": {
-  "hash": "7443dc858c4dac301500036793df6a61a4259c7c",
-  "date": "2026-12-05"
+  "hash": "1cd9c8cd5bdfb0f17c3f3fd8005509cb98aff7ce",
+  "date": "2026-12-12"
  },
  "/word-wall/vertex-algebra.html": {
-  "hash": "7481116e7bc0f7477745d3b9a733eddf7a1d7b91",
-  "date": "2026-12-05"
+  "hash": "9f1fecd0ce1f0917ff3085803de93b15ef89b034",
+  "date": "2026-12-12"
  },
  "/word-wall/vertex-form-algebra.html": {
-  "hash": "43e85bad51fd61d5876cfe610393231444016a01",
-  "date": "2026-12-05"
+  "hash": "0888a523324a0aa62b0d95fd85004e6ca69e7afe",
+  "date": "2026-12-12"
  },
  "/word-wall/vertex-geometry.html": {
-  "hash": "6f5497a062fce7ac0c59cc41a0b040dfa64459eb",
-  "date": "2026-12-05"
+  "hash": "d5e343659fcb97faec1eb2ac03556c35ca87f23c",
+  "date": "2026-12-12"
  },
  "/word-wall/vertical-angles-geometry.html": {
-  "hash": "be2aa6c01435b9ef9318d98833e49ebcd467aecf",
-  "date": "2026-12-05"
+  "hash": "22b446356ad92282241e2baf9dfc8c737178f9be",
+  "date": "2026-12-12"
  },
  "/word-wall/vertical-angles-grade-7.html": {
-  "hash": "778038204be86e65299db592c2b5663c3936c2a9",
-  "date": "2026-12-05"
+  "hash": "4c4c769e4c71a4f6dcb1d833be02124af2a49ba8",
+  "date": "2026-12-12"
  },
  "/word-wall/vertical-line-test-algebra.html": {
-  "hash": "47ee865806c9d24e32c46930f855daa021b15d63",
-  "date": "2026-12-05"
+  "hash": "b4d5e4db40b2a2d017394b525e9b7795d91919ef",
+  "date": "2026-12-12"
  },
  "/word-wall/vertical-side-grade-6.html": {
-  "hash": "c6e4127cec11e1dfd0dfcdde0e12dcfe9a95e0a5",
-  "date": "2026-12-05"
+  "hash": "abd578300458a75f29735fa7e2683ff1642b64e8",
+  "date": "2026-12-12"
  },
  "/word-wall/vertices-grade-6.html": {
-  "hash": "b77cbee5769f13349371d8825710e3f46aa94ecf",
-  "date": "2026-12-05"
+  "hash": "1b3c3026542751195755bb785a39ea6227b88130",
+  "date": "2026-12-12"
  },
  "/word-wall/visual-overlap-grade-7.html": {
-  "hash": "6354ed66835091fe15b8227f8b3bb1cac0855e82",
-  "date": "2026-12-05"
+  "hash": "237b4004da7212fff1f3c98e9acda27ed730066c",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-formula-grade-5.html": {
-  "hash": "9e22c9fad9f5153afb87d3a92b6c6b493bc86029",
-  "date": "2026-12-05"
+  "hash": "c7bb23cec337643a2ba57633863b37a37d49ffa1",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-grade-5.html": {
-  "hash": "fd8724f462319e008a1d14aac2a2fae9760bb6cc",
-  "date": "2026-12-05"
+  "hash": "f62efded2bcf37030dd7c69b078d5cbe2c237407",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-grade-6.html": {
-  "hash": "c22ba7b7a6b2b58e9eff880ec170f85839fc22c8",
-  "date": "2026-12-05"
+  "hash": "fd9d50b9b3f92b12070a8246b9cb8d459360bdbe",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-grade-7.html": {
-  "hash": "1521836fba821f11815bf3e3deb1e836e5158654",
-  "date": "2026-12-05"
+  "hash": "9a0735ab30387625e1046b5180636ab7b5cadcf5",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-grade-8.html": {
-  "hash": "83714349a2a89741e6b4d16171140fc3326a8049",
-  "date": "2026-12-05"
+  "hash": "d84448e236647a9a053490255fdab3b31e9a527e",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-of-a-cone-geometry.html": {
-  "hash": "cb5706a80cec4551ba87fc27db562011f702ad57",
-  "date": "2026-12-05"
+  "hash": "aced9ead79620560ff8594eaab4f5ba7a200abb9",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-of-a-cylinder-geometry.html": {
-  "hash": "7fabb92cc13dd68854a43729a3bfce540652188f",
-  "date": "2026-12-05"
+  "hash": "353ab274c49dfaea62fa27f16069a7fb27a808ac",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-of-a-prism-geometry.html": {
-  "hash": "4e916d82f375992e304f4181217eaaabc35989ff",
-  "date": "2026-12-05"
+  "hash": "0cd420aa1737f42e318715cdb3b5cf1dd3a5a41c",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-of-a-pyramid-geometry.html": {
-  "hash": "016efddf7da899736c01b6d444504016b099fa25",
-  "date": "2026-12-05"
+  "hash": "4aaae074cedc7b2772455ca22051d66864e2f059",
+  "date": "2026-12-12"
  },
  "/word-wall/volume-of-a-sphere-geometry.html": {
-  "hash": "838d4e2f91cabe2695e3c315148a66ebe318f7ad",
-  "date": "2026-12-05"
+  "hash": "3d855e7da64073ae1d20fa4cb1b44bcce61d5cb9",
+  "date": "2026-12-12"
  },
  "/word-wall/word-form-grade-5.html": {
-  "hash": "58c3a5c379902bd14019186d4e755157e301071a",
-  "date": "2026-12-05"
+  "hash": "f22626ae91403f4ccb88e830008717236ee13f5a",
+  "date": "2026-12-12"
  },
  "/word-wall/x-axis-grade-5.html": {
-  "hash": "a16459c3e8e1e3f4ca85d968cd2ff5596f334cbf",
-  "date": "2026-12-05"
+  "hash": "f684af034a6e2581325c6310267a12da209362b4",
+  "date": "2026-12-12"
  },
  "/word-wall/x-coordinate-grade-6.html": {
-  "hash": "eab92b3a75ad28ca2b29e9b375dc7430f76e4f26",
-  "date": "2026-12-05"
+  "hash": "35776a57b8a51cbbf0c4f3377eea92efb2d14324",
+  "date": "2026-12-12"
  },
  "/word-wall/x-intercept-algebra.html": {
-  "hash": "6454902a573272f9b1e55a4ee2548148c2e68da1",
-  "date": "2026-12-05"
+  "hash": "8e1f5f3d428ac79a76c62ba0dbd1b29d08ef629a",
+  "date": "2026-12-12"
  },
  "/word-wall/x-intercept-grade-8.html": {
-  "hash": "a225376c13b4dac2f7f0b0246500f0bba0461fde",
-  "date": "2026-12-05"
+  "hash": "7f9843503d1bacaea7b66f9c0b520404c6b01ac1",
+  "date": "2026-12-12"
  },
  "/word-wall/y-axis-grade-5.html": {
-  "hash": "ada1d4e319015c1eb877bdde3196d6f0b5ac8728",
-  "date": "2026-12-05"
+  "hash": "dc90aa723f82ab99bf61182acc552674b56a4643",
+  "date": "2026-12-12"
  },
  "/word-wall/y-coordinate-grade-6.html": {
-  "hash": "469333b7682172d008845e6d534b070b2654a57b",
-  "date": "2026-12-05"
+  "hash": "b6df939777ee867c965116c2b00419fb54e4b3f4",
+  "date": "2026-12-12"
  },
  "/word-wall/y-intercept-algebra.html": {
-  "hash": "99d015d43fbe9fba30381e0b19ec421e883bbbe9",
-  "date": "2026-12-05"
+  "hash": "76539451040d848f1eaff4532e3896d94a308b8d",
+  "date": "2026-12-12"
  },
  "/word-wall/y-intercept-grade-8.html": {
-  "hash": "bc865acdd3a9294cb9625e6761dbf566aa6a82c5",
-  "date": "2026-12-05"
+  "hash": "41d91576e9232a28b70d485f1dca323a5dc8d441",
+  "date": "2026-12-12"
  },
  "/word-wall/zero-exponent-algebra.html": {
-  "hash": "cd869bd49e217a86b34d4599438cd890a4bbfecb",
-  "date": "2026-12-05"
+  "hash": "c04f176e46e2f139c8ab303cc9337ef6cf100084",
+  "date": "2026-12-12"
  },
  "/word-wall/zero-exponent-grade-8.html": {
-  "hash": "213a85ebb03ef42f025d2c7d647ed9e879501bd9",
-  "date": "2026-12-05"
+  "hash": "5329cf4b175ffa6d8ef20de7221bfbd4fb803b40",
+  "date": "2026-12-12"
  },
  "/word-wall/zero-pair-grade-7.html": {
-  "hash": "9b16b92ad23cb16fe61fec806fb2decdda684f3e",
-  "date": "2026-12-05"
+  "hash": "c15fee907caa2a182b52cd43118363f71a978797",
+  "date": "2026-12-12"
  },
  "/word-wall/zero-product-property-algebra.html": {
-  "hash": "e66c744f7136017722c9beae77b3a3b67fa6df3a",
-  "date": "2026-12-05"
+  "hash": "e73642e26c6ab52cf5e1059f725efddf80b0b40f",
+  "date": "2026-12-12"
  },
  "/word-wall/zeros-roots-algebra.html": {
-  "hash": "8d791a744f24ff59c472e89f398ba6332f8d98fb",
-  "date": "2026-12-05"
+  "hash": "f9e5a562632a8b4bd4f264d447e1d320262362d1",
+  "date": "2026-12-12"
  }
 }

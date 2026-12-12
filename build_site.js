@@ -2600,7 +2600,9 @@ function footer() {
       <div>
         <h4>Browse</h4>
         <ul class="footer__links">
-          <li><a href="https://statetestmath.com/">State test practice</a></li>
+          <li><a href="https://statetestmath.com/indiana/">ILEARN math practice tests</a></li>
+          <li><a href="https://statetestmath.com/indiana/practice-test/">Free ILEARN math practice test</a></li>
+          <li><a href="https://statetestmath.com/">State test practice, every state</a></li>
           <li><a href="/catalog.html">All resources</a></li>
           <li><a href="/warm-ups.html">Warm-Ups</a></li>
           <li><a href="/readiness.html">Readiness Checks</a></li>
