@@ -86,11 +86,11 @@
    "ord": "7th",
    "domain": "Proportional relationships, rational-number operations, expressions and equations, and probability.",
    "accent": "g7",
-   "standards_total": 23,
+   "standards_total": 24,
    "cp_standards": {
     "cp1": 6,
     "cp2": 6,
-    "cp3": 5
+    "cp3": 6
    }
   },
   "8": {
@@ -1335,13 +1335,13 @@
    "slot": "cp3",
    "title": "7th Grade Indiana ILEARN Math Checkpoint 3 Practice | Test Prep & Review SY26-27",
    "price": 12,
-   "items": 100,
-   "pages": 57,
-   "tpt_pages": 57,
+   "items": 120,
+   "pages": 66,
+   "tpt_pages": 66,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-Checkpoint-3-Practice-Test-Prep-Review-SY26-27-17258275",
    "ord": "7th",
    "short": "Checkpoint 3 Practice Test",
-   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 practice test: 100 original items on expanding and factoring, multi-step rational problems, solving equations and inequalities, and circle area and circumference, with worked answer keys and an item analysis by standard.",
+   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 practice test: 120 original items on expanding and factoring, multi-step rational problems, solving equations and inequalities, circle area and circumference, and the volume of cylinders and composite prisms, with worked answer keys and an item analysis by standard.",
    "thumb": "il_g7_cp3.jpg",
    "standards": [
     {
@@ -1363,6 +1363,10 @@
     {
      "code": "7.GM.2",
      "title": "Area and circumference of a circle"
+    },
+    {
+     "code": "7.GM.3",
+     "title": "Volume of cylinders and composite prisms"
     }
    ],
    "standards_all": false,
@@ -1378,13 +1382,13 @@
    "slot": "sum",
    "title": "7th Grade Indiana ILEARN Math Summative Practice | Test Prep & Year Review 26-27",
    "price": 18,
-   "items": 230,
-   "pages": 97,
-   "tpt_pages": 97,
+   "items": 240,
+   "pages": 102,
+   "tpt_pages": 102,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Prep-Year-Review-26-27-17258291",
    "ord": "7th",
    "short": "Summative Practice Set",
-   "seo": "7th Grade Indiana ILEARN Math Summative practice set: 230 items, ten on each of the 23 grade 7 Indiana Academic Standards assessed on the through-year ILEARN, including the six that appear on no checkpoint, with every item worked out. Practice, not a mock form.",
+   "seo": "7th Grade Indiana ILEARN Math Summative practice set: 240 items, ten on each of the 24 grade 7 Indiana Academic Standards assessed on the through-year ILEARN, including the six that appear on no checkpoint, with every item worked out. Practice, not a mock form.",
    "thumb": "il_g7_sum.jpg",
    "standards": [
     {
@@ -1440,6 +1444,10 @@
      "title": "Area and circumference of a circle"
     },
     {
+     "code": "7.GM.3",
+     "title": "Volume of cylinders and composite prisms"
+    },
+    {
      "code": "7.NS.1",
      "title": "Additive inverses and sums of rationals"
     },
@@ -1493,9 +1501,9 @@
    "slot": "bundle",
    "title": "7th Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "price": 45.99,
-   "items": 570,
-   "pages": 266,
-   "tpt_pages": 266,
+   "items": 600,
+   "pages": 280,
+   "tpt_pages": 280,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17258320",
    "ord": "7th",
    "short": "Full-Year Bundle",
@@ -2445,9 +2453,9 @@
    "slot": "cp3-intervention",
    "title": "7th Grade Indiana ILEARN Math Checkpoint 3 Intervention & Reteach | SY26-27",
    "price": 16.49,
-   "items": 60,
-   "pages": 44,
-   "tpt_pages": 44,
+   "items": 72,
+   "pages": 53,
+   "tpt_pages": 53,
    "standards": [
     {
      "code": "7.AF.1",
@@ -2468,13 +2476,17 @@
     {
      "code": "7.GM.2",
      "title": "Area and circumference of a circle"
+    },
+    {
+     "code": "7.GM.3",
+     "title": "Volume of cylinders and composite prisms"
     }
    ],
-   "reassessment": 20,
+   "reassessment": 24,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-Checkpoint-3-Intervention-Reteach-SY26-27-17457519",
    "ord": "7th",
    "short": "Checkpoint 3 Intervention & Reteach",
-   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 intervention and reteach: a six-part cycle for each of the five spring standards - expressions, equations, inequalities and circles - with teacher pages, error analysis and 20 reassessment items that appear nowhere else.",
+   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 intervention and reteach: a six-part cycle for each of the six spring standards - expressions, equations, inequalities, circles and volume - with teacher pages, error analysis and 24 reassessment items that appear nowhere else.",
    "thumb": "il_g7_iv3.jpg",
    "standards_all": false,
    "window": "Feb 8 - Apr 9, 2027",
@@ -3389,14 +3401,14 @@
    "slot": "cp3-bundle",
    "title": "7th Grade Indiana ILEARN Math Checkpoint 3 Bundle | Practice + Reteach SY26-27",
    "price": 22.49,
-   "items": 160,
-   "pages": 101,
-   "tpt_pages": 101,
+   "items": 192,
+   "pages": 119,
+   "tpt_pages": 119,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-Checkpoint-3-Bundle-Practice-Reteach-SY26-27-17457531",
    "note": "Both halves exist. Ships as soon as the intervention listing is up.",
    "ord": "7th",
    "short": "Checkpoint 3 Bundle",
-   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 bundle: the practice test that finds the gap and the reteach cycle that closes it, 160 original items across 71 pages, 20% off. Covers expressions, equations, inequalities and circles for the spring window.",
+   "seo": "7th Grade Indiana ILEARN Math Checkpoint 3 bundle: the practice test that finds the gap and the reteach cycle that closes it, 192 original items across 119 pages, 20% off. Covers expressions, equations, inequalities, circles and volume for the spring window.",
    "thumb": "il_g7_ivb3.jpg",
    "standards": [
     {
@@ -3418,6 +3430,10 @@
     {
      "code": "7.GM.2",
      "title": "Area and circumference of a circle"
+    },
+    {
+     "code": "7.GM.3",
+     "title": "Volume of cylinders and composite prisms"
     }
    ],
    "standards_all": false,
@@ -3433,9 +3449,9 @@
    "slot": "complete-system",
    "title": "7th Grade Indiana ILEARN Math COMPLETE System | Practice Tests + Reteach SY26-27",
    "price": 82.49,
-   "items": 774,
-   "pages": 411,
-   "tpt_pages": 411,
+   "items": 816,
+   "pages": 434,
+   "tpt_pages": 434,
    "url": "https://www.teacherspayteachers.com/Product/7th-Grade-Indiana-ILEARN-Math-COMPLETE-System-Practice-Tests-Reteach-SY26-27-17457551",
    "note": "Post LAST: it nests all seven of the grade's other listings.",
    "ord": "7th",
@@ -3638,9 +3654,9 @@
    "price": 119.49,
    "list_price": 136.8,
    "discount": 30,
-   "items": 1534,
-   "pages": 721,
-   "tpt_pages": 721,
+   "items": 1564,
+   "pages": 735,
+   "tpt_pages": 735,
    "listings": 12,
    "url": "https://www.teacherspayteachers.com/Product/Grades-6-8-Indiana-ILEARN-Math-Practice-Tests-Bundle-All-3-Grades-SY26-27-17305934",
    "short": "ULTIMATE Bundle",
@@ -3659,9 +3675,9 @@
    "price": 209.99,
    "list_price": 258.8,
    "discount": 35,
-   "items": 2800,
-   "pages": 1355,
-   "tpt_pages": 1355,
+   "items": 2830,
+   "pages": 1369,
+   "tpt_pages": 1369,
    "listings": 24,
    "url": "https://www.teacherspayteachers.com/Product/Grades-3-8-Indiana-ILEARN-Math-Practice-Tests-Bundle-All-6-Grades-SY26-27-17305954",
    "short": "ULTIMATE Bundle",
