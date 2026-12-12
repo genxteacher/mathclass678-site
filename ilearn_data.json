@@ -74,9 +74,9 @@
    "ord": "6th",
    "domain": "Ratios and rates, the number system, expressions and equations, and statistics.",
    "accent": "g6",
-   "standards_total": 24,
+   "standards_total": 25,
    "cp_standards": {
-    "cp1": 6,
+    "cp1": 7,
     "cp2": 7,
     "cp3": 5
    }
@@ -959,18 +959,22 @@
    "slot": "cp1",
    "title": "6th Grade Indiana ILEARN Math Checkpoint 1 Practice | Test Prep & Review SY26-27",
    "price": 14,
-   "items": 142,
+   "items": 164,
    "pages": 46,
    "tpt_pages": 46,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Checkpoint-1-Practice-Test-Prep-Review-SY26-27-17252079",
    "ord": "6th",
    "short": "Checkpoint 1 Practice Test",
-   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 practice test: 142 original items built from the state's own item specifications, covering all six fall standards including negative numbers, order of operations and percent conversion, with worked answer keys and an item analysis by standard.",
+   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 practice test: 164 original items built from the state's own item specifications, covering all seven fall standards including negative numbers, order of operations and percent conversion, with worked answer keys and an item analysis by standard.",
    "thumb": "il_g6_cp1.jpg",
    "standards": [
     {
      "code": "6.NS.1",
      "title": "Signed numbers in context, and what 0 means"
+    },
+    {
+     "code": "6.NS.2",
+     "title": "Opposites on the number line"
     },
     {
      "code": "6.NS.3",
@@ -1100,13 +1104,13 @@
    "slot": "sum",
    "title": "6th Grade Indiana ILEARN Math Summative Practice Test | Test Prep SY26-27",
    "price": 12.99,
-   "items": 62,
+   "items": 64,
    "pages": 21,
    "tpt_pages": 21,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Summative-Practice-Test-Test-Prep-SY26-27-17304780",
    "ord": "6th",
    "short": "Summative Practice Test",
-   "seo": "6th Grade Indiana ILEARN Math summative practice test: a 62-item mock form spanning all 24 grade 6 Indiana Academic Standards assessed on the through-year ILEARN, with every item worked out and an item analysis that turns a scored packet into a reteaching list.",
+   "seo": "6th Grade Indiana ILEARN Math summative practice test: a 64-item mock form spanning all 25 grade 6 Indiana Academic Standards assessed on the through-year ILEARN, with every item worked out and an item analysis that turns a scored packet into a reteaching list.",
    "thumb": "il_g6_sum.jpg",
    "standards": [
     {
@@ -1160,6 +1164,10 @@
     {
      "code": "6.NS.1",
      "title": "Signed numbers in context, and what 0 means"
+    },
+    {
+     "code": "6.NS.2",
+     "title": "Opposites on the number line"
     },
     {
      "code": "6.NS.3",
@@ -1219,13 +1227,13 @@
    "slot": "bundle",
    "title": "6th Grade Indiana ILEARN Math Full-Year Bundle | 4 Practice Tests Only SY26-27",
    "price": 45.49,
-   "items": 444,
+   "items": 468,
    "pages": 187,
    "tpt_pages": 187,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Full-Year-Bundle-4-Practice-Tests-Only-SY26-27-17304790",
    "ord": "6th",
    "short": "Full-Year Bundle",
-   "seo": "6th Grade Indiana ILEARN Math full year bundle: all three checkpoint practice tests plus the summative mock, 444 original items across 138 pages covering every one of the 24 grade 6 Indiana Academic Standards. Worked answer keys and item analysis throughout, 20% off.",
+   "seo": "6th Grade Indiana ILEARN Math full year bundle: all three checkpoint practice tests plus the summative mock, 468 original items across 187 pages covering every one of the 25 grade 6 Indiana Academic Standards. Worked answer keys and item analysis throughout, 20% off.",
    "thumb": "il_g6_bundle.jpg",
    "standards": [],
    "standards_all": true,
@@ -2065,13 +2073,17 @@
    "slot": "cp1-intervention",
    "title": "6th Grade Indiana ILEARN Math Checkpoint 1 Intervention & Reteach | SY26-27",
    "price": 17.99,
-   "items": 72,
+   "items": 84,
    "pages": 54,
    "tpt_pages": 54,
    "standards": [
     {
      "code": "6.NS.1",
      "title": "Signed numbers in context, and what 0 means"
+    },
+    {
+     "code": "6.NS.2",
+     "title": "Opposites on the number line"
     },
     {
      "code": "6.NS.3",
@@ -2094,11 +2106,11 @@
      "title": "Fraction, decimal, percent conversion"
     }
    ],
-   "reassessment": 24,
+   "reassessment": 28,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Checkpoint-1-Intervention-Reteach-SY26-27-17455538",
    "ord": "6th",
    "short": "Checkpoint 1 Intervention & Reteach",
-   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 intervention and reteach: a six-part cycle for each of the six fall standards - teacher page, student reference, targeted practice, error analysis, exit ticket and data sheet. 24 reassessment items appear in no other resource.",
+   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 intervention and reteach: a six-part cycle for each of the seven fall standards - teacher page, student reference, targeted practice, error analysis, exit ticket and data sheet. 28 reassessment items appear in no other resource.",
    "thumb": "il_g6_iv1.jpg",
    "standards_all": false,
    "window": "Sept 14 - Nov 13, 2026",
@@ -2967,19 +2979,23 @@
    "slot": "cp1-bundle",
    "title": "6th Grade Indiana ILEARN Math Checkpoint 1 Bundle | Practice + Reteach SY26-27",
    "price": 25.49,
-   "items": 214,
+   "items": 248,
    "pages": 100,
    "tpt_pages": 100,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-Checkpoint-1-Bundle-Practice-Reteach-SY26-27-17455558",
    "note": "Both halves exist. Ships as soon as the intervention listing is up.",
    "ord": "6th",
    "short": "Checkpoint 1 Bundle",
-   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 bundle: the practice test that finds the gap and the reteach cycle that closes it, 214 original items across 79 pages, 20% off. Assess, analyze, reteach and reassess the six fall standards without repeating a single question.",
+   "seo": "6th Grade Indiana ILEARN Math Checkpoint 1 bundle: the practice test that finds the gap and the reteach cycle that closes it, 248 original items across 100 pages, 20% off. Assess, analyze, reteach and reassess the seven fall standards without repeating a single question.",
    "thumb": "il_g6_ivb1.jpg",
    "standards": [
     {
      "code": "6.NS.1",
      "title": "Signed numbers in context, and what 0 means"
+    },
+    {
+     "code": "6.NS.2",
+     "title": "Opposites on the number line"
     },
     {
      "code": "6.NS.3",
@@ -3111,14 +3127,14 @@
    "slot": "complete-system",
    "title": "6th Grade Indiana ILEARN Math COMPLETE System | Checkpoints & Reteach SY26-27",
    "price": 80.99,
-   "items": 660,
+   "items": 696,
    "pages": 340,
    "tpt_pages": 340,
    "url": "https://www.teacherspayteachers.com/Product/6th-Grade-Indiana-ILEARN-Math-COMPLETE-System-Checkpoints-Reteach-SY26-27-17455718",
    "note": "Post LAST: it nests all seven of the grade's other listings, so every one of them has to be live first.",
    "ord": "6th",
    "short": "COMPLETE System",
-   "seo": "6th Grade Indiana ILEARN Math complete system: every practice test and every reteach cycle for the whole year - four assessments and three interventions, 660 original items across 262 pages, 25% off. Assess, reteach and reassess through all three checkpoints and the summative.",
+   "seo": "6th Grade Indiana ILEARN Math complete system: every practice test and every reteach cycle for the whole year - four assessments and three interventions, 696 original items across 340 pages, 25% off. Assess, reteach and reassess through all three checkpoints and the summative.",
    "thumb": "il_g6_sys.jpg",
    "standards": [],
    "standards_all": true,
@@ -3654,7 +3670,7 @@
    "price": 119.49,
    "list_price": 136.8,
    "discount": 30,
-   "items": 1564,
+   "items": 1588,
    "pages": 735,
    "tpt_pages": 735,
    "listings": 12,
@@ -3675,7 +3691,7 @@
    "price": 209.99,
    "list_price": 258.8,
    "discount": 35,
-   "items": 2830,
+   "items": 2854,
    "pages": 1369,
    "tpt_pages": 1369,
    "listings": 24,
